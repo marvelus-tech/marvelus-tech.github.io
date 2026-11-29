@@ -28,6 +28,14 @@
   max-width: var(--cntxt-measure);
 }
 
+.session-mission {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--ink);
+  max-width: var(--cntxt-measure);
+  line-height: 1.4;
+}
+
 .session-meta {
   margin-top: 0.45rem;
   font-family: var(--mono);
