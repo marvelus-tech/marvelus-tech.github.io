@@ -107,7 +107,6 @@
       <a class="cntxt-brand" href="../">CNTXT</a>
       <nav aria-label="Sessions">
         <ul class="cntxt-top__nav">
-          <li><a class="cntxt-link" href="../">Home</a></li>
           <li><a class="cntxt-link" href="./1992-debate/">Demo</a></li>
           <li><a class="cntxt-link" href="./" aria-current="page">Sessions</a></li>
         </ul>
@@ -146,13 +145,12 @@
     <div class="cntxt-foot__inner">
       <nav aria-label="Footer">
         <ul class="cntxt-foot__nav">
-          <li><a href="../">Home</a></li>
           <li><a href="./">Sessions</a></li>
           <li><a href="./1992-debate/">Demo</a></li>
-          <li><a href="https://github.com/marvelus-tech/contxt" rel="noreferrer">GitHub</a></li>
+          <li><a href="./help/saving-sessions.html">Help</a></li>
         </ul>
       </nav>
-      <p class="cntxt-foot__note">Present mode opens after you publish a named session. The demo uses a public-domain 1992 debate clip.</p>
+      <p class="cntxt-foot__note">Present mode is for published sessions in the hub. <a href="./help/saving-sessions.html">How saving works</a></p>
     </div>
   </footer>
 
@@ -170,7 +168,7 @@
     }
 
     const UPLOAD_MSG =
-      "To publish an uploaded recording as a session, run contxt bake:session on your machine (see marvelus-tech/contxt README). Hosted upload is coming with session storage.";
+      "Hosted upload is not available on this site yet. Use Record when live capture is enabled, or explore the demo.";
 
     document.getElementById("btn-record").addEventListener("click", () => {
       const name = document.getElementById("session-name").value.trim();
