@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CNTXT | Live context for spoken content</title>
-  <meta name="description" content="CNTXT turns spoken audio into checkable claims and cited topic pages. Open the 1992 debate demo, or run the pipeline on your machine.">
+  <meta name="description" content="CNTXT turns speech into cited topic pages while you talk. Start a live session or explore the 1992 presidential debate demo. Built for listeners, journalists, and teams.">
   <link rel="canonical" href="https://marvelus-tech.github.io/cntxt/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://marvelus-tech.github.io/cntxt/">
   <meta property="og:title" content="CNTXT | Live context for spoken content">
-  <meta property="og:description" content="CNTXT turns spoken audio into checkable claims and cited topic pages. Open the 1992 debate demo.">
+  <meta property="og:description" content="Speech becomes cited topic pages while you talk. Start a live session on CNTXT.">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="CNTXT">
-  <meta name="twitter:description" content="Spoken audio to cited topic pages. Open the 1992 debate demo.">
+  <meta name="twitter:description" content="Speech becomes cited topic pages while you talk. Start a live session.">
   <meta name="theme-color" content="#f7f4ee">
   <link rel="stylesheet" href="shared.css">
   <style>
@@ -65,7 +65,30 @@
       border: 0;
     }
 
-    .landing-top { position: sticky; }
+  .landing-top {
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    transform: translateY(-110%);
+    opacity: 0;
+    pointer-events: none;
+    border-bottom-color: transparent;
+    background: transparent;
+    backdrop-filter: none;
+    transition:
+      transform 0.35s ease-out,
+      opacity 0.35s ease-out,
+      border-color 0.2s ease,
+      background 0.2s ease;
+  }
+  .landing-top.is-revealed {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--paper) 94%, transparent);
+    backdrop-filter: blur(8px);
+  }
     .landing-top__actions {
       display: flex;
       align-items: center;
@@ -140,9 +163,9 @@
     .hero-shell {
       position: relative;
       display: grid;
-      grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 44%) minmax(0, 1fr);
       align-items: center;
-      gap: 0 2rem;
+      gap: 0 2.25rem;
       min-height: min(85vh, 52rem);
       padding: 6vh 6vw 4vh;
     }
@@ -169,7 +192,7 @@
     }
     .promise {
       margin: 1.15rem 0 0;
-      max-width: 16ch;
+      max-width: 20ch;
       font-family: var(--sans);
       font-size: clamp(1.55rem, 2.4vw, 2rem);
       font-weight: 600;
@@ -182,12 +205,32 @@
       color: var(--muted);
       text-wrap: pretty;
     }
+    .audience {
+      margin: 0.65rem 0 0;
+      max-width: 34rem;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     .cta-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 0.85rem 1.25rem;
       margin-top: 1.75rem;
+    }
+    .hero-enter {
+      animation: hero-enter 0.38s ease-out both;
+    }
+    .hero-enter--delay {
+      animation-delay: 0.12s;
+    }
+    @keyframes hero-enter {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
     .btn-play {
       display: inline-flex;
@@ -213,12 +256,129 @@
     .hero-stage {
       position: relative;
       z-index: 1;
-      min-height: min(72vh, 36rem);
-      overflow: hidden;
+      min-height: min(72vh, 38rem);
       margin: 0;
-      border: none;
-      background: transparent;
     }
+    .hero-preview {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: inherit;
+      padding: 0.5rem 0;
+    }
+    .hero-preview__wave {
+      position: absolute;
+      inset: -8% -6% -4%;
+      z-index: 0;
+      opacity: 0.42;
+      pointer-events: none;
+      mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+    }
+    .hero-preview__wave .wave-hero__caption {
+      opacity: 0.55;
+    }
+    .hero-preview__chrome {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.85rem;
+      max-width: 26rem;
+      margin-left: auto;
+      margin-right: clamp(0rem, 3vw, 1.5rem);
+    }
+    .preview-insight {
+      border: 1px solid var(--line);
+      padding: 1rem 1.05rem 1.1rem;
+      background: color-mix(in srgb, var(--paper) 88%, white);
+      box-shadow: 0 12px 40px rgba(28, 25, 21, 0.06);
+    }
+    .preview-insight__topic {
+      margin: 0 0 0.35rem;
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .preview-insight .speaker {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 0.65rem;
+    }
+    .preview-fact {
+      margin: 0;
+      padding: 0.65rem 0 0;
+      border-top: 1px solid var(--line);
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .preview-fact__meta {
+      display: block;
+      margin-top: 0.45rem;
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 650;
+      color: var(--muted);
+    }
+    .preview-timeline {
+      border: 1px solid var(--line);
+      padding: 0.75rem 0.95rem;
+      background: color-mix(in srgb, var(--card) 70%, var(--paper));
+    }
+    .preview-timeline__label {
+      margin: 0 0 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 650;
+    }
+    .preview-timeline ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .preview-timeline li {
+      display: grid;
+      grid-template-columns: 3.25rem 1fr;
+      gap: 0.5rem;
+      align-items: baseline;
+      font-size: 0.82rem;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .preview-timeline time {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .preview-timeline li.is-hot {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .preview-pulse {
+      animation: preview-pulse 2.8s ease-in-out infinite;
+    }
+    @keyframes preview-pulse {
+      0%, 100% { box-shadow: 0 12px 40px rgba(28, 25, 21, 0.06); }
+      50% { box-shadow: 0 16px 48px rgba(28, 25, 21, 0.1); }
+    }
+
     .wave-hero {
       position: relative;
       display: flex;
@@ -329,7 +489,7 @@
       .hero-stage { grid-area: stage; }
       .hero-copy__after { grid-area: after; }
       .hero-shell .kicker { margin-bottom: 0.55rem; }
-      .hero-shell .promise { margin-top: 0.65rem; }
+      .hero-shell .promise { margin-top: 0.65rem; max-width: 22ch; }
       .hero-shell .lede {
         margin-top: 0.35rem;
         font-size: 0.98rem;
@@ -339,7 +499,16 @@
         width: calc(100% + 2.3rem);
         margin-left: -1.15rem;
         margin-right: -1.15rem;
-        min-height: min(48dvh, 24rem);
+        min-height: min(52dvh, 26rem);
+      }
+      .hero-preview__chrome {
+        margin-left: 1.15rem;
+        margin-right: 1.15rem;
+        max-width: none;
+      }
+      .hero-preview__wave {
+        inset: 0;
+        opacity: 0.35;
       }
       .wave-hero__shell {
         min-height: min(44dvh, 21rem);
@@ -354,22 +523,30 @@
       .hero-shell h1 { font-size: clamp(2.35rem, 11vw, 3rem); }
       .hero-shell .promise {
         font-size: clamp(1.2rem, 4.5vw, 1.45rem);
-        max-width: 22ch;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      .landing-top {
+        transition: none;
+      }
+      .hero-enter {
+        animation: none;
+      }
+      .preview-pulse {
+        animation: none;
+      }
     }
     @media (prefers-contrast: more) {
-      .lede, .steps p, .kicker, .hero-stage__label, h2 { color: var(--ink); }
+      .lede, .steps p, .kicker, h2, .audience { color: var(--ink); }
       .cntxt-top, .steps li, .landing-nav-mobile a { border-color: var(--ink); }
     }
   </style>
 </head>
 <body class="cntxt-shell">
   <a class="skip" href="#how">Skip to content</a>
-  <header class="cntxt-top landing-top">
+  <header class="cntxt-top landing-top" id="landing-top">
     <div class="cntxt-top__inner">
       <a class="cntxt-brand" href="./">CNTXT</a>
       <div class="landing-top__actions">
@@ -381,18 +558,17 @@
       </div>
       <nav class="landing-top__desktop" aria-label="Primary">
         <ul class="cntxt-top__nav">
-          <li><a class="cntxt-link" href="#how">How it works</a></li>
           <li><a class="cntxt-link" href="sessions/">Sessions</a></li>
-          <li><a class="cntxt-link" href="demo/deck.html">Sample deck</a></li>
         </ul>
       </nav>
     </div>
     <div class="landing-nav-panel" id="nav-panel" hidden>
       <nav class="landing-nav-mobile" aria-label="Mobile menu">
-        <a href="#how">How it works</a>
         <a href="sessions/">Sessions</a>
+        <a href="sessions/1992-debate/">Demo</a>
         <a href="demo/deck.html">Sample deck</a>
         <a href="https://github.com/marvelus-tech/contxt" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/marvelus-tech/contxt/blob/main/docs/REPORT.md" rel="noreferrer">1992 report</a>
       </nav>
     </div>
   </header>
@@ -400,19 +576,43 @@
     <section class="hero-shell" aria-labelledby="product">
       <div class="hero-copy">
         <div class="hero-copy__lead">
-          <p class="sr-only">A symmetric waveform beside the headline reveals debate-era photographs between vertical bars. The text is the product.</p>
-          <p class="kicker">Spoken audio</p>
+          <p class="sr-only">Product preview shows a cited topic card and timeline beside a softened waveform of 1992 debate stills.</p>
+          <p class="kicker hero-enter">Live context for spoken content</p>
           <h1 id="product">CNTXT</h1>
-          <p class="promise">Live context for spoken content.</p>
+          <p class="promise hero-enter hero-enter--delay">Speech becomes cited topic pages while you talk.</p>
         </div>
         <div class="hero-copy__after">
-          <p class="lede">Transcription becomes claims, research attaches citations, and you browse topic pages instead of a flat transcript.</p>
-          <div class="cta-row">
-            <a class="btn btn-play" href="sessions/">Try it</a>
+          <p class="lede hero-enter hero-enter--delay">Transcribe, extract claims, verify sources, and browse topic pages instead of a flat transcript.</p>
+          <p class="audience">For listeners, journalists, and teams who think in speech.</p>
+          <div class="cta-row hero-enter hero-enter--delay">
+            <a class="btn btn-play" href="sessions/record/">Start live session</a>
+            <a class="quiet" href="sessions/1992-debate/">Watch the 1992 demo</a>
           </div>
         </div>
       </div>
-      <div class="hero-stage" id="hero-stage" aria-hidden="true"></div>
+      <div class="hero-stage">
+        <div class="hero-preview">
+          <div class="hero-preview__wave" id="hero-wave" aria-hidden="true"></div>
+          <div class="hero-preview__chrome" role="img" aria-label="Preview of a live topic page with citations and a session timeline">
+            <article class="preview-insight preview-pulse">
+              <p class="preview-insight__topic">Healthcare spending</p>
+              <p class="speaker">Live session</p>
+              <p class="preview-fact">
+                Federal health spending reached 17.8% of GDP in the early 1990s debate cycle.
+                <span class="preview-fact__meta">Source linked</span>
+              </p>
+            </article>
+            <aside class="preview-timeline">
+              <p class="preview-timeline__label">Timeline</p>
+              <ol>
+                <li><time>0:42</time><span>Opened Economy topic</span></li>
+                <li class="is-hot"><time>1:54</time><span>Cited claim on healthcare</span></li>
+                <li><time>2:31</time><span>Added source link</span></li>
+              </ol>
+            </aside>
+          </div>
+        </div>
+      </div>
     </section>
     <div class="story">
       <section aria-labelledby="how">
@@ -453,14 +653,23 @@
           <li><a href="https://github.com/marvelus-tech/contxt/blob/main/docs/REPORT.md" rel="noreferrer">1992 report</a></li>
         </ul>
       </nav>
-      <p class="cntxt-foot__note">CNTXT turns spoken audio into checkable claims and cited topic pages.</p>
+      <p class="cntxt-foot__note">CNTXT turns speech into cited topic pages while you talk.</p>
     </div>
   </footer>
   <script type="module">
     import { mountWaveHero } from "./wave-mask.js"
 
-    const stage = document.getElementById("hero-stage")
-    if (stage) mountWaveHero(stage)
+    const waveRoot = document.getElementById("hero-wave")
+    if (waveRoot) mountWaveHero(waveRoot)
+
+    const topBar = document.getElementById("landing-top")
+    const REVEAL_PX = 60
+    const syncHeader = () => {
+      if (!topBar) return
+      topBar.classList.toggle("is-revealed", window.scrollY > REVEAL_PX)
+    }
+    syncHeader()
+    window.addEventListener("scroll", syncHeader, { passive: true })
 
     const toggle = document.getElementById("nav-toggle")
     const panel = document.getElementById("nav-panel")
