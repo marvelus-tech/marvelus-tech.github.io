@@ -1,8 +1,14 @@
 import { bindMicrophone } from "./mic.js";
 import { createInsightWorkspace } from "./insight-workspace.js";
 import { saveSnapshotToAccount } from "./record-save.js";
+import {
+  enrichPagePresentation,
+  enqueuePageEnrichment,
+  extractDatapointsForPage,
+} from "./topic-presentation.js";
 
 const partialEl = document.getElementById("partial");
+const heardNow = document.getElementById("heard-now");
 const heardLive = document.getElementById("heard-live");
 const transcriptEl = document.getElementById("transcript");
 const levelMeter = document.getElementById("record-level-meter");
@@ -68,6 +74,35 @@ function truncateTeaser(text) {
   const t = String(text ?? "").trim();
   if (t.length <= TEASER_MAX) return t;
   return `${t.slice(0, TEASER_MAX - 1).trimEnd()}…`;
+}
+
+function isRecordLive() {
+  return recordDock?.classList.contains("is-live") === true;
+}
+
+const heardNowSep = document.querySelector(".heard-now-sep");
+
+function setHeardNow(text) {
+  if (!heardNow) return;
+  const trimmed = String(text ?? "").trim();
+  if (!isRecordLive() || !trimmed) {
+    heardNow.hidden = true;
+    heardNow.textContent = "";
+    if (heardNowSep) heardNowSep.hidden = true;
+    return;
+  }
+  heardNow.hidden = false;
+  heardNow.textContent = truncateTeaser(trimmed);
+  if (heardNowSep) heardNowSep.hidden = false;
+}
+
+let lastPartialForWorkspace = "";
+
+function liveWorkspaceContext() {
+  return {
+    partialText: lastPartialForWorkspace,
+    isLive: isRecordLive(),
+  };
 }
 
 function setSpeechTeaser(text) {
@@ -161,8 +196,36 @@ const workspace = createInsightWorkspace(
     researchNote: document.getElementById("research-note"),
     sessionMeta,
   },
-  { mode: "live" },
+  { mode: "live", presentation: true },
 );
+
+function schedulePresentationEnrichment(snapshot) {
+  for (const page of snapshot?.pages ?? []) {
+    const factCount = page.facts?.length ?? 0;
+    if (factCount === 0) continue;
+  const hasPresentation =
+      page.presentation?.imageStatus === "ready" ||
+      page.presentation?.imageStatus === "miss";
+    if (hasPresentation && (page.presentation?.datapoints?.length ?? 0) > 0) continue;
+    if (!page.presentation?.datapoints?.length) {
+      workspace.patchPagePresentation(page.id, {
+        datapoints: extractDatapointsForPage(page),
+        imageStatus: page.presentation?.heroImageUrl ? "ready" : "loading",
+      });
+    } else if (!hasPresentation) {
+      workspace.patchPagePresentation(page.id, { imageStatus: "loading" });
+    }
+    enqueuePageEnrichment(page.id, async (signal) => {
+      const presentation = await enrichPagePresentation(page, { signal });
+      workspace.patchPagePresentation(page.id, presentation);
+    }).catch(() => {
+      workspace.patchPagePresentation(page.id, {
+        imageStatus: "miss",
+        datapoints: extractDatapointsForPage(page),
+      });
+    });
+  }
+}
 
 workspace.revealWorkspace();
 
@@ -201,12 +264,14 @@ bindMicrophone({
     updateMicChrome(notice.phase);
     let message = notice.message;
     if (notice.phase === "live") {
-      message = "Listening…";
+      message = "Listening";
     }
     statusEl.textContent = message;
     statusEl.classList.toggle("is-bad", failedPhases.has(notice.phase));
     if (failedPhases.has(notice.phase)) {
       setSpeechTeaser("");
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: false });
       partialEl.textContent = "";
     }
     if (notice.phase === "requesting-permission") {
@@ -215,6 +280,8 @@ bindMicrophone({
       partialEl.textContent = "Waiting for speech.";
       setSpeechTeaser("Listening…");
       heardLive.textContent = "";
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: false });
       if (levelMeter) levelMeter.style.strokeDashoffset = "100";
       resetSpectrum();
       sessionActions.hidden = true;
@@ -222,12 +289,16 @@ bindMicrophone({
     }
     if (notice.phase === "live") {
       setSpeechTeaser("");
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: true });
       setWorkspaceBusy(true);
     }
     if (notice.phase === "stopped") {
       sessionActions.hidden = false;
       partialEl.textContent = "Session paused.";
       setSpeechTeaser("");
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: false });
       if (transcriptEl.childElementCount > 0) {
         heardDetails.hidden = false;
       }
@@ -239,17 +310,27 @@ bindMicrophone({
   onPartial(text) {
     const line = text || "Waiting for speech.";
     partialEl.textContent = line;
+    lastPartialForWorkspace = text ? String(text).trim() : "";
     if (text) {
       setSpeechTeaser(text);
-    } else if (recordDock?.classList.contains("is-live")) {
+      setHeardNow(text);
+      workspace.updateLiveContext({ partialText: lastPartialForWorkspace, isLive: isRecordLive() });
+    } else if (isRecordLive()) {
       setSpeechTeaser("");
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: true });
     } else {
       setSpeechTeaser("Listening…");
+      setHeardNow("");
+      workspace.updateLiveContext({ partialText: "", isLive: false });
     }
   },
   onFinal(text) {
     partialEl.textContent = "Waiting for speech.";
-    setSpeechTeaser(recordDock?.classList.contains("is-live") ? "" : "Listening…");
+    lastPartialForWorkspace = "";
+    setSpeechTeaser(isRecordLive() ? "" : "Listening…");
+    setHeardNow("");
+    workspace.updateLiveContext({ partialText: "", isLive: isRecordLive() });
     heardLive.textContent = text;
     const li = document.createElement("li");
     li.textContent = text;
@@ -265,7 +346,8 @@ bindMicrophone({
     updateSpectrum(level);
   },
   onSnapshot(snapshot) {
-    workspace.applySnapshot(snapshot);
+    workspace.applySnapshot(snapshot, liveWorkspaceContext());
+    schedulePresentationEnrichment(snapshot);
   },
 });
 
