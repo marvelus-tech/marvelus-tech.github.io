@@ -711,9 +711,27 @@
 
     .packaging-badge--future {
       margin-top: 0;
+      margin-bottom: 10px;
       padding: 5px 10px;
       background: rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .revenue-bullet-short {
+      display: none;
+    }
+
+    .revenue-stack-mobile-rail {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border: 1px dashed rgba(110, 110, 115, 0.45);
+      background: rgba(110, 110, 115, 0.06);
+      font-size: 0.72rem;
+      line-height: 1.4;
+      color: var(--text-muted);
+      font-weight: 600;
+      border-radius: 0;
     }
 
     .future-revenue-subhead {
@@ -899,6 +917,26 @@
       }
 
       .biz-timeline-rule--dashed {
+        display: none;
+      }
+
+      .revenue-bullet-full {
+        display: none;
+      }
+
+      .revenue-bullet-short {
+        display: inline;
+      }
+
+      .revenue-stack-full {
+        display: none;
+      }
+
+      .revenue-stack-mobile-rail {
+        display: block;
+      }
+
+      .revenue-stack-caption--desktop {
         display: none;
       }
     }
@@ -1591,52 +1629,48 @@
 
   <!-- 8 Business model -->
   <section class="slide slide-light" data-slide="9">
-    <div class="slide-layout slide-layout--single">
+    <div class="slide-layout">
       <div class="slide-content">
         <p class="kicker">Business model</p>
         <h2>Hybrid subscription + agent credits</h2>
         <p class="lede">Variable LLM and VM COGS require a base subscription plus metered agent credits, not flat unlimited agents.</p>
         <span class="packaging-badge">Planned packaging · illustrative only</span>
-        <div class="biz-timeline-cols">
-          <div class="biz-timeline-col">
-            <h3 class="future-revenue-subhead biz-block-subhead">Now</h3>
-            <ul class="plain">
-              <li><strong>Base</strong> Site, dashboard, templates, and starter credits in one subscription.</li>
-              <li><strong>Overage</strong> Metered agent compute and approved outbound actions; illustrative planning band $0.10 to $0.50 per action (not live pricing).</li>
-              <li><strong>Controls</strong> Soft caps and in-product usage dashboard before heavy workflows.</li>
-            </ul>
-          </div>
-          <div class="biz-timeline-col">
-            <h3 class="future-revenue-subhead biz-block-subhead">Later <span class="future-revenue-note">(phase 2 · not live)</span></h3>
-            <ul class="plain future-revenue-list">
-              <li><strong>Affiliate</strong> Formation, payments, accounting, and insurance through CNSTRCT flows.</li>
-              <li><strong>Marketplace</strong> Agent skills, templates, and human-reviewed add-ons.</li>
-              <li><strong>Tool rev-share</strong> Email, CRM, and invoicing when agents wire ops tools.</li>
-            </ul>
-            <p class="future-revenue-why">Partner revenue is high margin while subscription volume ramps.</p>
-          </div>
-        </div>
-        <div class="biz-monetization-timeline" role="img" aria-label="Monetization timeline: subscription and metered usage now, partner layer later">
-          <div class="biz-timeline-segments">
-            <div class="biz-timeline-seg">Base subscription</div>
-            <div class="biz-timeline-seg">Included credits</div>
-            <div class="biz-timeline-seg">Metered usage</div>
-            <div class="biz-timeline-seg biz-timeline-seg--future">Partner layer</div>
-          </div>
-          <div class="biz-timeline-axis-row" aria-hidden="true">
-            <span class="biz-timeline-node">Now</span>
-            <span class="biz-timeline-rule"></span>
-            <span class="biz-timeline-rule biz-timeline-rule--dashed"></span>
-            <span class="biz-timeline-node biz-timeline-node--future">Later</span>
-          </div>
-          <p class="biz-timeline-caption">Illustrative revenue phases left to right; partner tier is structural only, not live.</p>
-        </div>
-        <div class="biz-benchmark-strip">
-          <p class="benchmark-line">Lovable proved freemium to subscription at $600M+ run rate; we add business-outcome packaging plus usage.<span class="cite-fn">8</span></p>
-        </div>
+        <ul class="plain">
+          <li><strong>Base</strong> Site, dashboard, templates, and starter credits in one subscription.</li>
+          <li><strong>Overage</strong> Metered agent compute and approved outbound actions; illustrative planning band $0.10 to $0.50 per action (not live pricing).</li>
+          <li><strong>Controls</strong> Soft caps and in-product usage dashboard before heavy workflows.</li>
+        </ul>
+        <h3 class="future-revenue-subhead">Future revenue layers <span class="future-revenue-note">(not live)</span></h3>
+        <span class="packaging-badge packaging-badge--future">Phase 2+ · illustrative</span>
+        <ul class="plain future-revenue-list">
+          <li><strong>Affiliate / referrals</strong><span class="revenue-bullet-full"> LLC formation partners, payment processors, accounting, domains, marketing tools, insurance (referral fees when users activate through CNSTRCT flows).</span><span class="revenue-bullet-short"> LLC, payments, accounting, domains, and tools via CNSTRCT flows.</span></li>
+          <li><strong>Marketplace</strong><span class="revenue-bullet-full"> Buy agent skills, templates, or human-reviewed add-ons inside the product.</span><span class="revenue-bullet-short"> Skills, templates, and add-ons in-product.</span></li>
+          <li><strong>Tool rev-share</strong><span class="revenue-bullet-full"> Revenue share when agents recommend or integrate email, CRM, invoicing, and similar ops tools.</span><span class="revenue-bullet-short"> Rev-share on email, CRM, invoicing, and ops tools.</span></li>
+        </ul>
+        <p class="future-revenue-why">Low friction for users, high-margin for CNSTRCT; especially useful while subscription volume is still small.</p>
+        <p class="benchmark-line">Lovable proved freemium to subscription at $600M+ run rate; we add business-outcome packaging plus usage.<span class="cite-fn">8</span></p>
       </div>
+      <aside class="slide-visual" aria-hidden="true">
+        <div class="visual-card">
+          <p class="visual-label">Revenue stack (planned)</p>
+          <svg class="chart-svg revenue-stack revenue-stack-full" viewBox="0 0 320 200" role="img" aria-label="Planned hybrid revenue stack with future partner and marketplace layer on top">
+            <rect x="16" y="8" width="288" height="30" rx="0" fill="rgba(0,113,227,0.12)" stroke="rgba(0,113,227,0.3)"/>
+            <text x="28" y="27" font-size="10" fill="#1d1d1f" font-weight="600">Base subscription</text>
+            <rect x="16" y="44" width="248" height="28" rx="0" fill="rgba(0,113,227,0.16)" stroke="rgba(0,113,227,0.32)"/>
+            <text x="28" y="62" font-size="10" fill="#1d1d1f">Included credits</text>
+            <rect x="16" y="78" width="200" height="28" rx="0" fill="rgba(0,113,227,0.22)" stroke="rgba(0,113,227,0.38)"/>
+            <text x="28" y="96" font-size="10" fill="#1d1d1f">Metered usage</text>
+            <rect x="16" y="112" width="288" height="22" rx="0" fill="rgba(0,113,227,0.06)" stroke="rgba(0,113,227,0.2)" stroke-dasharray="4 3"/>
+            <text x="28" y="127" font-size="9" fill="#6e6e73">Usage dashboard · burn visibility</text>
+            <rect x="16" y="142" width="288" height="28" rx="0" fill="rgba(110,110,115,0.08)" stroke="rgba(110,110,115,0.35)" stroke-dasharray="5 4"/>
+            <text x="28" y="160" font-size="9" fill="#6e6e73" font-weight="600">Future: Partner + marketplace layer</text>
+          </svg>
+          <p class="revenue-stack-mobile-rail" role="img" aria-label="Future partner revenue: affiliate, marketplace, rev-share">Future: affiliate · marketplace · rev-share</p>
+          <p class="chart-caption revenue-stack-caption--desktop">Hybrid is core; partner and marketplace layer on top, timing after product-market fit on the wedge.</p>
+        </div>
+      </aside>
     </div>
-    <p class="slide-acronym-footer"><strong>SaaS</strong> software as a service · <strong>LLM</strong> large language model · <strong>COGS</strong> cost of goods sold</p>
+    <p class="slide-acronym-footer"><strong>CRM</strong> customer relationship management · <strong>LLC</strong> limited liability company</p>
   </section>
 
   <!-- 9 Traction -->
