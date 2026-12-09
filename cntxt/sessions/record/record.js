@@ -65,66 +65,65 @@ const micLabel = document.getElementById("mic-label");
 const btnMic = document.getElementById("btn-mic");
 const btnRecordStop = document.getElementById("btn-record-stop");
 const btnRecordPause = document.getElementById("btn-record-pause");
-const recordTimer = document.getElementById("record-timer");
+const recordTimerEl = document.getElementById("record-timer");
+const recordTimerValue = recordTimerEl?.querySelector(".record-timer__value");
 const sessionMeta = document.getElementById("session-meta");
 const workspaceEl = document.getElementById("workspace");
 const recordDock = document.querySelector(".record-dock");
 const speechTeaser = document.getElementById("speech-teaser");
 
-let timerAccumulatedMs = 0;
-let timerStartedAt = null;
-let timerInterval = null;
+let timerElapsedMs = 0;
+let timerAnchorMs = 0;
+let timerRaf = 0;
+let lastMicPhase = "idle";
 
 function formatElapsed(ms) {
   const totalSec = Math.max(0, Math.floor(ms / 1000));
-  const hours = Math.floor(totalSec / 3600);
-  const minutes = Math.floor((totalSec % 3600) / 60);
-  const seconds = totalSec % 60;
-  return `${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
-}
-
-function elapsedMs() {
-  let ms = timerAccumulatedMs;
-  if (timerStartedAt != null) ms += Date.now() - timerStartedAt;
-  return ms;
+  const h = Math.floor(totalSec / 3600);
+  const m = Math.floor((totalSec % 3600) / 60);
+  const s = totalSec % 60;
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
 function paintTimer() {
-  if (!recordTimer) return;
-  recordTimer.textContent = formatElapsed(elapsedMs());
+  if (!recordTimerValue) return;
+  let ms = timerElapsedMs;
+  if (timerAnchorMs > 0) ms += performance.now() - timerAnchorMs;
+  recordTimerValue.textContent = formatElapsed(ms);
 }
 
-function startTimerTick() {
-  if (timerInterval != null) return;
-  timerInterval = window.setInterval(paintTimer, 250);
+function startTimer() {
+  if (timerAnchorMs > 0) return;
+  timerAnchorMs = performance.now();
+  const tick = () => {
+    paintTimer();
+    if (timerAnchorMs > 0) timerRaf = requestAnimationFrame(tick);
+  };
+  cancelAnimationFrame(timerRaf);
+  timerRaf = requestAnimationFrame(tick);
 }
 
-function stopTimerTick() {
-  if (timerInterval == null) return;
-  window.clearInterval(timerInterval);
-  timerInterval = null;
-}
-
-function resumeTimerClock() {
-  if (timerStartedAt == null) timerStartedAt = Date.now();
-  startTimerTick();
-  paintTimer();
-}
-
-function freezeTimerClock() {
-  if (timerStartedAt != null) {
-    timerAccumulatedMs += Date.now() - timerStartedAt;
-    timerStartedAt = null;
+function pauseTimer() {
+  if (timerAnchorMs > 0) {
+    timerElapsedMs += performance.now() - timerAnchorMs;
+    timerAnchorMs = 0;
   }
-  stopTimerTick();
+  cancelAnimationFrame(timerRaf);
   paintTimer();
 }
 
-function resetTimerClock() {
-  timerAccumulatedMs = 0;
-  timerStartedAt = null;
-  stopTimerTick();
-  if (recordTimer) recordTimer.textContent = "00:00:00";
+function resetTimer() {
+  pauseTimer();
+  timerElapsedMs = 0;
+  paintTimer();
+}
+
+function updatePauseControl(phase) {
+  if (!btnRecordPause) return;
+  const paused = phase === "paused";
+  btnRecordPause.setAttribute("aria-label", paused ? "Resume recording" : "Pause recording");
+  const label = btnRecordPause.querySelector(".record-transport-btn__text");
+  if (label) label.textContent = paused ? "Resume" : "Pause";
 }
 
 const TEASER_MAX = 96;
@@ -136,10 +135,7 @@ function truncateTeaser(text) {
 }
 
 function isRecordLive() {
-  return (
-    recordDock?.classList.contains("is-live") === true &&
-    recordDock?.classList.contains("is-paused") !== true
-  );
+  return recordDock?.classList.contains("is-live") === true;
 }
 
 const heardNowSep = document.querySelector(".heard-now-sep");
@@ -179,27 +175,10 @@ function setSpeechTeaser(text) {
   speechTeaser.textContent = truncateTeaser(trimmed);
 }
 
-function setRecordLabel(phase) {
+function setRecordStartLabel() {
   if (!btnMic) return;
-  if (phase === "live" || phase === "connecting" || phase === "reconnecting") {
-    btnMic.setAttribute("aria-label", "Listening");
-    micLabel.textContent = "Listening";
-  } else if (phase === "paused") {
-    btnMic.setAttribute("aria-label", "Resume live session");
-    micLabel.textContent = "Resume live session";
-  } else {
-    btnMic.setAttribute("aria-label", "Start live session");
-    micLabel.textContent = "Start live session";
-  }
-}
-
-function updatePauseChrome(paused) {
-  if (!btnRecordPause) return;
-  btnRecordPause.setAttribute("aria-label", paused ? "Resume recording" : "Pause recording");
-  const label = btnRecordPause.querySelector(".record-transport-btn__text");
-  if (label) label.textContent = paused ? "Resume" : "Pause";
-  const glyph = btnRecordPause.querySelector(".record-transport-btn__glyph--pause");
-  glyph?.classList.toggle("record-transport-btn__glyph--play", paused);
+  btnMic.setAttribute("aria-label", "Start live session");
+  micLabel.textContent = "Start live session";
 }
 
 function applyBandLit(band, litCount) {
@@ -302,6 +281,7 @@ workspace.revealWorkspace();
 
 const failedPhases = new Set(["denied", "no-device", "insecure", "token-missing", "token-error", "error"]);
 const listeningPhases = new Set(["live", "connecting", "reconnecting", "requesting-permission"]);
+const capturingPhases = new Set(["live", "paused", "connecting", "reconnecting", "requesting-permission"]);
 
 function setWorkspaceBusy(busy) {
   if (!workspaceEl) return;
@@ -317,50 +297,54 @@ function updateMicChrome(phase) {
   const listening = listeningPhases.has(phase);
   const live = phase === "live";
   const paused = phase === "paused";
-  const transportLive = live || paused;
-  setRecordLabel(phase);
+  const capturing = capturingPhases.has(phase);
+  setRecordStartLabel();
   recordDock?.classList.toggle("is-live", live);
-  recordDock?.classList.toggle("is-transport-live", transportLive);
   recordDock?.classList.toggle("is-paused", paused);
+  recordDock?.classList.toggle("is-capturing", capturing);
   recordDock?.classList.toggle("is-connecting", listening && !live && !paused);
-  updatePauseChrome(paused);
-  if (live) {
-    resumeTimerClock();
-  } else if (paused) {
-    freezeTimerClock();
-  } else if (phase === "stopped" || phase === "idle") {
-    resetTimerClock();
-  }
-  if (live) {
+  updatePauseControl(phase);
+  if (phase === "live") {
     statusEl.dataset.live = "true";
   } else {
     delete statusEl.dataset.live;
   }
 }
 
-bindMicrophone({
+const micControl = bindMicrophone({
   button: btnMic,
   stopButton: btnRecordStop,
   pauseButton: btnRecordPause,
   label: micLabel,
   manageLabel: false,
   onPhase(notice) {
-    updateMicChrome(notice.phase);
+    const phase = notice.phase;
+    if (phase === "requesting-permission" && lastMicPhase !== "paused") {
+      resetTimer();
+    }
+    if (phase === "live") startTimer();
+    if (phase === "paused") pauseTimer();
+    if (phase === "stopped" || phase === "idle" || failedPhases.has(phase)) {
+      pauseTimer();
+    }
+    updateMicChrome(phase);
+    lastMicPhase = phase;
     let message = notice.message;
-    if (notice.phase === "live") {
+    if (phase === "live") {
       message = "Listening";
+    }
+    if (phase === "paused") {
+      message = "Paused";
     }
     statusEl.textContent = message;
     statusEl.classList.toggle("is-bad", failedPhases.has(notice.phase));
     if (failedPhases.has(notice.phase)) {
-      resetTimerClock();
       setSpeechTeaser("");
       setHeardNow("");
       workspace.updateLiveContext({ partialText: "", isLive: false });
       partialEl.textContent = "";
     }
     if (notice.phase === "requesting-permission") {
-      resetTimerClock();
       transcriptEl.replaceChildren();
       heardDetails.hidden = true;
       partialEl.textContent = "Waiting for speech.";
@@ -379,9 +363,9 @@ bindMicrophone({
       workspace.updateLiveContext({ partialText: "", isLive: true });
       setWorkspaceBusy(true);
     }
-    if (notice.phase === "stopped") {
+    if (phase === "stopped") {
       sessionActions.hidden = false;
-      partialEl.textContent = "Session paused.";
+      partialEl.textContent = "Recording stopped.";
       setSpeechTeaser("");
       setHeardNow("");
       workspace.updateLiveContext({ partialText: "", isLive: false });
@@ -389,7 +373,7 @@ bindMicrophone({
         heardDetails.hidden = false;
       }
     }
-    if (listeningPhases.has(notice.phase) && notice.phase !== "stopped") {
+    if (capturingPhases.has(phase)) {
       sessionActions.hidden = true;
     }
   },
@@ -424,6 +408,7 @@ bindMicrophone({
     transcriptEl.scrollTop = transcriptEl.scrollHeight;
   },
   onLevel(rms) {
+    if (lastMicPhase !== "live") return;
     const level = Math.max(0, Math.min(100, Math.round(rms * 280)));
     if (levelMeter) {
       const dash = 100 - level * 0.92;
@@ -437,10 +422,12 @@ bindMicrophone({
   },
 });
 
+paintTimer();
+
 btnRecordAgain?.addEventListener("click", () => {
   sessionActions.hidden = true;
-  setRecordLabel("stopped");
-  btnMic?.click();
+  resetTimer();
+  void micControl.start();
 });
 
 const btnSaveAccount = document.getElementById("btn-save-account");
