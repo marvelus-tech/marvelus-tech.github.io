@@ -5,12 +5,16 @@ const FEED_TYPES = new Set([
   "page-updated",
   "claim-not-checkable",
   "duplicate-merged",
+  "research-no-relevant-hit",
+  "research-skipped-empty-query",
 ]);
 
 const TYPE_LABEL = {
   "page-updated": "Updated",
   "claim-not-checkable": "Skipped",
   "duplicate-merged": "Merged",
+  "research-no-relevant-hit": "No match",
+  "research-skipped-empty-query": "No query",
 };
 
 const SHEET_KEY = "cntxt_moments_open_v1";
@@ -26,12 +30,111 @@ const EMPTY_HERO_LIVE_NO_FACTS =
 const EMPTY_HERO_SKIPPED =
   '<p class="muted">We could not verify this from Wikipedia. Try a specific date, name, or number.</p>';
 
+const EMPTY_HERO_WAITING =
+  '<p class="muted insight-deck__empty">Finish the sentence (name, date, or number).</p>';
+
+const FEED_SKIP_TYPES = new Set([
+  "claim-not-checkable",
+  "research-no-relevant-hit",
+  "research-skipped-empty-query",
+]);
+
+function latestTimelineEvent(timeline, types) {
+  const want = new Set(types);
+  for (let i = timeline.length - 1; i >= 0; i -= 1) {
+    const event = timeline[i];
+    if (want.has(event.type)) return event;
+  }
+  return null;
+}
+
+/** @param {{ pages?: unknown[], timeline?: { type: string, mediaMs?: number, detail?: string, message?: string }[] } | null | undefined} snapshot */
+export function deriveLiveStatus(snapshot, ctx = {}) {
+  const isLive = Boolean(ctx.isLive);
+  if (!isLive) return { state: "idle" };
+
+  const pages = snapshot?.pages ?? [];
+  const timeline = snapshot?.timeline ?? [];
+  const partial = String(ctx.partialText ?? "").trim();
+  const withFacts = pages.filter((p) => (p.facts?.length ?? 0) > 0);
+  if (withFacts.length > 0) return { state: "insight" };
+
+  const skipped = latestTimelineEvent(timeline, ["claim-not-checkable"]);
+  const noMatch = latestTimelineEvent(timeline, [
+    "research-no-relevant-hit",
+    "research-skipped-empty-query",
+  ]);
+  const skippedMs = skipped?.mediaMs ?? -1;
+  const noMatchMs = noMatch?.mediaMs ?? -1;
+
+  if (skipped && skippedMs >= noMatchMs) {
+    return { state: "skipped", detail: String(skipped.detail ?? skipped.message ?? "").trim() };
+  }
+  if (noMatch) return { state: "noMatch" };
+  if (partial) return { state: "hearing", partial };
+
+  const lastEvent = timeline.length ? timeline[timeline.length - 1] : null;
+  if (!partial && lastEvent?.type === "topic-grouped") {
+  const pageEvent = [...timeline]
+      .reverse()
+      .find((e) => e.type === "page-created" || e.type === "page-updated");
+    const topicMs = lastEvent.mediaMs ?? 0;
+    const pageMs = pageEvent?.mediaMs ?? -1;
+    if (pageMs < topicMs) return { state: "researching" };
+  }
+  const pendingFacts = pages.find((p) => !(p.facts?.length ?? 0));
+  if (!partial && pendingFacts && lastEvent?.type !== "claim-not-checkable") {
+    return { state: "researching" };
+  }
+
+  const feedish = timeline.some((e) => FEED_TYPES.has(e.type));
+  if (pages.length === 0 && !feedish && !partial) return { state: "waitingSentence" };
+  return { state: "waitingSentence" };
+}
+
+function deckEmptyHtml(status) {
+  const wrap = (inner) => inner.replace('class="muted"', 'class="muted insight-deck__empty"');
+  switch (status.state) {
+    case "hearing": {
+      const quote = escapeHtml(truncate(status.partial ?? "", HOOK_MAX));
+      return `<p class="muted insight-deck__empty">Hearing you…</p>${
+        quote ? `<p class="muted insight-deck__partial">${quote}</p>` : ""
+      }`;
+    }
+    case "researching":
+      return '<p class="muted insight-deck__empty">Researching on Wikipedia…</p>';
+    case "waitingSentence":
+      return EMPTY_HERO_WAITING;
+    case "skipped": {
+      const base = wrap(EMPTY_HERO_SKIPPED);
+      if (status.detail && status.detail !== "not checkable") {
+        return `${base}<p class="muted skip-reason">${escapeHtml(status.detail)}</p>`;
+      }
+      return base;
+    }
+    case "noMatch":
+      return wrap(EMPTY_HERO_SKIPPED);
+    case "idle":
+      return wrap(EMPTY_HERO);
+    default:
+      return wrap(EMPTY_HERO_LIVE_NO_FACTS);
+  }
+}
+
 function escapeHtml(text) {
   return String(text)
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+}
+
+function sourceDomain(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "Source";
+  }
 }
 
 function truncate(text, max) {
@@ -141,10 +244,15 @@ function spokenHook(page) {
 
 /**
  * @param {Record<string, HTMLElement | null | undefined>} refs
- * @param {{ mode?: 'live' | 'session' }} [options]
+ * @param {{ mode?: 'live' | 'session', presentation?: boolean }} [options]
  */
 export function createInsightWorkspace(refs, options = {}) {
   const live = (options.mode ?? "live") === "live";
+  const presentationEnabled =
+    live &&
+    (options.presentation === true ||
+      refs.detailEl?.dataset.presentation === "v1" ||
+      document.querySelector("#topic-detail")?.dataset.presentation === "v1");
 
   const workspaceEl = refs.workspaceEl;
   const feedEl = refs.feedEl;
@@ -157,6 +265,7 @@ export function createInsightWorkspace(refs, options = {}) {
   const btnCloseMoments = refs.btnCloseMoments;
   const btnPrev = refs.btnPrev;
   const btnNext = refs.btnNext;
+  const btnTimeline = refs.btnTimeline ?? null;
   const researchNote = refs.researchNote ?? null;
   const sessionMeta = refs.sessionMeta ?? null;
 
@@ -172,13 +281,39 @@ export function createInsightWorkspace(refs, options = {}) {
   let momentsOpen = false;
   let ready = false;
   let lastSnapshot = null;
-  let autoOpenedMoments = false;
+  let livePartialText = "";
+  let sessionIsLive = live;
+  let lastHeroPageId = null;
+  const factCountsByPage = new Map();
+  const seenFeedKeys = new Set();
+
+  function feedEventKey(event) {
+    return `${event.type}|${event.refId ?? ""}|${event.mediaMs ?? 0}|${String(event.claim ?? "").slice(0, 80)}`;
+  }
+
+  function markEnterAnimation(el) {
+    if (!el || !live) return;
+    el.dataset.animate = "enter";
+    window.setTimeout(() => {
+      delete el.dataset.animate;
+    }, 480);
+  }
+
+  function syncBrowseAffordance() {
+    if (!btnBrowse) return;
+    const desktop = window.matchMedia("(min-width: 821px)").matches;
+    const railVisible = Boolean(momentsPanel && !momentsPanel.hidden);
+    btnBrowse.hidden = !live && desktop && railVisible;
+  }
 
   function setMomentsOpen(open) {
     momentsOpen = open;
     workspaceEl?.classList.toggle("moments-open", open);
     btnBrowse?.setAttribute("aria-expanded", String(open));
-    if (window.matchMedia("(max-width: 820px)").matches) {
+    btnTimeline?.setAttribute("aria-expanded", String(open));
+    if (live) {
+      if (momentsPanel) momentsPanel.hidden = !open;
+    } else if (window.matchMedia("(max-width: 820px)").matches) {
       if (momentsPanel) momentsPanel.hidden = !open;
     } else if (momentsPanel) {
       momentsPanel.hidden = false;
@@ -188,6 +323,8 @@ export function createInsightWorkspace(refs, options = {}) {
     } catch {
       /* ignore */
     }
+    if (live) refreshLiveChrome();
+    syncBrowseAffordance();
   }
 
   function eventMatchesFilter(event) {
@@ -252,11 +389,38 @@ export function createInsightWorkspace(refs, options = {}) {
       li.dataset.refId = event.refId ?? "";
       const badge = TYPE_LABEL[event.type];
       const speaker = formatSpeaker(page?.currentSpeaker ?? event.speaker ?? "", live);
+      const claimLine = event.claim
+        ? `<p class="row-claim">${escapeHtml(truncate(event.claim, HOOK_MAX))}</p>`
+        : page?.currentClaim
+          ? `<p class="row-claim">${escapeHtml(truncate(page.currentClaim, HOOK_MAX))}</p>`
+          : "";
+      const fact = page?.facts?.[0];
+      const factLine = fact
+        ? `<p class="row-fact">${escapeHtml(truncate(fact.text, HEADLINE_MAX))}</p>`
+        : "";
+      const sourceLine =
+        fact?.sourceUrl && live
+          ? `<a class="row-source" href="${escapeHtml(fact.sourceUrl)}" rel="noopener noreferrer" target="_blank">${escapeHtml(
+              sourceDomain(fact.sourceUrl),
+            )}</a>`
+          : "";
+      const label = feedRowLabel(event, page);
       li.innerHTML = `<time>${formatClock(event.mediaMs ?? 0)}</time>${
         badge ? `<span class="badge">${escapeHtml(badge)}</span>` : ""
       }${speaker ? `<span class="row-speaker">${escapeHtml(speaker)}</span>` : ""}<span class="row-label">${escapeHtml(
-        feedRowLabel(event, page),
-      )}</span>`;
+        label,
+      )}</span>${claimLine}${factLine}${sourceLine}`;
+      const key = feedEventKey(event);
+      if (!seenFeedKeys.has(key)) {
+        seenFeedKeys.add(key);
+        if (live) li.dataset.animate = "enter";
+      }
+      if (live && event.refId && event.refId === selectedId) {
+        li.dataset.flash = "true";
+        window.setTimeout(() => {
+          delete li.dataset.flash;
+        }, 520);
+      }
       li.tabIndex = 0;
       li.addEventListener("click", () => selectPage(event.refId, false));
       li.addEventListener("keydown", (e) => {
@@ -270,22 +434,336 @@ export function createInsightWorkspace(refs, options = {}) {
     }
   }
 
-  function renderInsightHero(page) {
-    if (!detailEl) return;
-    if (!page) {
-      detailEl.innerHTML = EMPTY_HERO;
-      return;
-    }
-    const facts = (page.facts ?? []).map(
-      (fact, i) => `<li class="fact-card">
+  function slideFactsHtml(page, pageId, prevFactCount) {
+    const factsList = page.facts ?? [];
+    const facts = factsList.map((fact, i) => {
+      const animateAttrs =
+        live && i >= prevFactCount ? ` data-animate="enter" style="--stagger:${i - prevFactCount}"` : "";
+      return `<li class="fact-card"${animateAttrs}>
         <div class="fact-card__head">
           <span class="fact-card__index" aria-hidden="true">${i + 1}</span>
         </div>
         <p class="fact-card__text">${escapeHtml(fact.text)}</p>
         <a class="fact-card__source" href="${escapeHtml(fact.sourceUrl)}" rel="noopener noreferrer" target="_blank">Source</a>
-      </li>`,
+      </li>`;
+    });
+    const skipped = live && Boolean(skippedClaimEventForPage(page));
+    if (facts.length) {
+      return `<ol class="facts-list" aria-label="Cited facts">${facts.join("")}</ol>`;
+    }
+    if (live) {
+      return skipped ? skippedHeroCopy(page) : EMPTY_HERO_LIVE_NO_FACTS;
+    }
+    return `<p class="muted">No cited facts on this moment yet.</p>`;
+  }
+
+  function primarySourceFact(page) {
+    const facts = page?.facts ?? [];
+    return facts[0] ?? null;
+  }
+
+  function supportingLinesHtml(page, presentation) {
+    const facts = page?.facts ?? [];
+    const heroes = new Set((presentation?.datapoints ?? []).map((d) => d.factIndex));
+    const lines = [];
+    facts.forEach((fact, i) => {
+      if (heroes.has(i)) return;
+      const text = truncate(fact.text ?? "", 140);
+      if (text) lines.push(`<li>${escapeHtml(text)}</li>`);
+    });
+    if (!lines.length) return "";
+    return `<ul class="topic-slide__support" aria-label="Supporting context">${lines.slice(0, 2).join("")}</ul>`;
+  }
+
+  function heroStatHtml(datapoint, secondary = false) {
+    if (!datapoint) return "";
+    const cls = secondary
+      ? "topic-slide__hero-stat topic-slide__hero-stat--secondary"
+      : "topic-slide__hero-stat";
+    const unit = datapoint.unit
+      ? `<span class="topic-slide__hero-unit">${escapeHtml(datapoint.unit)}</span>`
+      : "";
+    return `<p class="${cls}" data-animate="enter"><span class="topic-slide__hero-value">${escapeHtml(datapoint.value)}</span>${unit}</p>`;
+  }
+
+  function visualBlockHtml(page, presentation) {
+    const status = presentation?.imageStatus;
+    if (presentation?.heroImageUrl) {
+      const w = presentation.thumbWidth ?? 640;
+      const h = presentation.thumbHeight ?? 480;
+      const alt = escapeHtml(presentation.heroImageAlt ?? page.title ?? "Topic image");
+      const credit = presentation.heroImageCredit
+        ? `<p class="topic-slide__credit">${escapeHtml(presentation.heroImageCredit)}</p>`
+        : "";
+      return `<div class="topic-slide__visual"><img class="topic-slide__img" src="${escapeHtml(presentation.heroImageUrl)}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async">${credit}</div>`;
+    }
+    const loading = status === "loading" || (live && !status && (page.facts?.length ?? 0) > 0);
+    const cls = loading
+      ? "topic-slide__visual topic-slide__visual--placeholder topic-slide__visual--loading"
+      : "topic-slide__visual topic-slide__visual--placeholder";
+    return `<div class="${cls}" aria-hidden="true"></div>`;
+  }
+
+  function buildPresentationSlideHtml(page, prevFactCount = 0) {
+    const presentation = page?.presentation ?? {};
+    const factsList = page?.facts ?? [];
+    const speakerLabel = formatSpeaker(page.currentSpeaker, live);
+    const eyebrow = speakerLabel
+      ? `${escapeHtml(speakerLabel)} · ${formatClock(page.createdAtMs)}`
+      : formatClock(page.createdAtMs);
+    const title = insightHeadline(page, live);
+    const heroes = presentation.datapoints ?? [];
+    const insightText =
+      factsList[heroes[0]?.factIndex ?? 0]?.text ?? factsList[0]?.text ?? "";
+    const insightBlock = insightText
+      ? `<p class="topic-slide__insight">${escapeHtml(truncate(insightText, 220))}</p>`
+      : "";
+    const source = primarySourceFact(page);
+    const sourceBlock = source?.sourceUrl
+      ? `<a class="topic-slide__source" href="${escapeHtml(source.sourceUrl)}" rel="noopener noreferrer" target="_blank">Source · ${escapeHtml(sourceDomain(source.sourceUrl))}</a>`
+      : "";
+    const legacyFacts = slideFactsHtml(page, page.id, prevFactCount);
+    return `
+    <div class="topic-slide__visual-wrap">${visualBlockHtml(page, presentation)}</div>
+    <div class="topic-slide__body">
+      <p class="topic-slide__eyebrow">${eyebrow}</p>
+      <h3 class="topic-slide__title">${escapeHtml(title)}</h3>
+      ${heroStatHtml(heroes[0], false)}
+      ${heroStatHtml(heroes[1], true)}
+      ${insightBlock}
+      ${supportingLinesHtml(page, presentation)}
+      ${sourceBlock}
+    </div>
+    <div class="topic-slide__legacy-facts sr-only" aria-label="All citations">${legacyFacts}</div>
+  `;
+  }
+
+  function buildSlideFrameHtml(page, prevFactCount = 0) {
+    const pageId = page?.id;
+    if (live && presentationEnabled && (page?.facts?.length ?? 0) > 0) {
+      return buildPresentationSlideHtml(page, prevFactCount);
+    }
+    const factsBlock = slideFactsHtml(page, pageId, prevFactCount);
+    const hook = spokenHook(page);
+    const hookBlock = hook ? `<p class="spoken-hook">"${escapeHtml(hook)}"</p>` : "";
+    const speakerLabel = formatSpeaker(page.currentSpeaker, live);
+    const speakerLine = speakerLabel
+      ? `<p class="speaker">${escapeHtml(speakerLabel)} · ${formatClock(page.createdAtMs)}</p>`
+      : `<p class="speaker">${formatClock(page.createdAtMs)}</p>`;
+    const title = insightHeadline(page, live);
+    return `
+    ${speakerLine}
+    <h3 class="topic-slide__title">${escapeHtml(title)}</h3>
+    ${factsBlock}
+    ${hookBlock}
+  `;
+  }
+
+  function clearDeckEmpty() {
+    if (!detailEl) return;
+    const empty = detailEl.querySelector(".insight-deck__empty");
+    if (empty) empty.remove();
+  }
+
+  function showDeckEmpty() {
+    if (!detailEl || !live) return;
+    if (detailEl.querySelector(".topic-slide")) return;
+    const status = deriveLiveStatus(lastSnapshot, {
+      partialText: livePartialText,
+      isLive: sessionIsLive,
+    });
+    detailEl.innerHTML = deckEmptyHtml(status);
+  }
+
+  function refreshLiveChrome() {
+    if (!live) return;
+    const snapshot = lastSnapshot ?? { pages: [], timeline: [] };
+    const status = deriveLiveStatus(snapshot, {
+      partialText: livePartialText,
+      isLive: sessionIsLive,
+    });
+    const lookups = (snapshot.researchRequests ?? 0) + (snapshot.researchCacheHits ?? 0);
+    const insightCount = (snapshot.pages ?? []).filter((p) => (p.facts?.length ?? 0) > 0).length;
+    const skippedCount = feedEvents.filter((e) => FEED_SKIP_TYPES.has(e.type)).length;
+
+    if (sessionMeta) {
+      if (!sessionIsLive) {
+        sessionMeta.textContent = "Mic idle · tap Record when you are ready";
+      } else {
+        switch (status.state) {
+          case "hearing":
+            sessionMeta.textContent = "Hearing you…";
+            break;
+          case "researching":
+            sessionMeta.textContent = "Researching on Wikipedia…";
+            break;
+          case "waitingSentence":
+            sessionMeta.textContent = "Finish a checkable sentence";
+            break;
+          case "skipped":
+            sessionMeta.textContent = "Last claim skipped · open Moments for why";
+            break;
+          case "noMatch":
+            sessionMeta.textContent = "No on-topic Wikipedia match for the last claim";
+            break;
+          case "insight":
+            sessionMeta.textContent = `${insightCount} insight${insightCount === 1 ? "" : "s"} so far · live`;
+            break;
+          default:
+            sessionMeta.textContent = "Live · insights appear as you speak";
+        }
+      }
+    }
+
+    const researchTrigger = document.getElementById("session-research-trigger");
+    if (researchNote) {
+      let body = "Wikipedia · 0 lookups";
+      if (!sessionIsLive) {
+        body = "Wikipedia · 0 lookups";
+      } else if (status.state === "skipped") {
+        body = "Last claim skipped · open Moments for why";
+      } else if (status.state === "noMatch") {
+        body = "No on-topic Wikipedia match for the last claim";
+      } else {
+        body = `Wikipedia · ${lookups} lookup${lookups === 1 ? "" : "s"}`;
+      }
+      researchNote.textContent = body;
+      if (researchTrigger) {
+        const short =
+          lookups > 0
+            ? `Session details, ${lookups} Wikipedia lookup${lookups === 1 ? "" : "s"}`
+            : "Session details, Wikipedia on standby";
+        researchTrigger.setAttribute("aria-label", short);
+      }
+    }
+
+    if (momentsPeek) {
+      if (insightCount > 0 || skippedCount > 0) {
+        momentsPeek.textContent = `${insightCount} insight${insightCount === 1 ? "" : "s"} · ${skippedCount} skipped`;
+      } else if (sessionIsLive) {
+        momentsPeek.textContent = "Moments list insights and skips as you talk";
+      } else {
+        momentsPeek.textContent = "";
+      }
+    }
+
+    if (btnTimeline) {
+      const hasFeed = feedEvents.length > 0;
+      btnTimeline.classList.toggle("has-moments-badge", hasFeed && !momentsOpen);
+    }
+
+    if ((snapshot.pages ?? []).length === 0 && detailEl && !detailEl.querySelector(".topic-slide")) {
+      showDeckEmpty();
+    }
+  }
+
+  function updateLiveContext(ctx = {}) {
+    if (typeof ctx.partialText === "string") livePartialText = ctx.partialText;
+    if (typeof ctx.isLive === "boolean") sessionIsLive = ctx.isLive;
+    refreshLiveChrome();
+  }
+
+  function upsertSlide(page, { isNew = false } = {}) {
+    if (!detailEl || !page?.id) return;
+    clearDeckEmpty();
+    const pageId = page.id;
+    const prevFactCount = factCountsByPage.get(pageId) ?? 0;
+    const factsList = page.facts ?? [];
+    factCountsByPage.set(pageId, factsList.length);
+    let slide = detailEl.querySelector(`.topic-slide[data-page-id="${CSS.escape(pageId)}"]`);
+    if (!slide) {
+      slide = document.createElement("article");
+      slide.className = "topic-slide";
+      slide.dataset.pageId = pageId;
+      detailEl.appendChild(slide);
+      isNew = true;
+    }
+    const skipped = live && Boolean(skippedClaimEventForPage(page));
+    slide.classList.toggle("insight-hero--skipped", skipped);
+    const frame = document.createElement("div");
+    const usePresent =
+      live && presentationEnabled && (factsList.length ?? 0) > 0;
+    frame.className = usePresent
+      ? "topic-slide__frame topic-slide__frame--present"
+      : "topic-slide__frame";
+    frame.innerHTML = buildSlideFrameHtml(page, isNew ? 0 : prevFactCount);
+    slide.replaceChildren(frame);
+    if (isNew) {
+      slide.dataset.animate = "enter";
+      markEnterAnimation(slide);
+    }
+    if (live) {
+      for (const card of slide.querySelectorAll(".fact-card[data-animate='enter']")) {
+        markEnterAnimation(card);
+      }
+    }
+  }
+
+  function syncDeckClasses() {
+    if (!detailEl || !live) return;
+    const idx = selectedId ? pageOrder.indexOf(selectedId) : -1;
+    for (const id of pageOrder) {
+      const slide = detailEl.querySelector(`.topic-slide[data-page-id="${CSS.escape(id)}"]`);
+      if (!slide) continue;
+      const slideIdx = pageOrder.indexOf(id);
+      slide.classList.toggle("is-active", id === selectedId);
+      slide.classList.toggle("is-prior", idx >= 0 && slideIdx < idx);
+      slide.classList.remove("is-building");
+      if (id === selectedId) {
+        const page = pageById.get(id);
+        const hasFacts = (page?.facts?.length ?? 0) > 0;
+        const skipped = Boolean(skippedClaimEventForPage(page));
+        const imageLoading =
+          presentationEnabled &&
+          hasFacts &&
+          page.presentation?.imageStatus === "loading";
+        if (page && !hasFacts && !skipped) slide.classList.add("is-building");
+        else if (imageLoading) slide.classList.add("is-building");
+      }
+    }
+    const active = detailEl.querySelector(".topic-slide.is-active");
+    if (active) {
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      active.scrollIntoView({
+        inline: "center",
+        block: "nearest",
+        behavior: reduced ? "auto" : "smooth",
+      });
+    }
+  }
+
+  function renderInsightHero(page) {
+    if (!detailEl) return;
+    if (!page) {
+      lastHeroPageId = null;
+      detailEl.classList.remove("insight-hero--skipped");
+      delete detailEl.dataset.animate;
+      detailEl.innerHTML = EMPTY_HERO;
+      return;
+    }
+    const pageId = page.id;
+    const heroEnter = live && pageId && pageId !== lastHeroPageId;
+    if (pageId) lastHeroPageId = pageId;
+    const prevFactCount = factCountsByPage.get(pageId) ?? 0;
+    const factsList = page.facts ?? [];
+    factCountsByPage.set(pageId, factsList.length);
+    const facts = factsList.map(
+      (fact, i) => {
+        const animateAttrs =
+          live && i >= prevFactCount
+            ? ` data-animate="enter" style="--stagger:${i - prevFactCount}"`
+            : "";
+        return `<li class="fact-card"${animateAttrs}>
+        <div class="fact-card__head">
+          <span class="fact-card__index" aria-hidden="true">${i + 1}</span>
+        </div>
+        <p class="fact-card__text">${escapeHtml(fact.text)}</p>
+        <a class="fact-card__source" href="${escapeHtml(fact.sourceUrl)}" rel="noopener noreferrer" target="_blank">Source</a>
+      </li>`;
+      },
     );
     const skipped = live && Boolean(skippedClaimEventForPage(page));
+    detailEl.classList.toggle("insight-hero--skipped", skipped);
     const factsBlock = facts.length
       ? `<ol class="facts-list" aria-label="Cited facts">${facts.join("")}</ol>`
       : live
@@ -331,6 +809,12 @@ export function createInsightWorkspace(refs, options = {}) {
     ${transcriptBlock}
     ${presentBlock}
   `;
+    if (heroEnter) markEnterAnimation(detailEl);
+    if (live) {
+      for (const card of detailEl.querySelectorAll(".fact-card[data-animate='enter']")) {
+        markEnterAnimation(card);
+      }
+    }
   }
 
   function updateCarouselChrome() {
@@ -352,7 +836,13 @@ export function createInsightWorkspace(refs, options = {}) {
   function selectPage(pageId, writeHash = true) {
     if (!pageId || !pageById.has(pageId)) return;
     selectedId = pageId;
-    renderInsightHero(pageById.get(pageId));
+    const page = pageById.get(pageId);
+    if (live) {
+      upsertSlide(page);
+      syncDeckClasses();
+    } else {
+      renderInsightHero(page);
+    }
     for (const node of feedNodes) {
       node.classList.toggle("hot", node.dataset.refId === pageId);
     }
@@ -368,6 +858,11 @@ export function createInsightWorkspace(refs, options = {}) {
   }
 
   function initMomentsPanel() {
+    if (live) {
+      setMomentsOpen(false);
+      if (momentsPanel) momentsPanel.hidden = true;
+      return;
+    }
     const desktop = window.matchMedia("(min-width: 821px)").matches;
     let stored = false;
     try {
@@ -376,6 +871,7 @@ export function createInsightWorkspace(refs, options = {}) {
       stored = false;
     }
     setMomentsOpen(desktop || stored);
+    syncBrowseAffordance();
   }
 
   function revealWorkspace() {
@@ -385,7 +881,8 @@ export function createInsightWorkspace(refs, options = {}) {
     renderFeed();
     initMomentsPanel();
     if (!selectedId && pages.length === 0 && detailEl) {
-      detailEl.innerHTML = EMPTY_HERO;
+      if (live) showDeckEmpty();
+      else detailEl.innerHTML = EMPTY_HERO;
     }
     updateCarouselChrome();
   }
@@ -405,43 +902,54 @@ export function createInsightWorkspace(refs, options = {}) {
     renderFeed();
   }
 
-  function applySnapshot(snapshot) {
+  function applySnapshot(snapshot, ctx = {}) {
     lastSnapshot = snapshot;
+    if (typeof ctx.partialText === "string") livePartialText = ctx.partialText;
+    if (typeof ctx.isLive === "boolean") sessionIsLive = ctx.isLive;
     replaceSession(snapshot.pages ?? [], snapshot.timeline ?? []);
     const newest = [...(snapshot.timeline ?? [])]
       .reverse()
       .find((event) => event.type === "page-created" || event.type === "page-updated");
     revealWorkspace();
-    const createdCount = (snapshot.timeline ?? []).filter((event) => event.type === "page-created").length;
-    if (
-      live &&
-      !autoOpenedMoments &&
-      createdCount > 0 &&
-      window.matchMedia("(min-width: 821px)").matches
-    ) {
-      autoOpenedMoments = true;
-      setMomentsOpen(true);
+    if (live) {
+      for (const page of pages) {
+        const isNew = newest?.refId === page.id && newest?.type === "page-created";
+        upsertSlide(page, { isNew });
+      }
     }
     if (newest?.refId) {
       selectPage(newest.refId, false);
     } else if (pages.length === 0) {
       selectedId = null;
-      renderInsightHero(null);
+      if (live) showDeckEmpty();
+      else renderInsightHero(null);
       updateCarouselChrome();
+    } else if (live) {
+      syncDeckClasses();
     }
-    if (researchNote) {
-      const lookups = snapshot.researchRequests ?? 0;
-      researchNote.textContent = `Wikipedia · ${lookups} lookup${lookups === 1 ? "" : "s"}`;
-    }
-    if (sessionMeta) {
-      const n = snapshot.pages?.length ?? 0;
-      sessionMeta.textContent =
-        n > 0 ? `${n} insight${n === 1 ? "" : "s"} so far · live` : "Live · insights appear as you speak";
-    }
+    refreshLiveChrome();
   }
 
   function getLastSnapshot() {
     return lastSnapshot;
+  }
+
+  function patchPagePresentation(pageId, presentation) {
+    const page = pageById.get(pageId);
+    if (!page) return;
+    page.presentation = { ...(page.presentation ?? {}), ...presentation };
+    pageById.set(pageId, page);
+    pages = pages.map((p) => (p.id === pageId ? page : p));
+    if (lastSnapshot?.pages) {
+      lastSnapshot = {
+        ...lastSnapshot,
+        pages: lastSnapshot.pages.map((p) => (p.id === pageId ? page : p)),
+      };
+    }
+    const prevFactCount = factCountsByPage.get(pageId) ?? (page.facts?.length ?? 0);
+    upsertSlide(page, { isNew: false });
+    factCountsByPage.set(pageId, page.facts?.length ?? prevFactCount);
+    if (pageId === selectedId) syncDeckClasses();
   }
 
   if (searchEl) searchEl.addEventListener("input", () => renderFeed());
@@ -457,7 +965,9 @@ export function createInsightWorkspace(refs, options = {}) {
     });
   }
 
-  btnBrowse?.addEventListener("click", () => setMomentsOpen(!momentsOpen));
+  const toggleMoments = () => setMomentsOpen(!momentsOpen);
+  btnBrowse?.addEventListener("click", toggleMoments);
+  btnTimeline?.addEventListener("click", toggleMoments);
   btnCloseMoments?.addEventListener("click", () => setMomentsOpen(false));
   btnPrev?.addEventListener("click", () => moveTopic(-1));
   btnNext?.addEventListener("click", () => moveTopic(1));
@@ -484,7 +994,8 @@ export function createInsightWorkspace(refs, options = {}) {
   });
 
   if (detailEl && live) {
-    detailEl.innerHTML = EMPTY_HERO;
+    detailEl.classList.add("insight-deck");
+    showDeckEmpty();
   }
 
   return {
@@ -493,5 +1004,13 @@ export function createInsightWorkspace(refs, options = {}) {
     revealWorkspace,
     selectPage,
     moveTopic,
+    updateLiveContext,
+    patchPagePresentation,
+    deriveLiveStatus: (ctx) =>
+      deriveLiveStatus(lastSnapshot, {
+        partialText: livePartialText,
+        isLive: sessionIsLive,
+        ...ctx,
+      }),
   };
 }
