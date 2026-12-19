@@ -19,6 +19,7 @@
   <header class="cntxt-top">
     <div class="cntxt-top__inner">
       <a class="cntxt-brand" href="../../">CNTXT</a>
+      <div id="account-chip" class="account-chip" hidden aria-live="polite"></div>
       <nav aria-label="Session">
         <ul class="cntxt-top__nav">
           <li><a class="cntxt-link" href="../">Sessions</a></li>
@@ -31,7 +32,6 @@
   <main class="cntxt-main session-layout">
     <div class="session-head">
       <h1 id="session-title">Loading session…</h1>
-      <p class="session-mission">Cited topic pages you can browse like a presentation.</p>
       <p class="session-meta" id="session-meta"></p>
       <p class="debug-strip" id="debug-strip" hidden></p>
     </div>
@@ -95,17 +95,28 @@
 
   <footer class="cntxt-foot">
     <div class="cntxt-foot__inner">
-      <nav aria-label="Footer">
-        <ul class="cntxt-foot__nav">
-          <li><a href="../">Sessions</a></li>
-          <li><a href="../1992-debate/">Demo</a></li>
-          <li><a href="../help/saving-sessions.html">Help</a></li>
-        </ul>
-      </nav>
-      <p class="cntxt-foot__note" id="foot-note">Present mode opens the full deck. This demo uses a public-domain 1992 debate clip.</p>
+      <div class="cntxt-foot__grid">
+        <nav class="cntxt-foot__group" aria-label="Product">
+          <p class="cntxt-foot__label" id="foot-product">Product</p>
+          <ul class="cntxt-foot__nav" aria-labelledby="foot-product">
+            <li><a href="../">Sessions</a></li>
+            <li><a href="../record/">Record</a></li>
+          </ul>
+        </nav>
+        <nav class="cntxt-foot__group" aria-label="Help">
+          <p class="cntxt-foot__label" id="foot-help">Help</p>
+          <ul class="cntxt-foot__nav" aria-labelledby="foot-help">
+            <li><a href="../help/faq.html">Questions</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="cntxt-foot__legal">
+        <p class="cntxt-foot__copy">© <time data-cntxt-year></time> CNTXT. All rights reserved.</p>
+        <p class="cntxt-foot__note" id="foot-note">Demo uses a public-domain 1992 debate clip.</p>
+      </div>
     </div>
   </footer>
-
+  <script type="module" src="../../footer.js"></script>
   <script src="session.js" type="module"></script>
 </body>
 </html>
