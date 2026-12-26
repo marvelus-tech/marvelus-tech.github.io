@@ -1,4 +1,4 @@
-import { apiFetch } from "./app/api-client.js";
+import { apiFetch } from "../app/api-client.js";
 
 async function loadConfig(apiConfigPath) {
   try {
