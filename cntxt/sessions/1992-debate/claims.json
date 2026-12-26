@@ -1616,13 +1616,13 @@
   },
   {
     "id": "claim-86",
-    "type": "factual",
-    "checkable": true,
+    "type": "opinion",
+    "checkable": false,
     "speaker": "George H. W. Bush",
     "startMs": 608245,
     "endMs": 613735,
     "text": "Now, whether it's character or judgment, whatever it is, I have a big difference here on this issue.",
-    "topicId": "topic-40",
+    "topicId": null,
     "occurrences": [
       {
         "claimId": "claim-86",
@@ -1679,7 +1679,7 @@
     "startMs": 622832,
     "endMs": 624461,
     "text": "And they all say, well, it was a long time ago.",
-    "topicId": "topic-41",
+    "topicId": "topic-40",
     "occurrences": [
       {
         "claimId": "claim-89",
@@ -1698,7 +1698,7 @@
     "startMs": 625520,
     "endMs": 626985,
     "text": "Say I made a terrible mistake.",
-    "topicId": "topic-42",
+    "topicId": "topic-41",
     "occurrences": [
       {
         "claimId": "claim-90",
@@ -1736,7 +1736,7 @@
     "startMs": 640277,
     "endMs": 646430,
     "text": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era.",
-    "topicId": "topic-43",
+    "topicId": "topic-42",
     "occurrences": [
       {
         "claimId": "claim-92",
@@ -1847,13 +1847,32 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Ross Perot",
+    "startMs": 692574,
+    "endMs": 698999,
+    "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
+    "topicId": "topic-43",
+    "occurrences": [
+      {
+        "claimId": "claim-98",
+        "startMs": 692574,
+        "endMs": 698999,
+        "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
+        "speaker": "Ross Perot"
+      }
+    ]
+  },
+  {
+    "id": "claim-99",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Ross Perot",
     "startMs": 699882,
     "endMs": 708909,
     "text": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
     "topicId": "topic-44",
     "occurrences": [
       {
-        "claimId": "claim-98",
+        "claimId": "claim-99",
         "startMs": 699882,
         "endMs": 708909,
         "text": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
@@ -1862,7 +1881,7 @@
     ]
   },
   {
-    "id": "claim-99",
+    "id": "claim-100",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1872,7 +1891,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-99",
+        "claimId": "claim-100",
         "startMs": 709680,
         "endMs": 711576,
         "text": "If you make it as a young man, time passes.",
@@ -1881,7 +1900,7 @@
     ]
   },
   {
-    "id": "claim-100",
+    "id": "claim-101",
     "type": "prediction",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1891,7 +1910,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-100",
+        "claimId": "claim-101",
         "startMs": 712250,
         "endMs": 725886,
         "text": "So I would say, just, you know, look at all three of us, decide who you think will do the job, pick that person in November, because believe me, as I've said before, the party's over and it's time for the cleanup crew.",
@@ -1900,7 +1919,7 @@
     ]
   },
   {
-    "id": "claim-101",
+    "id": "claim-102",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1910,7 +1929,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-101",
+        "claimId": "claim-102",
         "startMs": 726770,
         "endMs": 735776,
         "text": "And we do have to have change, and people who never take responsibility for anything when it happens on their watch and people who are in charge.",
@@ -1919,7 +1938,7 @@
     ]
   },
   {
-    "id": "claim-102",
+    "id": "claim-103",
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
@@ -1929,7 +1948,7 @@
     "topicId": "topic-45",
     "occurrences": [
       {
-        "claimId": "claim-102",
+        "claimId": "claim-103",
         "startMs": 744737,
         "endMs": 747574,
         "text": "Ross gave a good answer, but I've got to respond directly to Mr.",
@@ -1938,7 +1957,7 @@
     ]
   },
   {
-    "id": "claim-103",
+    "id": "claim-104",
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
@@ -1948,29 +1967,10 @@
     "topicId": "topic-46",
     "occurrences": [
       {
-        "claimId": "claim-103",
+        "claimId": "claim-104",
         "startMs": 747702,
         "endMs": 751325,
         "text": "You have questioned my patriotism.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-104",
-    "type": "statistic",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 752047,
-    "endMs": 759629,
-    "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
-    "topicId": "topic-47",
-    "occurrences": [
-      {
-        "claimId": "claim-104",
-        "startMs": 752047,
-        "endMs": 759629,
-        "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -1980,35 +1980,35 @@
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 759982,
-    "endMs": 761796,
-    "text": "When over 50,000 other Americans did.",
-    "topicId": "topic-48",
+    "startMs": 752047,
+    "endMs": 759629,
+    "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
+    "topicId": "topic-47",
     "occurrences": [
       {
         "claimId": "claim-105",
-        "startMs": 759982,
-        "endMs": 761796,
-        "text": "When over 50,000 other Americans did.",
+        "startMs": 752047,
+        "endMs": 759629,
+        "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
         "speaker": "Bill Clinton"
       }
     ]
   },
   {
     "id": "claim-106",
-    "type": "factual",
+    "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 762310,
-    "endMs": 764927,
-    "text": "Now, I honor your service in World War II.",
-    "topicId": "topic-49",
+    "startMs": 759982,
+    "endMs": 761796,
+    "text": "When over 50,000 other Americans did.",
+    "topicId": "topic-48",
     "occurrences": [
       {
         "claimId": "claim-106",
-        "startMs": 762310,
-        "endMs": 764927,
-        "text": "Now, I honor your service in World War II.",
+        "startMs": 759982,
+        "endMs": 761796,
+        "text": "When over 50,000 other Americans did.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2018,13 +2018,32 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
+    "startMs": 762310,
+    "endMs": 764927,
+    "text": "Now, I honor your service in World War II.",
+    "topicId": "topic-49",
+    "occurrences": [
+      {
+        "claimId": "claim-107",
+        "startMs": 762310,
+        "endMs": 764927,
+        "text": "Now, I honor your service in World War II.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-108",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
     "startMs": 765264,
     "endMs": 773886,
     "text": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
     "topicId": "topic-50",
     "occurrences": [
       {
-        "claimId": "claim-107",
+        "claimId": "claim-108",
         "startMs": 765264,
         "endMs": 773886,
         "text": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
@@ -2033,7 +2052,7 @@
     ]
   },
   {
-    "id": "claim-108",
+    "id": "claim-109",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2043,29 +2062,10 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-108",
+        "claimId": "claim-109",
         "startMs": 775154,
         "endMs": 782025,
         "text": "But when Joe McCarthy went around this country attacking people's patriotism, he was wrong.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-109",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 782684,
-    "endMs": 787444,
-    "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
-    "topicId": "topic-51",
-    "occurrences": [
-      {
-        "claimId": "claim-109",
-        "startMs": 782684,
-        "endMs": 787444,
-        "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2075,13 +2075,32 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
+    "startMs": 782684,
+    "endMs": 787444,
+    "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
+    "topicId": "topic-51",
+    "occurrences": [
+      {
+        "claimId": "claim-110",
+        "startMs": 782684,
+        "endMs": 787444,
+        "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-111",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
     "startMs": 787912,
     "endMs": 790206,
     "text": "Your father was right to stand up to Joe McCarthy.",
     "topicId": "topic-52",
     "occurrences": [
       {
-        "claimId": "claim-110",
+        "claimId": "claim-111",
         "startMs": 787912,
         "endMs": 790206,
         "text": "Your father was right to stand up to Joe McCarthy.",
@@ -2090,7 +2109,7 @@
     ]
   },
   {
-    "id": "claim-111",
+    "id": "claim-112",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2100,7 +2119,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-111",
+        "claimId": "claim-112",
         "startMs": 790594,
         "endMs": 792435,
         "text": "You were wrong to attack my patriotism.",
@@ -2109,7 +2128,7 @@
     ]
   },
   {
-    "id": "claim-112",
+    "id": "claim-113",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2119,7 +2138,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-112",
+        "claimId": "claim-113",
         "startMs": 792972,
         "endMs": 799103,
         "text": "I was opposed to the war, but I love my country, and we need a president who will bring this country together, not divide it.",
@@ -2128,7 +2147,7 @@
     ]
   },
   {
-    "id": "claim-113",
+    "id": "claim-114",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2138,7 +2157,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-113",
+        "claimId": "claim-114",
         "startMs": 800278,
         "endMs": 801501,
         "text": "I want to lead a unified country.",
@@ -2147,47 +2166,21 @@
     ]
   },
   {
-    "id": "claim-114",
-    "type": "statistic",
+    "id": "claim-115",
+    "type": "factual",
     "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 829536,
-    "endMs": 834631,
-    "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
+    "speaker": "Ann Compton (panelist)",
+    "startMs": 814137,
+    "endMs": 828142,
+    "text": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase.",
     "topicId": "topic-53",
     "occurrences": [
       {
-        "claimId": "claim-114",
-        "startMs": 829536,
-        "endMs": 834631,
-        "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
-        "speaker": "Bill Clinton"
-      },
-      {
-        "claimId": "claim-118",
-        "startMs": 861113,
-        "endMs": 868681,
-        "text": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-115",
-    "type": "statistic",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 835288,
-    "endMs": 839919,
-    "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
-    "topicId": "topic-54",
-    "occurrences": [
-      {
         "claimId": "claim-115",
-        "startMs": 835288,
-        "endMs": 839919,
-        "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
-        "speaker": "Bill Clinton"
+        "startMs": 814137,
+        "endMs": 828142,
+        "text": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase.",
+        "speaker": "Ann Compton (panelist)"
       }
     ]
   },
@@ -2196,13 +2189,58 @@
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 840818,
-    "endMs": 853095,
-    "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
+    "startMs": 829536,
+    "endMs": 834631,
+    "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
     "topicId": "topic-54",
     "occurrences": [
       {
         "claimId": "claim-116",
+        "startMs": 829536,
+        "endMs": 834631,
+        "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
+        "speaker": "Bill Clinton"
+      },
+      {
+        "claimId": "claim-121",
+        "startMs": 861113,
+        "endMs": 868681,
+        "text": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-117",
+    "type": "statistic",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 835288,
+    "endMs": 839919,
+    "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
+    "topicId": "topic-55",
+    "occurrences": [
+      {
+        "claimId": "claim-117",
+        "startMs": 835288,
+        "endMs": 839919,
+        "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-118",
+    "type": "statistic",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 840818,
+    "endMs": 853095,
+    "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
+    "topicId": "topic-56",
+    "occurrences": [
+      {
+        "claimId": "claim-118",
         "startMs": 840818,
         "endMs": 853095,
         "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
@@ -2211,7 +2249,7 @@
     ]
   },
   {
-    "id": "claim-117",
+    "id": "claim-119",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2221,7 +2259,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-117",
+        "claimId": "claim-119",
         "startMs": 853528,
         "endMs": 856324,
         "text": "So that is where my income limit would trigger.",
@@ -2230,7 +2268,26 @@
     ]
   },
   {
-    "id": "claim-119",
+    "id": "claim-120",
+    "type": "statistic",
+    "checkable": true,
+    "speaker": "Ann Compton (panelist)",
+    "startMs": 856983,
+    "endMs": 860968,
+    "text": "So there would be no tax increases below $200,000.",
+    "topicId": "topic-57",
+    "occurrences": [
+      {
+        "claimId": "claim-120",
+        "startMs": 856983,
+        "endMs": 860968,
+        "text": "So there would be no tax increases below $200,000.",
+        "speaker": "Ann Compton (panelist)"
+      }
+    ]
+  },
+  {
+    "id": "claim-122",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2240,7 +2297,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-119",
+        "claimId": "claim-122",
         "startMs": 869034,
         "endMs": 877774,
         "text": "Then we want to give modest middle-class tax relief to restore some fairness, especially to middle-class people with families with incomes of under $60,000.",
@@ -2249,7 +2306,7 @@
     ]
   },
   {
-    "id": "claim-120",
+    "id": "claim-123",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2259,7 +2316,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-120",
+        "claimId": "claim-123",
         "startMs": 878416,
         "endMs": 892747,
         "text": "In addition to that, the money that I raise from upper-income people and from asking foreign corporations just to pay the same income on their income earned in America that American corporations do will be used to give incentives back to upper-income people.",
@@ -2268,7 +2325,7 @@
     ]
   },
   {
-    "id": "claim-121",
+    "id": "claim-124",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2278,67 +2335,10 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-121",
+        "claimId": "claim-124",
         "startMs": 893213,
         "endMs": 901215,
         "text": "I want to give people permanent incentives, an investment tax credit like President Kennedy and the Congress inaugurated in the early '60s to get industry moving again.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-122",
-    "type": "opinion",
-    "checkable": false,
-    "speaker": "Bill Clinton",
-    "startMs": 902034,
-    "endMs": 909056,
-    "text": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions.",
-    "topicId": null,
-    "occurrences": [
-      {
-        "claimId": "claim-122",
-        "startMs": 902034,
-        "endMs": 909056,
-        "text": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-123",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 909442,
-    "endMs": 911386,
-    "text": "We've got to have no more trickle-down.",
-    "topicId": "topic-55",
-    "occurrences": [
-      {
-        "claimId": "claim-123",
-        "startMs": 909442,
-        "endMs": 911386,
-        "text": "We've got to have no more trickle-down.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-124",
-    "type": "opinion",
-    "checkable": false,
-    "speaker": "Bill Clinton",
-    "startMs": 911450,
-    "endMs": 913989,
-    "text": "We don't need across-the-board tax cuts for the wealthy for nothing.",
-    "topicId": null,
-    "occurrences": [
-      {
-        "claimId": "claim-124",
-        "startMs": 911450,
-        "endMs": 913989,
-        "text": "We don't need across-the-board tax cuts for the wealthy for nothing.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2348,13 +2348,70 @@
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
+    "startMs": 902034,
+    "endMs": 909056,
+    "text": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions.",
+    "topicId": null,
+    "occurrences": [
+      {
+        "claimId": "claim-125",
+        "startMs": 902034,
+        "endMs": 909056,
+        "text": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-126",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 909442,
+    "endMs": 911386,
+    "text": "We've got to have no more trickle-down.",
+    "topicId": "topic-58",
+    "occurrences": [
+      {
+        "claimId": "claim-126",
+        "startMs": 909442,
+        "endMs": 911386,
+        "text": "We've got to have no more trickle-down.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-127",
+    "type": "opinion",
+    "checkable": false,
+    "speaker": "Bill Clinton",
+    "startMs": 911450,
+    "endMs": 913989,
+    "text": "We don't need across-the-board tax cuts for the wealthy for nothing.",
+    "topicId": null,
+    "occurrences": [
+      {
+        "claimId": "claim-127",
+        "startMs": 911450,
+        "endMs": 913989,
+        "text": "We don't need across-the-board tax cuts for the wealthy for nothing.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-128",
+    "type": "opinion",
+    "checkable": false,
+    "speaker": "Bill Clinton",
     "startMs": 914343,
     "endMs": 918745,
     "text": "We need to say, here's your tax incentive if you create American jobs the old-fashioned way.",
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-125",
+        "claimId": "claim-128",
         "startMs": 914343,
         "endMs": 918745,
         "text": "We need to say, here's your tax incentive if you create American jobs the old-fashioned way.",
@@ -2363,7 +2420,7 @@
     ]
   },
   {
-    "id": "claim-126",
+    "id": "claim-129",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2373,7 +2430,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-126",
+        "claimId": "claim-129",
         "startMs": 919003,
         "endMs": 922160,
         "text": "I'd like to create more millionaires than were created under Mr.",
@@ -2382,17 +2439,17 @@
     ]
   },
   {
-    "id": "claim-127",
+    "id": "claim-130",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 922208,
     "endMs": 928764,
     "text": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
-    "topicId": "topic-56",
+    "topicId": "topic-59",
     "occurrences": [
       {
-        "claimId": "claim-127",
+        "claimId": "claim-130",
         "startMs": 922208,
         "endMs": 928764,
         "text": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
@@ -2401,17 +2458,17 @@
     ]
   },
   {
-    "id": "claim-128",
+    "id": "claim-131",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 928812,
     "endMs": 931808,
     "text": "We're down 35,000 jobs in the private sector.",
-    "topicId": "topic-57",
+    "topicId": "topic-60",
     "occurrences": [
       {
-        "claimId": "claim-128",
+        "claimId": "claim-131",
         "startMs": 928812,
         "endMs": 931808,
         "text": "We're down 35,000 jobs in the private sector.",
