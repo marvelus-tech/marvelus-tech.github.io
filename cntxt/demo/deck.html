@@ -1,82 +1,23 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CNTXT | Presentation deck</title>
-<link rel="stylesheet" href="../shared.css">
-<style>
-  body.deck-shell { min-height: 100vh; font-size: 1.0625rem; line-height: 1.55; }
-  .deck-main { scroll-snap-type: y mandatory; padding: 1rem 0 6rem; }
-  .deck-page {
-    min-height: 80vh;
-    padding: 2.5rem var(--cntxt-gutter) 4rem;
-    scroll-snap-align: start;
-    max-width: var(--cntxt-measure);
-    margin: 0 auto;
-    box-sizing: border-box;
-  }
-  .deck-page h1 { font-size: clamp(1.35rem, 3vw, 1.75rem); font-weight: 700; letter-spacing: -0.02em; margin: 0.35rem 0 0.75rem; }
-  .deck-page h2 { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1.35rem 0 0.5rem; font-weight: 650; }
-  .deck-page .claim { font-size: clamp(1.15rem, 2.5vw, 1.45rem); max-width: 40rem; line-height: 1.4; }
-  .deck-page .eyebrow { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-  .deck-page .speaker { color: var(--muted); font-weight: 600; margin-top: 0.35rem; }
-  .deck-page ul, .deck-page ol { padding-left: 1.15rem; margin: 0.35rem 0; }
-  .deck-page li { margin: 0.45rem 0; }
-  .deck-page time, .deck-timeline .said { color: var(--muted); font-size: 0.92rem; }
-  .deck-page a { color: #714214; }
-  .deck-timeline { padding: 2rem var(--cntxt-gutter) 5rem; max-width: var(--cntxt-measure); margin: 0 auto; border-top: 1px solid var(--line); }
-  .deck-timeline h1 { font-size: 1.15rem; font-weight: 650; margin-bottom: 0.85rem; }
-  .deck-nav {
-    position: fixed; inset: auto 0 0; z-index: 25;
-    display: flex; justify-content: center; gap: 0.65rem;
-    padding: 0.85rem var(--cntxt-gutter);
-    border-top: 1px solid var(--line);
-    background: color-mix(in srgb, var(--paper) 94%, transparent);
-    backdrop-filter: blur(8px);
-  }
-  .deck-nav button { font: inherit; font-weight: 650; min-height: 2.75rem; padding: 0.55rem 1.1rem; border: 1px solid var(--line); background: var(--paper); cursor: pointer; }
-  .deck-nav button:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .deck-back { font-size: 0.72rem; }
-</style></head>
-<body class="cntxt-shell deck-shell">
-<header class="cntxt-top">
-  <div class="cntxt-top__inner">
-    <a class="cntxt-brand" href="../">CNTXT</a>
-    <nav aria-label="Deck">
-      <ul class="cntxt-top__nav">
-        <li><a class="cntxt-link deck-back" href="../sessions/1992-debate/">← Workspace</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-<main class="cntxt-main deck-main"><section id="page-topic-1" class="deck-page page">
-  <p class="eyebrow">Topic 1 of 3</p>
-  <h1>Solar Output Supplied</h1>
-  <p class="claim">Solar output supplied 40 percent of Spain&#39;s electricity at midday.</p>
-  <h2>Claims on this topic</h2>
-  <ol class="claims"><li><time>0:00</time> Solar output supplied 40 percent of Spain&#39;s electricity at midday.</li><li><time>0:05</time> Solar output supplied 40 percent of Spain&#39;s electricity at midday.</li></ol>
-  <h2>Cited facts</h2>
-  <ul><li>Solar power regularly sets daytime generation records in Spain. <a href="https://www.ree.es/en">Source</a></li><li>Spain publishes generation data through its national system operator. <a href="https://www.ree.es/en/datos/generation">Source</a></li><li>Solar generation changes throughout the day with available sunlight. <a href="https://www.iea.org/energy-system/renewables/solar-pv">Source</a></li></ul>
-  <h2>Why it matters</h2>
-  <p>This topic was selected because it contains a concrete claim worth checking.</p>
-</section>
-<section id="page-topic-2" class="deck-page page">
-  <p class="eyebrow">Topic 2 of 3</p>
-  <h1>City Council Approved</h1>
-  <p class="claim">The city council approved the harbor resilience bond.</p>
-  <h2>Cited facts</h2>
-  <ul><li>Municipal bonds can finance public infrastructure. <a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products">Source</a></li><li>Coastal resilience planning can include protection of public assets. <a href="https://oceanservice.noaa.gov/hazards/resilience/">Source</a></li><li>Council records are a primary source for local approvals. <a href="https://www.archives.gov/records-mgmt">Source</a></li></ul>
-  <h2>Why it matters</h2>
-  <p>This topic was selected because it contains a concrete claim worth checking.</p>
-</section>
-<section id="page-topic-3" class="deck-page page">
-  <p class="eyebrow">Topic 3 of 3</p>
-  <h1>Mars Sample Return</h1>
-  <p class="claim">The Mars sample return mission is planned for 2033.</p>
-  <h2>Cited facts</h2>
-  <ul><li>Mars Sample Return is intended to bring selected samples to Earth. <a href="https://science.nasa.gov/mission/mars-sample-return/">Source</a></li><li>Returned samples could be studied with instruments unavailable on Mars. <a href="https://science.nasa.gov/mars/">Source</a></li><li>Mission schedules can change as architecture and funding are reviewed. <a href="https://www.gao.gov/products/gao-24-106019">Source</a></li></ul>
-  <h2>Why it matters</h2>
-  <p>This topic was selected because it contains a concrete claim worth checking.</p>
-</section>
-<section class="deck-timeline timeline" aria-labelledby="timeline-heading"><h1 id="timeline-heading">Chronological timeline</h1><ol><li><time>1.2s</time> Created Solar Output Supplied<br><span class="said">Solar output supplied 40 percent of Spain&#39;s electricity at midday.</span></li><li><time>2.9s</time> Created City Council Approved<br><span class="said">The city council approved the harbor resilience bond.</span></li><li><time>4.7s</time> Created Mars Sample Return<br><span class="said">The Mars sample return mission is planned for 2033.</span></li><li><time>6.4s</time> Updated Solar Output Supplied<br><span class="said">Solar output supplied 40 percent of Spain&#39;s electricity at midday.</span></li></ol></section></main>
-<nav class="deck-nav" aria-label="Slide navigation"><button type="button" onclick="move(-1)">Previous</button><button type="button" onclick="move(1)">Next</button></nav>
-<script>const pages=[...document.querySelectorAll(".deck-page")];let current=0;function move(step){current=Math.max(0,Math.min(pages.length-1,current+step));pages[current]?.scrollIntoView({behavior:"smooth"})}</script>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNTXT | Presentation deck</title>
+  <meta name="description" content="CNTXT presentation deck for the public 1992 session demo.">
+  <link rel="canonical" href="https://marvelus-tech.github.io/cntxt/sessions/1992-debate/deck.html">
+  <meta name="theme-color" content="#f7f4ee">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+</head>
+<body>
+  <p>Opening the <a id="deck-link" href="../sessions/1992-debate/deck.html">1992 demo deck</a>…</p>
+  <script>
+    const target = new URL("../sessions/1992-debate/deck.html", location.href);
+    if (location.hash) target.hash = location.hash;
+    const link = document.getElementById("deck-link");
+    if (link) link.href = target.pathname + target.search + target.hash;
+    location.replace(target.href);
+  </script>
+</body>
+</html>
