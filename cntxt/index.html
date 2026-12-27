@@ -642,6 +642,8 @@
     if (topBar) topBar.classList.add("is-revealed")
   </script>
   <script type="module">
+    import { runAuthHandoff } from "./app/api-session.js";
+    await runAuthHandoff("./app/api-config.json", { signInPath: "./app/index.html" });
     const { mountAccountChip } = await import("./account-chip.js");
     await mountAccountChip({
       apiConfigPath: "./app/api-config.json",

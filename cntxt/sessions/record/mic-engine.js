@@ -2990,7 +2990,7 @@ var HybridLiveResearcher = class {
         this.trackRequest?.();
         const response = await this.fetchImpl(url, {
           method: "POST",
-          credentials: "include",
+          credentials: "omit",
           headers: { "content-type": "application/json", accept: "application/json" },
           body: JSON.stringify({
             text: claim.text,

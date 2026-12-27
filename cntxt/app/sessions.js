@@ -1,4 +1,7 @@
-import { apiFetch, loadApiConfig } from "./api-client.js";
+import { apiFetch, clearStoredSessionToken, loadApiConfig } from "./api-client.js";
+import { runAuthHandoff } from "./api-session.js";
+
+await runAuthHandoff("./api-config.json", { signInPath: "./index.html" });
 
 const statusEl = document.getElementById("status");
 const listEl = document.getElementById("session-list");
@@ -156,6 +159,7 @@ for (const btn of document.querySelectorAll(".view-switch__btn")) {
 document.getElementById("btn-logout")?.addEventListener("click", async () => {
   if (!apiBase) return;
   await apiFetch(apiBase, "/auth/logout", { method: "POST" });
+  clearStoredSessionToken(apiBase);
   location.replace("index.html");
 });
 
@@ -181,5 +185,6 @@ document.getElementById("btn-delete-account")?.addEventListener("click", async (
   if (!apiBase) return;
   if (!confirm("Delete your account and all saved sessions? This cannot be undone.")) return;
   await apiFetch(apiBase, "/api/account", { method: "DELETE" });
+  clearStoredSessionToken(apiBase);
   location.replace("index.html");
 });
