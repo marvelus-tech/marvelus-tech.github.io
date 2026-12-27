@@ -1,5 +1,11 @@
 /** Insight carousel, moments sheet, and hero. Shared by live record and baked sessions. */
 
+import {
+  isMeaningfulFactText,
+  isSnippetFragment,
+  pickBestCitationSentence,
+} from "./snippet-text.js";
+
 const FEED_TYPES = new Set([
   "page-created",
   "page-updated",
@@ -131,7 +137,12 @@ function escapeHtml(text) {
 
 function sourceDomain(url) {
   try {
-    return new URL(url).hostname.replace(/^www\./, "");
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    if (host === "wikipedia.org" || host.endsWith(".wikipedia.org")) return "Wikipedia";
+    if (host === "wikimedia.org" || host.endsWith(".wikimedia.org")) return "Wikimedia Commons";
+    if (host === "wikidata.org" || host.endsWith(".wikidata.org")) return "Wikidata";
+    if (host === "fec.gov" || host.endsWith(".fec.gov")) return "Federal Election Commission";
+    return host;
   } catch {
     return "Source";
   }
@@ -146,22 +157,29 @@ function truncate(text, max) {
 function firstSentence(text, max = HOOK_MAX) {
   const t = cleanSpokenQuote(text);
   if (!t) return "";
-  const match = t.match(/^[^.!?]+[.!?]+/);
-  const sentence = (match?.[0] ?? t).trim();
+  let sentence = pickBestCitationSentence(t);
+  if (isSnippetFragment(sentence)) sentence = t;
   return sentence.length > max ? truncate(sentence, max) : sentence;
 }
 
 function factDisplayText(fact) {
   const raw = String(fact?.text ?? "").trim();
   if (!raw) return "";
-  return firstSentence(raw, 280);
+  const hint = fact?.sourceTitle ?? "";
+  let sentence = pickBestCitationSentence(raw, hint);
+  if (!isMeaningfulFactText(sentence, hint)) {
+    sentence = pickBestCitationSentence(raw);
+  }
+  if (!isMeaningfulFactText(sentence, hint)) return "";
+  return sentence.length > 280 ? truncate(sentence, 280) : sentence;
 }
 
-function citationLabel(fact) {
+function citationLabel(fact, { preferSourceTitle = true } = {}) {
   const title = String(fact?.sourceTitle ?? "").trim();
-  if (title) return truncate(title, HEADLINE_MAX);
+  if (title && preferSourceTitle) return truncate(title, HEADLINE_MAX);
   const sentence = firstSentence(fact?.text ?? "", HEADLINE_MAX);
-  if (sentence) return sentence;
+  if (sentence && !isSnippetFragment(sentence)) return sentence;
+  if (title) return truncate(title, HEADLINE_MAX);
   return "Cited fact";
 }
 
@@ -204,9 +222,12 @@ function primaryClaimText(page) {
   return "";
 }
 
-function insightHeadline(page, liveMode = false) {
+function insightHeadline(page, liveMode = false, presentationMode = false) {
   if (!page) return "Moment";
   const fact = page.facts?.[0];
+  if (fact && presentationMode) {
+    return citationLabel(fact, { preferSourceTitle: true });
+  }
   if (fact) return citationLabel(fact);
   const claim = primaryClaimText(page);
   if (liveMode && claim) {
@@ -271,10 +292,10 @@ function spokenHook(page) {
 export function createInsightWorkspace(refs, options = {}) {
   const live = (options.mode ?? "live") === "live";
   const presentationEnabled =
-    live &&
-    (options.presentation === true ||
-      refs.detailEl?.dataset.presentation === "v1" ||
-      document.querySelector("#topic-detail")?.dataset.presentation === "v1");
+    options.presentation === true ||
+    refs.detailEl?.dataset.presentation === "v1" ||
+    document.querySelector("#topic-detail")?.dataset.presentation === "v1";
+  const showHeroStats = options.showHeroStats !== false;
 
   const workspaceEl = refs.workspaceEl;
   const feedEl = refs.feedEl;
@@ -305,6 +326,7 @@ export function createInsightWorkspace(refs, options = {}) {
   let lastSnapshot = null;
   let livePartialText = "";
   let sessionIsLive = live;
+  let recordPhase = "idle";
   let lastHeroPageId = null;
   const factCountsByPage = new Map();
   const seenFeedKeys = new Set();
@@ -328,11 +350,24 @@ export function createInsightWorkspace(refs, options = {}) {
     btnBrowse.hidden = live || (desktop && railVisible);
   }
 
+  function syncLiveRail(open) {
+    const rail = document.getElementById("record-rail");
+    if (!rail) return;
+    rail.classList.toggle("is-moments", open);
+    const transcriptTab = document.getElementById("btn-rail-transcript");
+    transcriptTab?.classList.toggle("is-on", !open);
+    transcriptTab?.setAttribute("aria-selected", open ? "false" : "true");
+    btnTimeline?.classList.toggle("is-on", open);
+    btnTimeline?.setAttribute("aria-selected", open ? "true" : "false");
+  }
+
   function setMomentsOpen(open) {
     momentsOpen = open;
-    workspaceEl?.classList.toggle("moments-open", open);
+    const liveRail = Boolean(document.getElementById("record-rail"));
+    workspaceEl?.classList.toggle("moments-open", open && !liveRail);
     btnBrowse?.setAttribute("aria-expanded", String(open));
     btnTimeline?.setAttribute("aria-expanded", String(open));
+    syncLiveRail(open);
     if (live) {
       if (momentsPanel) momentsPanel.hidden = !open;
     } else if (window.matchMedia("(max-width: 820px)").matches) {
@@ -459,7 +494,7 @@ export function createInsightWorkspace(refs, options = {}) {
   function factCardMarkup(fact, i, animateAttrs) {
     const sourceUrl = String(fact.sourceUrl ?? "").trim();
     const sourceLink = /^https?:\/\//i.test(sourceUrl)
-      ? `<a class="fact-card__source" href="${escapeHtml(sourceUrl)}" rel="noopener noreferrer" target="_blank">Source · ${escapeHtml(
+      ? `<a class="fact-card__source source-chip" href="${escapeHtml(sourceUrl)}" rel="noopener noreferrer" target="_blank">${escapeHtml(
           sourceDomain(sourceUrl),
         )}</a>`
       : "";
@@ -494,14 +529,15 @@ export function createInsightWorkspace(refs, options = {}) {
     return facts[0] ?? null;
   }
 
-  function supportingLinesHtml(page, presentation) {
+  function supportingLinesHtml(page, presentation, primaryFactIndex = 0) {
     const facts = page?.facts ?? [];
     const heroes = new Set((presentation?.datapoints ?? []).map((d) => d.factIndex));
     const lines = [];
     facts.forEach((fact, i) => {
+      if (i === primaryFactIndex) return;
       if (heroes.has(i)) return;
       const text = factDisplayText(fact);
-      if (text) lines.push(`<li>${escapeHtml(truncate(text, 140))}</li>`);
+      if (text) lines.push(`<li>${escapeHtml(text)}</li>`);
     });
     if (!lines.length) return "";
     return `<ul class="topic-slide__support" aria-label="Supporting context">${lines.slice(0, 2).join("")}</ul>`;
@@ -530,10 +566,8 @@ export function createInsightWorkspace(refs, options = {}) {
       return `<div class="topic-slide__visual"><img class="topic-slide__img" src="${escapeHtml(presentation.heroImageUrl)}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async">${credit}</div>`;
     }
     const loading = status === "loading" || (live && !status && (page.facts?.length ?? 0) > 0);
-    const cls = loading
-      ? "topic-slide__visual topic-slide__visual--placeholder topic-slide__visual--loading"
-      : "topic-slide__visual topic-slide__visual--placeholder";
-    return `<div class="${cls}" aria-hidden="true"></div>`;
+    if (!loading) return "";
+    return `<div class="topic-slide__visual topic-slide__visual--placeholder topic-slide__visual--loading" aria-hidden="true"></div>`;
   }
 
   function buildPresentationSlideHtml(page, prevFactCount = 0) {
@@ -543,37 +577,55 @@ export function createInsightWorkspace(refs, options = {}) {
     const eyebrow = speakerLabel
       ? `${escapeHtml(speakerLabel)} · ${formatClock(page.createdAtMs)}`
       : formatClock(page.createdAtMs);
-    const title = insightHeadline(page, live);
+    const title = insightHeadline(page, live, true);
     const heroes = presentation.datapoints ?? [];
-    const primaryFact = factsList[heroes[0]?.factIndex ?? 0] ?? factsList[0];
+    const primaryIdx = heroes[0]?.factIndex ?? 0;
+    const primaryFact = factsList[primaryIdx] ?? factsList[0];
     const insightText = primaryFact ? factDisplayText(primaryFact) : "";
-    const insightBlock = insightText
+    const titleNorm = normalizeForCompare(title);
+    const insightNorm = normalizeForCompare(insightText);
+    const showInsight =
+      insightText &&
+      insightNorm !== titleNorm &&
+      !(titleNorm && insightNorm.startsWith(titleNorm.replace(/…$/u, "").trimEnd()));
+    const factsFallback =
+      !showInsight && factsList.length
+        ? `<div class="topic-slide__facts-visible">${slideFactsHtml(page, page.id, prevFactCount)}</div>`
+        : "";
+    const insightBlock = showInsight
       ? `<p class="topic-slide__insight">${escapeHtml(insightText)}</p>`
       : "";
     const source = primarySourceFact(page);
     const sourceHref = String(source?.sourceUrl ?? "").trim();
     const sourceBlock = /^https?:\/\//i.test(sourceHref)
-      ? `<a class="topic-slide__source" href="${escapeHtml(sourceHref)}" rel="noopener noreferrer" target="_blank">Source · ${escapeHtml(sourceDomain(sourceHref))}</a>`
+      ? `<a class="topic-slide__source source-chip" href="${escapeHtml(sourceHref)}" rel="noopener noreferrer" target="_blank">${escapeHtml(sourceDomain(sourceHref))}</a>`
       : "";
-    const legacyFacts = slideFactsHtml(page, page.id, prevFactCount);
+    const legacyFacts =
+      showInsight || factsFallback
+        ? `<div class="topic-slide__legacy-facts sr-only" aria-label="All citations">${slideFactsHtml(page, page.id, prevFactCount)}</div>`
+        : "";
+    const visual = visualBlockHtml(page, presentation);
     return `
-    <div class="topic-slide__visual-wrap">${visualBlockHtml(page, presentation)}</div>
+    ${visual ? `<div class="topic-slide__visual-wrap">${visual}</div>` : ""}
     <div class="topic-slide__body">
-      <p class="topic-slide__eyebrow">${eyebrow}</p>
-      <h3 class="topic-slide__title">${escapeHtml(title)}</h3>
-      ${heroStatHtml(heroes[0], false)}
-      ${heroStatHtml(heroes[1], true)}
+      <div class="topic-slide__heading">
+        <p class="topic-slide__eyebrow">${eyebrow}</p>
+        <h3 class="topic-slide__title">${escapeHtml(title)}</h3>
+      </div>
+      ${showHeroStats ? heroStatHtml(heroes[0], false) : ""}
+      ${showHeroStats ? heroStatHtml(heroes[1], true) : ""}
       ${insightBlock}
-      ${supportingLinesHtml(page, presentation)}
+      ${factsFallback}
+      ${supportingLinesHtml(page, presentation, primaryIdx)}
       ${sourceBlock}
     </div>
-    <div class="topic-slide__legacy-facts sr-only" aria-label="All citations">${legacyFacts}</div>
+    ${legacyFacts}
   `;
   }
 
   function buildSlideFrameHtml(page, prevFactCount = 0) {
     const pageId = page?.id;
-    if (live && presentationEnabled && (page?.facts?.length ?? 0) > 0) {
+    if (presentationEnabled && (page?.facts?.length ?? 0) > 0) {
       return buildPresentationSlideHtml(page, prevFactCount);
     }
     const factsBlock = slideFactsHtml(page, pageId, prevFactCount);
@@ -594,8 +646,9 @@ export function createInsightWorkspace(refs, options = {}) {
 
   function clearDeckEmpty() {
     if (!detailEl) return;
-    const empty = detailEl.querySelector(".insight-deck__empty");
-    if (empty) empty.remove();
+    for (const node of detailEl.querySelectorAll(".insight-deck__empty, .insight-deck__partial")) {
+      node.remove();
+    }
   }
 
   function showDeckEmpty() {
@@ -620,8 +673,12 @@ export function createInsightWorkspace(refs, options = {}) {
     const skippedCount = feedEvents.filter((e) => FEED_SKIP_TYPES.has(e.type)).length;
 
     if (sessionMeta) {
-      if (!sessionIsLive) {
-        sessionMeta.textContent = "Mic idle · tap Record when you are ready";
+      if (recordPhase === "stopped") {
+        sessionMeta.textContent = "Session complete · save your insights or record again";
+      } else if (recordPhase === "paused") {
+        sessionMeta.textContent = "Recording paused. Tap Resume to continue.";
+      } else if (!sessionIsLive) {
+        sessionMeta.textContent = "Tap Record when you are ready to speak";
       } else {
         switch (status.state) {
           case "hearing":
@@ -693,6 +750,7 @@ export function createInsightWorkspace(refs, options = {}) {
   function updateLiveContext(ctx = {}) {
     if (typeof ctx.partialText === "string") livePartialText = ctx.partialText;
     if (typeof ctx.isLive === "boolean") sessionIsLive = ctx.isLive;
+    if (typeof ctx.recordPhase === "string") recordPhase = ctx.recordPhase;
     refreshLiveChrome();
   }
 
@@ -715,11 +773,14 @@ export function createInsightWorkspace(refs, options = {}) {
     slide.classList.toggle("insight-hero--skipped", skipped);
     const frame = document.createElement("div");
     const usePresent =
-      live && presentationEnabled && (factsList.length ?? 0) > 0;
+      presentationEnabled && (factsList.length ?? 0) > 0;
     frame.className = usePresent
       ? "topic-slide__frame topic-slide__frame--present"
       : "topic-slide__frame";
     frame.innerHTML = buildSlideFrameHtml(page, isNew ? 0 : prevFactCount);
+    if (usePresent && !frame.querySelector(".topic-slide__visual")) {
+      frame.classList.add("topic-slide__frame--no-image");
+    }
     slide.replaceChildren(frame);
     if (isNew) {
       slide.dataset.animate = "enter";
@@ -733,7 +794,7 @@ export function createInsightWorkspace(refs, options = {}) {
   }
 
   function syncDeckClasses() {
-    if (!detailEl || !live) return;
+    if (!detailEl || (!live && !presentationEnabled)) return;
     const idx = selectedId ? pageOrder.indexOf(selectedId) : -1;
     for (const id of pageOrder) {
       const slide = detailEl.querySelector(`.topic-slide[data-page-id="${CSS.escape(id)}"]`);
@@ -843,14 +904,17 @@ export function createInsightWorkspace(refs, options = {}) {
   }
 
   function updateCarouselChrome() {
+    const deckNav = document.getElementById("deck-nav");
+    const showNav = pageOrder.length > 1;
+    if (deckNav) deckNav.hidden = !showNav;
     const idx = pageOrder.indexOf(selectedId);
     if (idx < 0) {
-      if (carouselCount) carouselCount.textContent = "—";
+      if (carouselCount) carouselCount.textContent = "0 of 0";
       if (btnPrev) btnPrev.disabled = true;
       if (btnNext) btnNext.disabled = true;
       return;
     }
-    if (carouselCount) carouselCount.textContent = `${idx + 1} of ${pageOrder.length}`;
+    if (carouselCount) carouselCount.textContent = `Insight ${idx + 1} of ${pageOrder.length}`;
     if (btnPrev) btnPrev.disabled = idx <= 0;
     if (btnNext) btnNext.disabled = idx >= pageOrder.length - 1;
     const page = pageById.get(selectedId);
@@ -862,7 +926,8 @@ export function createInsightWorkspace(refs, options = {}) {
     if (!pageId || !pageById.has(pageId)) return;
     selectedId = pageId;
     const page = pageById.get(pageId);
-    if (live) {
+    if (live || presentationEnabled) {
+      if (!live) detailEl.replaceChildren();
       upsertSlide(page);
       syncDeckClasses();
     } else {
@@ -1010,7 +1075,10 @@ export function createInsightWorkspace(refs, options = {}) {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.target !== document.body && event.target !== detailEl) return;
+    const target = event.target;
+    if (target instanceof HTMLElement && target.closest("input, textarea, select, [contenteditable='true']")) return;
+    const stage = detailEl?.closest(".insight-stage") ?? detailEl;
+    if (!stage || !(target === document.body || stage.contains(target))) return;
     if (event.key === "ArrowLeft") {
       event.preventDefault();
       moveTopic(-1);
@@ -1021,9 +1089,39 @@ export function createInsightWorkspace(refs, options = {}) {
     }
   });
 
-  if (detailEl && live) {
+  if (detailEl) {
     detailEl.classList.add("insight-deck");
     showDeckEmpty();
+    let touchStartX = 0;
+    let touchStartY = 0;
+    detailEl.addEventListener(
+      "touchstart",
+      (event) => {
+        const t = event.touches[0];
+        if (!t) return;
+        touchStartX = t.clientX;
+        touchStartY = t.clientY;
+      },
+      { passive: true },
+    );
+    detailEl.addEventListener(
+      "touchend",
+      (event) => {
+        const t = event.changedTouches[0];
+        if (!t) return;
+        const deltaX = t.clientX - touchStartX;
+        const deltaY = t.clientY - touchStartY;
+        if (Math.abs(deltaX) < 52) return;
+        if (Math.abs(deltaX) < Math.abs(deltaY) * 1.2) return;
+        moveTopic(deltaX > 0 ? -1 : 1);
+      },
+      { passive: true },
+    );
+    detailEl.addEventListener("click", (event) => {
+      const slide = event.target.closest?.(".topic-slide");
+      if (!slide?.dataset?.pageId) return;
+      if (slide.dataset.pageId !== selectedId) selectPage(slide.dataset.pageId, true);
+    });
   }
 
   return {
