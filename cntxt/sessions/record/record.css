@@ -111,8 +111,7 @@ body.record-live .record-body {
   }
 
   body.record-live .spoken-hook {
-    padding-top: 0.45rem;
-    padding-bottom: 0.45rem;
+    padding: 0;
   }
 
   body.record-live .insight-stage {
@@ -139,7 +138,7 @@ body.record-live .record-body {
   }
 
   body.record-live .slide-gallery__open {
-    margin-top: 0.4rem;
+    margin-top: 0.85rem;
   }
 }
 
@@ -264,6 +263,36 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
   body.record-live .slide-layout--image-pair:has(.topic-slide__support) .slide-media {
     max-height: 8.5rem;
   }
+
+  /* A tall live slide still has to show the quote and Sources above the recording bar. */
+  body.record-live .slide-layout {
+    gap: 0.4rem;
+    padding: 0.6rem;
+  }
+
+  body.record-live .slide-layout__body {
+    gap: 0.4rem;
+  }
+
+  body.record-live .slide-layout .topic-slide__support {
+    gap: 0.35rem;
+  }
+
+  body.record-live .slide-gallery__mosaic .slide-gallery__tile.slide-media--hero,
+  body.record-live .slide-gallery__mosaic .slide-media--hero,
+  body.record-live .slide-layout--image-split .slide-media,
+  body.record-live .slide-layout--image-wide .slide-media,
+  body.record-live .slide-layout--image-pair .slide-media,
+  body.record-live .slide-layout--image-split .slide-media.is-portrait,
+  body.record-live .slide-layout--image-wide .slide-media.is-portrait,
+  body.record-live .slide-gallery__mosaic .slide-media--hero.is-portrait {
+    max-height: min(8.75rem, 20vh);
+  }
+
+  body.record-live .record-body {
+    padding-bottom: 1.75rem;
+    scroll-padding-bottom: 1.75rem;
+  }
 }
 
 @media (max-width: 360px) {
@@ -311,7 +340,7 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
   }
 
   body.record-live .slide-layout:has(.topic-slide__support) .slide-gallery__open {
-    margin-top: 0.2rem;
+    margin-top: 0.55rem;
     min-height: 2rem;
   }
 
@@ -320,8 +349,7 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
   }
 
   body.record-live .spoken-hook {
-    padding-top: 0.35rem;
-    padding-bottom: 0.35rem;
+    padding: 0;
   }
 }
 
@@ -528,8 +556,8 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
 
 .record-shell .topic-slide__source,
 .record-shell .fact-card__source {
-  color: var(--record-source);
-  border-bottom-color: color-mix(in srgb, var(--record-source) 45%, transparent);
+  color: var(--muted);
+  border-bottom-color: transparent;
 }
 
 .record-shell .topic-slide__frame {
@@ -572,7 +600,7 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
   .record-shell {
     --record-dock-h: 8.6rem;
   }
-  .record-dock.is-capturing .record-dock__bar {
+  .record-dock.is-transport .record-dock__bar {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
@@ -588,18 +616,18 @@ body.record-live .record-layout .insight-stage__head--live .transcript-launch {
     padding-top: 0.55rem;
     padding-bottom: calc(0.7rem + env(safe-area-inset-bottom, 0px));
   }
-  .record-dock.is-capturing .record-timer {
+  .record-dock.is-transport .record-timer {
     grid-area: timer;
     min-width: 0;
   }
-  .record-dock.is-capturing .record-spectrum {
+  .record-dock.is-transport .record-spectrum {
     grid-area: spectrum;
     width: 100%;
     min-width: 0;
     max-width: none;
     height: 1.35rem;
   }
-  .record-dock.is-capturing .record-dock__transport-cluster--live {
+  .record-dock.is-transport .record-dock__transport-cluster--live {
     grid-area: controls;
     margin-left: 0;
     justify-content: flex-end;
@@ -791,8 +819,8 @@ body.saved-layout .record-layout .workspace {
 
 .deck-nav__btn:not(:disabled):hover,
 .deck-nav__btn:not(:disabled):focus-visible {
-  background: color-mix(in srgb, var(--record-primary) 8%, var(--record-card));
-  outline: 2px solid color-mix(in srgb, var(--record-primary) 40%, transparent);
+  background: var(--hot);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -1353,9 +1381,13 @@ body.record-live .record-layout .insight-stage__head--live .browse-btn:not([hidd
 .record-timer__phase {
   font-family: var(--sans);
   font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-weight: 500;
+  letter-spacing: 0.01em;
   color: var(--muted);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  pointer-events: none;
 }
 
 .record-dock.is-live .record-timer,
@@ -1376,11 +1408,11 @@ body.record-live .record-layout .insight-stage__head--live .browse-btn:not([hidd
   display: none;
 }
 
-.record-dock.is-capturing .record-dock__transport-cluster--idle {
+.record-dock.is-transport .record-dock__transport-cluster--idle {
   display: none;
 }
 
-.record-dock.is-capturing .record-dock__transport-cluster--live {
+.record-dock.is-transport .record-dock__transport-cluster--live {
   display: flex;
 }
 
@@ -1461,10 +1493,7 @@ body.record-live .record-layout .insight-stage__head--live .browse-btn:not([hidd
 .record-transport-btn--pause.is-arming {
   cursor: wait;
   pointer-events: none;
-  background: color-mix(in srgb, var(--record) 38%, var(--paper));
-  color: color-mix(in srgb, var(--ink) 82%, var(--record));
-  border-color: color-mix(in srgb, var(--record) 28%, var(--line));
-  box-shadow: none;
+  opacity: 0.72;
 }
 
 .record-transport-btn--pause.is-arming .record-transport-btn__glyph--pause {
@@ -1493,8 +1522,8 @@ body.record-live .record-layout .insight-stage__head--live .browse-btn:not([hidd
   min-width: 6.5rem;
   max-width: 18rem;
   height: var(--record-spectrum-h);
-  padding: 0;
-  background: transparent;
+  padding: 0.15rem 0.1rem;
+  background: #fff;
   border: 0;
   position: relative;
 }
@@ -1522,22 +1551,32 @@ body.record-live .record-layout .insight-stage__head--live .browse-btn:not([hidd
 }
 
 .record-spectrum__col::after {
-  content: "";
-  display: block;
-  width: 100%;
-  min-height: 0.55rem;
-  height: calc(38% + (var(--level) * 62%));
-  border-radius: 2px;
-  background: #1d4ed8;
-}
-
-.record-spectrum__stack,
-.record-spectrum__seg {
   display: none;
 }
 
-.record-dock.is-paused .record-spectrum__col::after {
-  background: #93b4f5;
+.record-spectrum__stack {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-start;
+  gap: 2px;
+  width: 100%;
+  height: 100%;
+}
+
+.record-spectrum__seg {
+  display: block;
+  flex: 1 1 0;
+  min-height: 2px;
+  border-radius: 1px;
+  background: #eceae4;
+}
+
+.record-spectrum__seg.is-on {
+  background: #8a857c;
+}
+
+.record-dock.is-paused .record-spectrum__seg.is-on {
+  background: #b5b0a8;
 }
 
 .record-dock__footer {

@@ -411,7 +411,7 @@ function sourceLinksHtml(page) {
     }
   }
   if (!chips.length) return "";
-  return `<div class="slide-sources" aria-label="Sources">${chips.join("")}</div>`;
+  return `<p class="slide-sources" aria-label="Sources"><span class="slide-sources__label">Sources:</span> ${chips.join(", ")}</p>`;
 }
 
 function mediaFigure(image, { eager = false, extraClass = "" } = {}) {
@@ -610,7 +610,7 @@ function gallerySheetHtml(images) {
         }">${mediaFigure(image)}</button>`,
     )
     .join("");
-  return `<button type="button" class="btn-tonal slide-gallery__open" data-gallery-open>View ${images.length} images</button>
+  return `<button type="button" class="slide-gallery__open" data-gallery-open>View ${images.length} images</button>
     <div class="slide-gallery__sheet" hidden data-gallery-sheet role="dialog" aria-modal="true" aria-label="Image gallery" tabindex="-1">
       <div class="slide-gallery__track" data-gallery-track>${thumbs}</div>
       <div class="slide-gallery__nav">
