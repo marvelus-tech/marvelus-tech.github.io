@@ -210,44 +210,25 @@
   },
   {
     "id": "claim-12",
-    "type": "factual",
+    "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 195377,
-    "endMs": 198444,
-    "text": "Tonight I say to the president, Mr.",
+    "endMs": 204995,
+    "text": "Tonight I say to the president, Mr. Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
     "topicId": "topic-7",
     "occurrences": [
       {
         "claimId": "claim-12",
         "startMs": 195377,
-        "endMs": 198444,
-        "text": "Tonight I say to the president, Mr.",
+        "endMs": 204995,
+        "text": "Tonight I say to the president, Mr. Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
         "speaker": "Bill Clinton"
       }
     ]
   },
   {
     "id": "claim-13",
-    "type": "statistic",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 198492,
-    "endMs": 204995,
-    "text": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
-    "topicId": "topic-8",
-    "occurrences": [
-      {
-        "claimId": "claim-13",
-        "startMs": 198492,
-        "endMs": 204995,
-        "text": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-14",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -257,7 +238,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-14",
+        "claimId": "claim-13",
         "startMs": 208752,
         "endMs": 216460,
         "text": "I want to bring that change to the American people, but we must all decide first we have the courage to change for hope and a better tomorrow.",
@@ -266,7 +247,7 @@
     ]
   },
   {
-    "id": "claim-15",
+    "id": "claim-14",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -276,7 +257,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-15",
+        "claimId": "claim-14",
         "startMs": 220571,
         "endMs": 224361,
         "text": "Well, I think one thing that distinguishes is experience.",
@@ -285,7 +266,7 @@
     ]
   },
   {
-    "id": "claim-16",
+    "id": "claim-15",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -295,7 +276,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-16",
+        "claimId": "claim-15",
         "startMs": 225068,
         "endMs": 226963,
         "text": "I think we've dramatically changed the world.",
@@ -304,7 +285,7 @@
     ]
   },
   {
-    "id": "claim-17",
+    "id": "claim-16",
     "type": "promise",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -314,7 +295,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-17",
+        "claimId": "claim-16",
         "startMs": 227172,
         "endMs": 231525,
         "text": "I'll talk about that a little bit later, but the changes are mind-boggling for world peace.",
@@ -323,7 +304,7 @@
     ]
   },
   {
-    "id": "claim-18",
+    "id": "claim-17",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -333,7 +314,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-18",
+        "claimId": "claim-17",
         "startMs": 232280,
         "endMs": 236408,
         "text": "Kids go to bed at night without the same fear of nuclear war.",
@@ -342,7 +323,7 @@
     ]
   },
   {
-    "id": "claim-19",
+    "id": "claim-18",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -352,7 +333,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-19",
+        "claimId": "claim-18",
         "startMs": 236954,
         "endMs": 240006,
         "text": "And change for change's sake isn't enough.",
@@ -361,17 +342,17 @@
     ]
   },
   {
-    "id": "claim-20",
+    "id": "claim-19",
     "type": "statistic",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 240712,
     "endMs": 243957,
     "text": "We saw that message in the late '70s, and we heard a lot about change.",
-    "topicId": "topic-9",
+    "topicId": "topic-8",
     "occurrences": [
       {
-        "claimId": "claim-20",
+        "claimId": "claim-19",
         "startMs": 240712,
         "endMs": 243957,
         "text": "We saw that message in the late '70s, and we heard a lot about change.",
@@ -380,17 +361,17 @@
     ]
   },
   {
-    "id": "claim-21",
+    "id": "claim-20",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 244005,
     "endMs": 246655,
     "text": "The misery index went right through the roof.",
-    "topicId": "topic-10",
+    "topicId": "topic-9",
     "occurrences": [
       {
-        "claimId": "claim-21",
+        "claimId": "claim-20",
         "startMs": 244005,
         "endMs": 246655,
         "text": "The misery index went right through the roof.",
@@ -399,7 +380,7 @@
     ]
   },
   {
-    "id": "claim-22",
+    "id": "claim-21",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -409,10 +390,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-22",
+        "claimId": "claim-21",
         "startMs": 247137,
         "endMs": 250961,
         "text": "But I— my economic program, I think, is the kind of change we want.",
+        "speaker": "George H. W. Bush"
+      }
+    ]
+  },
+  {
+    "id": "claim-22",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "George H. W. Bush",
+    "startMs": 251010,
+    "endMs": 254769,
+    "text": "And the way we're going to get it done is we're going to have a brand-new Congress.",
+    "topicId": "topic-10",
+    "occurrences": [
+      {
+        "claimId": "claim-22",
+        "startMs": 251010,
+        "endMs": 254769,
+        "text": "And the way we're going to get it done is we're going to have a brand-new Congress.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -422,32 +422,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 251010,
-    "endMs": 254769,
-    "text": "And the way we're going to get it done is we're going to have a brand-new Congress.",
+    "startMs": 255107,
+    "endMs": 257380,
+    "text": "A lot of them are thrown out because of all the scandals.",
     "topicId": "topic-11",
     "occurrences": [
       {
         "claimId": "claim-23",
-        "startMs": 251010,
-        "endMs": 254769,
-        "text": "And the way we're going to get it done is we're going to have a brand-new Congress.",
-        "speaker": "George H. W. Bush"
-      }
-    ]
-  },
-  {
-    "id": "claim-24",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "George H. W. Bush",
-    "startMs": 255107,
-    "endMs": 257380,
-    "text": "A lot of them are thrown out because of all the scandals.",
-    "topicId": "topic-12",
-    "occurrences": [
-      {
-        "claimId": "claim-24",
         "startMs": 255107,
         "endMs": 257380,
         "text": "A lot of them are thrown out because of all the scandals.",
@@ -456,7 +437,7 @@
     ]
   },
   {
-    "id": "claim-25",
+    "id": "claim-24",
     "type": "promise",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -466,7 +447,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-25",
+        "claimId": "claim-24",
         "startMs": 257833,
         "endMs": 265448,
         "text": "I'll sit down with them, Democrats and Republicans alike, and work for my agenda for American renewal, which represents real change.",
@@ -475,7 +456,7 @@
     ]
   },
   {
-    "id": "claim-26",
+    "id": "claim-25",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -485,7 +466,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-26",
+        "claimId": "claim-25",
         "startMs": 265675,
         "endMs": 269168,
         "text": "But I'd say if you had to separate out, I think it's experience at this level.",
@@ -494,7 +475,7 @@
     ]
   },
   {
-    "id": "claim-27",
+    "id": "claim-26",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -504,7 +485,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-27",
+        "claimId": "claim-26",
         "startMs": 282090,
         "endMs": 284378,
         "text": "I believe experience counts, but it's not everything.",
@@ -513,7 +494,7 @@
     ]
   },
   {
-    "id": "claim-28",
+    "id": "claim-27",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -523,10 +504,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-28",
+        "claimId": "claim-27",
         "startMs": 285570,
         "endMs": 290800,
         "text": "Values, judgment, and the record that I have amassed in my state also should count for something.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-28",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 291756,
+    "endMs": 294590,
+    "text": "I've worked hard to create good jobs and to educate people.",
+    "topicId": "topic-12",
+    "occurrences": [
+      {
+        "claimId": "claim-28",
+        "startMs": 291756,
+        "endMs": 294590,
+        "text": "I've worked hard to create good jobs and to educate people.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -536,32 +536,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 291756,
-    "endMs": 294590,
-    "text": "I've worked hard to create good jobs and to educate people.",
+    "startMs": 295250,
+    "endMs": 299187,
+    "text": "My state now ranks first in the country in job growth this year.",
     "topicId": "topic-13",
     "occurrences": [
       {
         "claimId": "claim-29",
-        "startMs": 291756,
-        "endMs": 294590,
-        "text": "I've worked hard to create good jobs and to educate people.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-30",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 295250,
-    "endMs": 299187,
-    "text": "My state now ranks first in the country in job growth this year.",
-    "topicId": "topic-14",
-    "occurrences": [
-      {
-        "claimId": "claim-30",
         "startMs": 295250,
         "endMs": 299187,
         "text": "My state now ranks first in the country in job growth this year.",
@@ -570,17 +551,17 @@
     ]
   },
   {
-    "id": "claim-31",
+    "id": "claim-30",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 300414,
     "endMs": 307528,
     "text": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine.",
-    "topicId": "topic-15",
+    "topicId": "topic-14",
     "occurrences": [
       {
-        "claimId": "claim-31",
+        "claimId": "claim-30",
         "startMs": 300414,
         "endMs": 307528,
         "text": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine.",
@@ -589,7 +570,7 @@
     ]
   },
   {
-    "id": "claim-32",
+    "id": "claim-31",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -599,7 +580,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-32",
+        "claimId": "claim-31",
         "startMs": 308523,
         "endMs": 311863,
         "text": "That's because we believe in investing in education and in jobs.",
@@ -608,7 +589,7 @@
     ]
   },
   {
-    "id": "claim-33",
+    "id": "claim-32",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -618,7 +599,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-33",
+        "claimId": "claim-32",
         "startMs": 312537,
         "endMs": 314063,
         "text": "And we have to change in this country.",
@@ -627,7 +608,7 @@
     ]
   },
   {
-    "id": "claim-34",
+    "id": "claim-33",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -637,7 +618,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-34",
+        "claimId": "claim-33",
         "startMs": 314769,
         "endMs": 324050,
         "text": "You know, my wife Hillary gave me a book about a year ago in which the author defined insanity as just doing the same old thing over and over again and expecting a different result.",
@@ -646,7 +627,7 @@
     ]
   },
   {
-    "id": "claim-35",
+    "id": "claim-34",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -656,7 +637,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-35",
+        "claimId": "claim-34",
         "startMs": 325142,
         "endMs": 327325,
         "text": "We have got to have the courage to change.",
@@ -665,7 +646,7 @@
     ]
   },
   {
-    "id": "claim-36",
+    "id": "claim-35",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -675,7 +656,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-36",
+        "claimId": "claim-35",
         "startMs": 329862,
         "endMs": 334984,
         "text": "I've gotten a lot of good experience in dealing with ordinary people over the last year and a month.",
@@ -684,7 +665,7 @@
     ]
   },
   {
-    "id": "claim-37",
+    "id": "claim-36",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -694,7 +675,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-37",
+        "claimId": "claim-36",
         "startMs": 335562,
         "endMs": 342997,
         "text": "I've touched more people's lives and seen more heartbreak and hope, more pain and more promise than anybody else who's run for president this year.",
@@ -703,7 +684,7 @@
     ]
   },
   {
-    "id": "claim-38",
+    "id": "claim-37",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -713,7 +694,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-38",
+        "claimId": "claim-37",
         "startMs": 343671,
         "endMs": 346063,
         "text": "And I think the American people deserve better than they're getting.",
@@ -722,20 +703,39 @@
     ]
   },
   {
-    "id": "claim-39",
+    "id": "claim-38",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 346641,
     "endMs": 350238,
     "text": "We have gone from first to 13th in the world in wages in the last 12 years.",
+    "topicId": "topic-15",
+    "occurrences": [
+      {
+        "claimId": "claim-38",
+        "startMs": 346641,
+        "endMs": 350238,
+        "text": "We have gone from first to 13th in the world in wages in the last 12 years.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-39",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 350640,
+    "endMs": 352405,
+    "text": "Since Mr. Bush and Mr. Reagan have been in.",
     "topicId": "topic-16",
     "occurrences": [
       {
         "claimId": "claim-39",
-        "startMs": 346641,
-        "endMs": 350238,
-        "text": "We have gone from first to 13th in the world in wages in the last 12 years.",
+        "startMs": 350640,
+        "endMs": 352405,
+        "text": "Since Mr. Bush and Mr. Reagan have been in.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -745,32 +745,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 350640,
-    "endMs": 351667,
-    "text": "Since Mr. Bush and Mr.",
+    "startMs": 352998,
+    "endMs": 355486,
+    "text": "Personal income has dropped while people have worked harder.",
     "topicId": "topic-17",
     "occurrences": [
       {
         "claimId": "claim-40",
-        "startMs": 350640,
-        "endMs": 351667,
-        "text": "Since Mr. Bush and Mr.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-41",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 352998,
-    "endMs": 355486,
-    "text": "Personal income has dropped while people have worked harder.",
-    "topicId": "topic-18",
-    "occurrences": [
-      {
-        "claimId": "claim-41",
         "startMs": 352998,
         "endMs": 355486,
         "text": "Personal income has dropped while people have worked harder.",
@@ -779,17 +760,17 @@
     ]
   },
   {
-    "id": "claim-42",
+    "id": "claim-41",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 355871,
     "endMs": 360268,
     "text": "In the last 4 years, there have been twice as many bankruptcies as new jobs created.",
-    "topicId": "topic-19",
+    "topicId": "topic-18",
     "occurrences": [
       {
-        "claimId": "claim-42",
+        "claimId": "claim-41",
         "startMs": 355871,
         "endMs": 360268,
         "text": "In the last 4 years, there have been twice as many bankruptcies as new jobs created.",
@@ -798,7 +779,7 @@
     ]
   },
   {
-    "id": "claim-43",
+    "id": "claim-42",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -808,10 +789,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-43",
+        "claimId": "claim-42",
         "startMs": 360541,
         "endMs": 361985,
         "text": "We need a new approach.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-43",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 362450,
+    "endMs": 364649,
+    "text": "The same old experience is not relevant.",
+    "topicId": "topic-19",
+    "occurrences": [
+      {
+        "claimId": "claim-43",
+        "startMs": 362450,
+        "endMs": 364649,
+        "text": "The same old experience is not relevant.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -821,16 +821,16 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 362450,
-    "endMs": 364649,
-    "text": "The same old experience is not relevant.",
+    "startMs": 364777,
+    "endMs": 377599,
+    "text": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
     "topicId": "topic-20",
     "occurrences": [
       {
         "claimId": "claim-44",
-        "startMs": 362450,
-        "endMs": 364649,
-        "text": "The same old experience is not relevant.",
+        "startMs": 364777,
+        "endMs": 377599,
+        "text": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -840,32 +840,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 364777,
-    "endMs": 377599,
-    "text": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
+    "startMs": 377923,
+    "endMs": 381646,
+    "text": "Controlling American health care costs, and bringing the American people together.",
     "topicId": "topic-21",
     "occurrences": [
       {
         "claimId": "claim-45",
-        "startMs": 364777,
-        "endMs": 377599,
-        "text": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-46",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 377923,
-    "endMs": 381646,
-    "text": "Controlling American health care costs, and bringing the American people together.",
-    "topicId": "topic-22",
-    "occurrences": [
-      {
-        "claimId": "claim-46",
         "startMs": 377923,
         "endMs": 381646,
         "text": "Controlling American health care costs, and bringing the American people together.",
@@ -874,7 +855,7 @@
     ]
   },
   {
-    "id": "claim-47",
+    "id": "claim-46",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -884,7 +865,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-47",
+        "claimId": "claim-46",
         "startMs": 383346,
         "endMs": 386179,
         "text": "And you can have the right kind of experience and the wrong kind of experience.",
@@ -893,7 +874,7 @@
     ]
   },
   {
-    "id": "claim-48",
+    "id": "claim-47",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -903,7 +884,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-48",
+        "claimId": "claim-47",
         "startMs": 386502,
         "endMs": 391585,
         "text": "Mine is rooted in the real lives of real people, and it will bring real results if we have the courage to change.",
@@ -912,7 +893,7 @@
     ]
   },
   {
-    "id": "claim-49",
+    "id": "claim-48",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -922,7 +903,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-49",
+        "claimId": "claim-48",
         "startMs": 394391,
         "endMs": 398835,
         "text": "I just thought of another— another big difference here between me.",
@@ -931,26 +912,26 @@
     ]
   },
   {
-    "id": "claim-50",
+    "id": "claim-49",
     "type": "promise",
     "checkable": false,
     "speaker": "George H. W. Bush",
-    "startMs": 401894,
+    "startMs": 398916,
     "endMs": 405327,
-    "text": "Perot feels this way, but I know Governor Clinton did, because I want to accurately quote him.",
+    "text": "I don't believe Mr. Perot feels this way, but I know Governor Clinton did, because I want to accurately quote him.",
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-50",
-        "startMs": 401894,
+        "claimId": "claim-49",
+        "startMs": 398916,
         "endMs": 405327,
-        "text": "Perot feels this way, but I know Governor Clinton did, because I want to accurately quote him.",
+        "text": "I don't believe Mr. Perot feels this way, but I know Governor Clinton did, because I want to accurately quote him.",
         "speaker": "George H. W. Bush"
       }
     ]
   },
   {
-    "id": "claim-51",
+    "id": "claim-50",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -960,10 +941,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-51",
+        "claimId": "claim-50",
         "startMs": 405702,
         "endMs": 409597,
         "text": "He thinks— I think he said that the country is coming apart at the seams.",
+        "speaker": "George H. W. Bush"
+      }
+    ]
+  },
+  {
+    "id": "claim-51",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "George H. W. Bush",
+    "startMs": 410351,
+    "endMs": 417211,
+    "text": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
+    "topicId": "topic-22",
+    "occurrences": [
+      {
+        "claimId": "claim-51",
+        "startMs": 410351,
+        "endMs": 417211,
+        "text": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -973,16 +973,16 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 410351,
-    "endMs": 417211,
-    "text": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
+    "startMs": 417644,
+    "endMs": 420706,
+    "text": "But this country is not coming apart at the seams, for heaven's sakes.",
     "topicId": "topic-23",
     "occurrences": [
       {
         "claimId": "claim-52",
-        "startMs": 410351,
-        "endMs": 417211,
-        "text": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
+        "startMs": 417644,
+        "endMs": 420706,
+        "text": "But this country is not coming apart at the seams, for heaven's sakes.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -992,16 +992,16 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 417644,
-    "endMs": 420706,
-    "text": "But this country is not coming apart at the seams, for heaven's sakes.",
+    "startMs": 421556,
+    "endMs": 422998,
+    "text": "We're the United States of America.",
     "topicId": "topic-24",
     "occurrences": [
       {
         "claimId": "claim-53",
-        "startMs": 417644,
-        "endMs": 420706,
-        "text": "But this country is not coming apart at the seams, for heaven's sakes.",
+        "startMs": 421556,
+        "endMs": 422998,
+        "text": "We're the United States of America.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -1011,32 +1011,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 421556,
-    "endMs": 422998,
-    "text": "We're the United States of America.",
+    "startMs": 423175,
+    "endMs": 427872,
+    "text": "We, in spite of the economic problems, we are the most respected economy around the world.",
     "topicId": "topic-25",
     "occurrences": [
       {
         "claimId": "claim-54",
-        "startMs": 421556,
-        "endMs": 422998,
-        "text": "We're the United States of America.",
-        "speaker": "George H. W. Bush"
-      }
-    ]
-  },
-  {
-    "id": "claim-55",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "George H. W. Bush",
-    "startMs": 423175,
-    "endMs": 427872,
-    "text": "We, in spite of the economic problems, we are the most respected economy around the world.",
-    "topicId": "topic-26",
-    "occurrences": [
-      {
-        "claimId": "claim-55",
         "startMs": 423175,
         "endMs": 427872,
         "text": "We, in spite of the economic problems, we are the most respected economy around the world.",
@@ -1045,7 +1026,7 @@
     ]
   },
   {
-    "id": "claim-56",
+    "id": "claim-55",
     "type": "prediction",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1055,7 +1036,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-56",
+        "claimId": "claim-55",
         "startMs": 428545,
         "endMs": 429619,
         "text": "Many would trade for it.",
@@ -1064,17 +1045,17 @@
     ]
   },
   {
-    "id": "claim-57",
+    "id": "claim-56",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 429667,
     "endMs": 431991,
     "text": "We've been caught up in a global slowdown.",
-    "topicId": "topic-27",
+    "topicId": "topic-26",
     "occurrences": [
       {
-        "claimId": "claim-57",
+        "claimId": "claim-56",
         "startMs": 429667,
         "endMs": 431991,
         "text": "We've been caught up in a global slowdown.",
@@ -1083,7 +1064,7 @@
     ]
   },
   {
-    "id": "claim-58",
+    "id": "claim-57",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1093,7 +1074,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-58",
+        "claimId": "claim-57",
         "startMs": 432312,
         "endMs": 434202,
         "text": "We can do much, much better.",
@@ -1102,7 +1083,7 @@
     ]
   },
   {
-    "id": "claim-59",
+    "id": "claim-58",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1112,7 +1093,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-59",
+        "claimId": "claim-58",
         "startMs": 434635,
         "endMs": 441012,
         "text": "But we ought not to try to convince the American people that America is a country that's coming apart at the seams.",
@@ -1121,7 +1102,7 @@
     ]
   },
   {
-    "id": "claim-60",
+    "id": "claim-59",
     "type": "prediction",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1131,7 +1112,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-60",
+        "claimId": "claim-59",
         "startMs": 441909,
         "endMs": 450593,
         "text": "I would hate to be running for president and think that the only way I could win would be to convince every— everybody how horrible things are.",
@@ -1140,17 +1121,17 @@
     ]
   },
   {
-    "id": "claim-61",
+    "id": "claim-60",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 452644,
     "endMs": 453910,
     "text": "And yes, people are hurting.",
-    "topicId": "topic-28",
+    "topicId": "topic-27",
     "occurrences": [
       {
-        "claimId": "claim-61",
+        "claimId": "claim-60",
         "startMs": 452644,
         "endMs": 453910,
         "text": "And yes, people are hurting.",
@@ -1159,7 +1140,7 @@
     ]
   },
   {
-    "id": "claim-62",
+    "id": "claim-61",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1169,7 +1150,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-62",
+        "claimId": "claim-61",
         "startMs": 454486,
         "endMs": 458957,
         "text": "But I believe that this agenda for American renewal that I have is the answer to do it.",
@@ -1178,7 +1159,7 @@
     ]
   },
   {
-    "id": "claim-63",
+    "id": "claim-62",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1188,7 +1169,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-63",
+        "claimId": "claim-62",
         "startMs": 459069,
         "endMs": 460527,
         "text": "And I believe we can get it done now.",
@@ -1197,7 +1178,7 @@
     ]
   },
   {
-    "id": "claim-64",
+    "id": "claim-63",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1207,7 +1188,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-64",
+        "claimId": "claim-63",
         "startMs": 461072,
         "endMs": 469084,
         "text": "whereas we didn't in the past, because you're gonna have a whole brand new bunch of people in the Congress that are gonna have to listen to the same American people I'm listening to.",
@@ -1216,17 +1197,17 @@
     ]
   },
   {
-    "id": "claim-65",
+    "id": "claim-64",
     "type": "statistic",
     "checkable": true,
     "speaker": "Ross Perot",
     "startMs": 473259,
     "endMs": 476020,
     "text": "I don't have any experience in running up a $4 trillion debt.",
-    "topicId": "topic-29",
+    "topicId": "topic-28",
     "occurrences": [
       {
-        "claimId": "claim-65",
+        "claimId": "claim-64",
         "startMs": 473259,
         "endMs": 476020,
         "text": "I don't have any experience in running up a $4 trillion debt.",
@@ -1235,17 +1216,17 @@
     ]
   },
   {
-    "id": "claim-66",
+    "id": "claim-65",
     "type": "factual",
     "checkable": true,
     "speaker": "Ross Perot",
     "startMs": 477369,
     "endMs": 486329,
     "text": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else.",
-    "topicId": "topic-30",
+    "topicId": "topic-29",
     "occurrences": [
       {
-        "claimId": "claim-66",
+        "claimId": "claim-65",
         "startMs": 477369,
         "endMs": 486329,
         "text": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else.",
@@ -1254,7 +1235,7 @@
     ]
   },
   {
-    "id": "claim-67",
+    "id": "claim-66",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1264,7 +1245,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-67",
+        "claimId": "claim-66",
         "startMs": 486680,
         "endMs": 497290,
         "text": "I don't have any experience in creating the worst public school system in the industrialized world, the most violent, crime-ridden society in the industrialized world, but I do have a lot of experience in getting things done.",
@@ -1273,7 +1254,7 @@
     ]
   },
   {
-    "id": "claim-68",
+    "id": "claim-67",
     "type": "promise",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1283,7 +1264,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-68",
+        "claimId": "claim-67",
         "startMs": 497970,
         "endMs": 507790,
         "text": "So if we're at a point in history where we want to stop talking about it and do it, I've got a lot of experience in figuring out how to solve problems, making the solutions work, and then moving on to the next one.",
@@ -1292,17 +1273,17 @@
     ]
   },
   {
-    "id": "claim-69",
+    "id": "claim-68",
     "type": "statistic",
     "checkable": true,
     "speaker": "Ross Perot",
     "startMs": 507890,
     "endMs": 511560,
     "text": "I've got a lot of experience not taking 10 years to solve a 10-minute problem.",
-    "topicId": "topic-31",
+    "topicId": "topic-30",
     "occurrences": [
       {
-        "claimId": "claim-69",
+        "claimId": "claim-68",
         "startMs": 507890,
         "endMs": 511560,
         "text": "I've got a lot of experience not taking 10 years to solve a 10-minute problem.",
@@ -1311,7 +1292,7 @@
     ]
   },
   {
-    "id": "claim-70",
+    "id": "claim-69",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1321,7 +1302,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-70",
+        "claimId": "claim-69",
         "startMs": 511830,
         "endMs": 515024,
         "text": "So if it's time for action, I think I have experience that counts.",
@@ -1330,7 +1311,7 @@
     ]
   },
   {
-    "id": "claim-71",
+    "id": "claim-70",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1340,7 +1321,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-71",
+        "claimId": "claim-70",
         "startMs": 515495,
         "endMs": 518855,
         "text": "If there's more time for gridlock and talk and finger-pointing, I'm the wrong man.",
@@ -1349,7 +1330,7 @@
     ]
   },
   {
-    "id": "claim-72",
+    "id": "claim-71",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1359,7 +1340,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-72",
+        "claimId": "claim-71",
         "startMs": 532179,
         "endMs": 534479,
         "text": "I think the American people should be the judge of that.",
@@ -1368,7 +1349,7 @@
     ]
   },
   {
-    "id": "claim-73",
+    "id": "claim-72",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1378,7 +1359,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-73",
+        "claimId": "claim-72",
         "startMs": 535402,
         "endMs": 538058,
         "text": "I think character is a very important question.",
@@ -1387,17 +1368,17 @@
     ]
   },
   {
-    "id": "claim-74",
+    "id": "claim-73",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 539076,
     "endMs": 549380,
     "text": "I said something the other day where I was accused of being like Joe McCarthy because I questioned— I put it this way.",
-    "topicId": "topic-32",
+    "topicId": "topic-31",
     "occurrences": [
       {
-        "claimId": "claim-74",
+        "claimId": "claim-73",
         "startMs": 539076,
         "endMs": 549380,
         "text": "I said something the other day where I was accused of being like Joe McCarthy because I questioned— I put it this way.",
@@ -1406,7 +1387,7 @@
     ]
   },
   {
-    "id": "claim-75",
+    "id": "claim-74",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1416,7 +1397,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-75",
+        "claimId": "claim-74",
         "startMs": 549492,
         "endMs": 558354,
         "text": "I think it's wrong to demonstrate against your own country or organize demonstrations against your own country in foreign soil.",
@@ -1425,7 +1406,7 @@
     ]
   },
   {
-    "id": "claim-76",
+    "id": "claim-75",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1435,7 +1416,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-76",
+        "claimId": "claim-75",
         "startMs": 558563,
         "endMs": 559252,
         "text": "I just think it's wrong.",
@@ -1444,17 +1425,17 @@
     ]
   },
   {
-    "id": "claim-77",
+    "id": "claim-76",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 560149,
     "endMs": 563691,
     "text": "I— then maybe they say, well, it was a youthful indiscretion.",
-    "topicId": "topic-33",
+    "topicId": "topic-32",
     "occurrences": [
       {
-        "claimId": "claim-77",
+        "claimId": "claim-76",
         "startMs": 560149,
         "endMs": 563691,
         "text": "I— then maybe they say, well, it was a youthful indiscretion.",
@@ -1463,17 +1444,17 @@
     ]
   },
   {
-    "id": "claim-78",
+    "id": "claim-77",
     "type": "statistic",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 564236,
     "endMs": 570149,
     "text": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces.",
-    "topicId": "topic-34",
+    "topicId": "topic-33",
     "occurrences": [
       {
-        "claimId": "claim-78",
+        "claimId": "claim-77",
         "startMs": 564236,
         "endMs": 570149,
         "text": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces.",
@@ -1482,7 +1463,7 @@
     ]
   },
   {
-    "id": "claim-79",
+    "id": "claim-78",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1492,7 +1473,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-79",
+        "claimId": "claim-78",
         "startMs": 570887,
         "endMs": 577375,
         "text": "And I'm sorry, but demonstrating— it's not a question of patriotism, it's a question of character and judgment.",
@@ -1501,17 +1482,17 @@
     ]
   },
   {
-    "id": "claim-80",
+    "id": "claim-79",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 578274,
     "endMs": 581101,
     "text": "They get on me, Bill's gotten on me about \"read my lips.\"",
-    "topicId": "topic-35",
+    "topicId": "topic-34",
     "occurrences": [
       {
-        "claimId": "claim-80",
+        "claimId": "claim-79",
         "startMs": 578274,
         "endMs": 581101,
         "text": "They get on me, Bill's gotten on me about \"read my lips.\"",
@@ -1520,7 +1501,7 @@
     ]
   },
   {
-    "id": "claim-81",
+    "id": "claim-80",
     "type": "promise",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1530,10 +1511,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-81",
+        "claimId": "claim-80",
         "startMs": 581245,
         "endMs": 582931,
         "text": "And when I make a mistake, I'll admit it.",
+        "speaker": "George H. W. Bush"
+      }
+    ]
+  },
+  {
+    "id": "claim-81",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "George H. W. Bush",
+    "startMs": 583510,
+    "endMs": 586721,
+    "text": "But he has made— not admitted a mistake.",
+    "topicId": "topic-35",
+    "occurrences": [
+      {
+        "claimId": "claim-81",
+        "startMs": 583510,
+        "endMs": 586721,
+        "text": "But he has made— not admitted a mistake.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -1543,16 +1543,16 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 583510,
-    "endMs": 586721,
-    "text": "But he has made— not admitted a mistake.",
+    "startMs": 587203,
+    "endMs": 602486,
+    "text": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
     "topicId": "topic-36",
     "occurrences": [
       {
         "claimId": "claim-82",
-        "startMs": 583510,
-        "endMs": 586721,
-        "text": "But he has made— not admitted a mistake.",
+        "startMs": 587203,
+        "endMs": 602486,
+        "text": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -1562,32 +1562,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 587203,
-    "endMs": 602486,
-    "text": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
+    "startMs": 603114,
+    "endMs": 604305,
+    "text": "Some say, well, you're a little old-fashioned.",
     "topicId": "topic-37",
     "occurrences": [
       {
         "claimId": "claim-83",
-        "startMs": 587203,
-        "endMs": 602486,
-        "text": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
-        "speaker": "George H. W. Bush"
-      }
-    ]
-  },
-  {
-    "id": "claim-84",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "George H. W. Bush",
-    "startMs": 603114,
-    "endMs": 604305,
-    "text": "Some say, well, you're a little old-fashioned.",
-    "topicId": "topic-38",
-    "occurrences": [
-      {
-        "claimId": "claim-84",
         "startMs": 603114,
         "endMs": 604305,
         "text": "Some say, well, you're a little old-fashioned.",
@@ -1596,7 +1577,7 @@
     ]
   },
   {
-    "id": "claim-85",
+    "id": "claim-84",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1606,7 +1587,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-85",
+        "claimId": "claim-84",
         "startMs": 605202,
         "endMs": 607875,
         "text": "Maybe I am, but I just don't think that's right.",
@@ -1615,7 +1596,7 @@
     ]
   },
   {
-    "id": "claim-86",
+    "id": "claim-85",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1625,7 +1606,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-86",
+        "claimId": "claim-85",
         "startMs": 608245,
         "endMs": 613735,
         "text": "Now, whether it's character or judgment, whatever it is, I have a big difference here on this issue.",
@@ -1634,7 +1615,7 @@
     ]
   },
   {
-    "id": "claim-87",
+    "id": "claim-86",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1644,7 +1625,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-87",
+        "claimId": "claim-86",
         "startMs": 616778,
         "endMs": 619515,
         "text": "But I, I couldn't do that.",
@@ -1653,7 +1634,7 @@
     ]
   },
   {
-    "id": "claim-88",
+    "id": "claim-87",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1663,10 +1644,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-88",
+        "claimId": "claim-87",
         "startMs": 620176,
         "endMs": 622253,
         "text": "And I don't think most Americans could do that.",
+        "speaker": "George H. W. Bush"
+      }
+    ]
+  },
+  {
+    "id": "claim-88",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "George H. W. Bush",
+    "startMs": 622832,
+    "endMs": 624461,
+    "text": "And they all say, well, it was a long time ago.",
+    "topicId": "topic-38",
+    "occurrences": [
+      {
+        "claimId": "claim-88",
+        "startMs": 622832,
+        "endMs": 624461,
+        "text": "And they all say, well, it was a long time ago.",
         "speaker": "George H. W. Bush"
       }
     ]
@@ -1676,32 +1676,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
-    "startMs": 622832,
-    "endMs": 624461,
-    "text": "And they all say, well, it was a long time ago.",
+    "startMs": 625520,
+    "endMs": 626985,
+    "text": "Say I made a terrible mistake.",
     "topicId": "topic-39",
     "occurrences": [
       {
         "claimId": "claim-89",
-        "startMs": 622832,
-        "endMs": 624461,
-        "text": "And they all say, well, it was a long time ago.",
-        "speaker": "George H. W. Bush"
-      }
-    ]
-  },
-  {
-    "id": "claim-90",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "George H. W. Bush",
-    "startMs": 625520,
-    "endMs": 626985,
-    "text": "Say I made a terrible mistake.",
-    "topicId": "topic-40",
-    "occurrences": [
-      {
-        "claimId": "claim-90",
         "startMs": 625520,
         "endMs": 626985,
         "text": "Say I made a terrible mistake.",
@@ -1710,7 +1691,7 @@
     ]
   },
   {
-    "id": "claim-91",
+    "id": "claim-90",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1720,7 +1701,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-91",
+        "claimId": "claim-90",
         "startMs": 627666,
         "endMs": 640229,
         "text": "How could you be Commander-in-Chief of the Armed Forces and have some kids say, when you have to make a tough decision, as I did in Panama or in Kuwait, and then have some kid jump up and say, \"Well, I'm not gonna go.\"",
@@ -1729,17 +1710,17 @@
     ]
   },
   {
-    "id": "claim-92",
+    "id": "claim-91",
     "type": "factual",
     "checkable": true,
     "speaker": "George H. W. Bush",
     "startMs": 640277,
     "endMs": 646430,
     "text": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era.",
-    "topicId": "topic-41",
+    "topicId": "topic-40",
     "occurrences": [
       {
-        "claimId": "claim-92",
+        "claimId": "claim-91",
         "startMs": 640277,
         "endMs": 646430,
         "text": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era.",
@@ -1748,7 +1729,7 @@
     ]
   },
   {
-    "id": "claim-93",
+    "id": "claim-92",
     "type": "opinion",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1758,7 +1739,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-93",
+        "claimId": "claim-92",
         "startMs": 646911,
         "endMs": 652536,
         "text": "So there are differences, but that's about the main area where I think we have a difference.",
@@ -1767,7 +1748,7 @@
     ]
   },
   {
-    "id": "claim-94",
+    "id": "claim-93",
     "type": "promise",
     "checkable": false,
     "speaker": "George H. W. Bush",
@@ -1777,7 +1758,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-94",
+        "claimId": "claim-93",
         "startMs": 652600,
         "endMs": 656155,
         "text": "I don't know about We'll talk about that a little with Ross here in a bit.",
@@ -1786,7 +1767,7 @@
     ]
   },
   {
-    "id": "claim-95",
+    "id": "claim-94",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1796,7 +1777,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-95",
+        "claimId": "claim-94",
         "startMs": 660808,
         "endMs": 673466,
         "text": "I think, uh, American people make their own decisions on character, and at a time when we have work to do and we need action, I think they need to clearly understand the backgrounds of each person.",
@@ -1805,7 +1786,7 @@
     ]
   },
   {
-    "id": "claim-96",
+    "id": "claim-95",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1815,7 +1796,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-96",
+        "claimId": "claim-95",
         "startMs": 674347,
         "endMs": 681157,
         "text": "I think the press can play a huge role in making sure that the backgrounds are clearly presented in an objective way.",
@@ -1824,7 +1805,7 @@
     ]
   },
   {
-    "id": "claim-97",
+    "id": "claim-96",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1834,10 +1815,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-97",
+        "claimId": "claim-96",
         "startMs": 683965,
         "endMs": 692301,
         "text": "Certainly anyone in the White House should have the character to be there, but I think it's very important to measure when and where things occurred.",
+        "speaker": "Ross Perot"
+      }
+    ]
+  },
+  {
+    "id": "claim-97",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Ross Perot",
+    "startMs": 692574,
+    "endMs": 698999,
+    "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
+    "topicId": "topic-41",
+    "occurrences": [
+      {
+        "claimId": "claim-97",
+        "startMs": 692574,
+        "endMs": 698999,
+        "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
         "speaker": "Ross Perot"
       }
     ]
@@ -1847,32 +1847,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Ross Perot",
-    "startMs": 692574,
-    "endMs": 698999,
-    "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
-    "topicId": "topic-42",
-    "occurrences": [
-      {
-        "claimId": "claim-98",
-        "startMs": 692574,
-        "endMs": 698999,
-        "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
-        "speaker": "Ross Perot"
-      }
-    ]
-  },
-  {
-    "id": "claim-99",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Ross Perot",
     "startMs": 699882,
     "endMs": 708909,
     "text": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
-    "topicId": "topic-42",
+    "topicId": "topic-41",
     "occurrences": [
       {
-        "claimId": "claim-99",
+        "claimId": "claim-98",
         "startMs": 699882,
         "endMs": 708909,
         "text": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
@@ -1881,7 +1862,7 @@
     ]
   },
   {
-    "id": "claim-100",
+    "id": "claim-99",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1891,7 +1872,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-100",
+        "claimId": "claim-99",
         "startMs": 709680,
         "endMs": 711576,
         "text": "If you make it as a young man, time passes.",
@@ -1900,7 +1881,7 @@
     ]
   },
   {
-    "id": "claim-101",
+    "id": "claim-100",
     "type": "prediction",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1910,7 +1891,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-101",
+        "claimId": "claim-100",
         "startMs": 712250,
         "endMs": 725886,
         "text": "So I would say, just, you know, look at all three of us, decide who you think will do the job, pick that person in November, because believe me, as I've said before, the party's over and it's time for the cleanup crew.",
@@ -1919,7 +1900,7 @@
     ]
   },
   {
-    "id": "claim-102",
+    "id": "claim-101",
     "type": "opinion",
     "checkable": false,
     "speaker": "Ross Perot",
@@ -1929,11 +1910,30 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-102",
+        "claimId": "claim-101",
         "startMs": 726770,
         "endMs": 735776,
         "text": "And we do have to have change, and people who never take responsibility for anything when it happens on their watch and people who are in charge.",
         "speaker": "Ross Perot"
+      }
+    ]
+  },
+  {
+    "id": "claim-102",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 744737,
+    "endMs": 751325,
+    "text": "Ross gave a good answer, but I've got to respond directly to Mr. Bush.",
+    "topicId": "topic-42",
+    "occurrences": [
+      {
+        "claimId": "claim-102",
+        "startMs": 744737,
+        "endMs": 751325,
+        "text": "Ross gave a good answer, but I've got to respond directly to Mr. Bush.",
+        "speaker": "Bill Clinton"
       }
     ]
   },
@@ -1943,34 +1943,34 @@
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 744737,
-    "endMs": 747574,
-    "text": "Ross gave a good answer, but I've got to respond directly to Mr.",
+    "endMs": 751325,
+    "text": "You have questioned my patriotism.",
     "topicId": "topic-43",
     "occurrences": [
       {
         "claimId": "claim-103",
         "startMs": 744737,
-        "endMs": 747574,
-        "text": "Ross gave a good answer, but I've got to respond directly to Mr.",
+        "endMs": 751325,
+        "text": "You have questioned my patriotism.",
         "speaker": "Bill Clinton"
       }
     ]
   },
   {
     "id": "claim-104",
-    "type": "factual",
+    "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 747702,
-    "endMs": 751325,
-    "text": "You have questioned my patriotism.",
+    "startMs": 752047,
+    "endMs": 759629,
+    "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
     "topicId": "topic-44",
     "occurrences": [
       {
         "claimId": "claim-104",
-        "startMs": 747702,
-        "endMs": 751325,
-        "text": "You have questioned my patriotism.",
+        "startMs": 752047,
+        "endMs": 759629,
+        "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -1980,35 +1980,35 @@
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 752047,
-    "endMs": 759629,
-    "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
+    "startMs": 759982,
+    "endMs": 761796,
+    "text": "When over 50,000 other Americans did.",
     "topicId": "topic-45",
     "occurrences": [
       {
         "claimId": "claim-105",
-        "startMs": 752047,
-        "endMs": 759629,
-        "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
+        "startMs": 759982,
+        "endMs": 761796,
+        "text": "When over 50,000 other Americans did.",
         "speaker": "Bill Clinton"
       }
     ]
   },
   {
     "id": "claim-106",
-    "type": "statistic",
+    "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 759982,
-    "endMs": 761796,
-    "text": "When over 50,000 other Americans did.",
+    "startMs": 762310,
+    "endMs": 764927,
+    "text": "Now, I honor your service in World War II.",
     "topicId": "topic-46",
     "occurrences": [
       {
         "claimId": "claim-106",
-        "startMs": 759982,
-        "endMs": 761796,
-        "text": "When over 50,000 other Americans did.",
+        "startMs": 762310,
+        "endMs": 764927,
+        "text": "Now, I honor your service in World War II.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2018,32 +2018,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 762310,
-    "endMs": 764927,
-    "text": "Now, I honor your service in World War II.",
-    "topicId": "topic-47",
-    "occurrences": [
-      {
-        "claimId": "claim-107",
-        "startMs": 762310,
-        "endMs": 764927,
-        "text": "Now, I honor your service in World War II.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-108",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
     "startMs": 765264,
     "endMs": 773886,
     "text": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
-    "topicId": "topic-47",
+    "topicId": "topic-46",
     "occurrences": [
       {
-        "claimId": "claim-108",
+        "claimId": "claim-107",
         "startMs": 765264,
         "endMs": 773886,
         "text": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
@@ -2052,7 +2033,7 @@
     ]
   },
   {
-    "id": "claim-109",
+    "id": "claim-108",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2062,10 +2043,29 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-109",
+        "claimId": "claim-108",
         "startMs": 775154,
         "endMs": 782025,
         "text": "But when Joe McCarthy went around this country attacking people's patriotism, he was wrong.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-109",
+    "type": "factual",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 782684,
+    "endMs": 787444,
+    "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
+    "topicId": "topic-47",
+    "occurrences": [
+      {
+        "claimId": "claim-109",
+        "startMs": 782684,
+        "endMs": 787444,
+        "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2075,32 +2075,13 @@
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 782684,
-    "endMs": 787444,
-    "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
-    "topicId": "topic-48",
-    "occurrences": [
-      {
-        "claimId": "claim-110",
-        "startMs": 782684,
-        "endMs": 787444,
-        "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-111",
-    "type": "factual",
-    "checkable": true,
-    "speaker": "Bill Clinton",
     "startMs": 787912,
     "endMs": 790206,
     "text": "Your father was right to stand up to Joe McCarthy.",
-    "topicId": "topic-32",
+    "topicId": "topic-31",
     "occurrences": [
       {
-        "claimId": "claim-111",
+        "claimId": "claim-110",
         "startMs": 787912,
         "endMs": 790206,
         "text": "Your father was right to stand up to Joe McCarthy.",
@@ -2109,7 +2090,7 @@
     ]
   },
   {
-    "id": "claim-112",
+    "id": "claim-111",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2119,7 +2100,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-112",
+        "claimId": "claim-111",
         "startMs": 790594,
         "endMs": 792435,
         "text": "You were wrong to attack my patriotism.",
@@ -2128,7 +2109,7 @@
     ]
   },
   {
-    "id": "claim-113",
+    "id": "claim-112",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2138,7 +2119,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-113",
+        "claimId": "claim-112",
         "startMs": 792972,
         "endMs": 799103,
         "text": "I was opposed to the war, but I love my country, and we need a president who will bring this country together, not divide it.",
@@ -2147,7 +2128,7 @@
     ]
   },
   {
-    "id": "claim-114",
+    "id": "claim-113",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2157,7 +2138,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-114",
+        "claimId": "claim-113",
         "startMs": 800278,
         "endMs": 801501,
         "text": "I want to lead a unified country.",
@@ -2166,17 +2147,17 @@
     ]
   },
   {
-    "id": "claim-115",
+    "id": "claim-114",
     "type": "factual",
     "checkable": true,
     "speaker": "Ann Compton (panelist)",
     "startMs": 814137,
     "endMs": 828142,
     "text": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase.",
-    "topicId": "topic-49",
+    "topicId": "topic-48",
     "occurrences": [
       {
-        "claimId": "claim-115",
+        "claimId": "claim-114",
         "startMs": 814137,
         "endMs": 828142,
         "text": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase.",
@@ -2185,27 +2166,46 @@
     ]
   },
   {
-    "id": "claim-116",
+    "id": "claim-115",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 829536,
     "endMs": 834631,
     "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
-    "topicId": "topic-49",
+    "topicId": "topic-48",
     "occurrences": [
       {
-        "claimId": "claim-116",
+        "claimId": "claim-115",
         "startMs": 829536,
         "endMs": 834631,
         "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
         "speaker": "Bill Clinton"
       },
       {
-        "claimId": "claim-121",
+        "claimId": "claim-120",
         "startMs": 861113,
         "endMs": 868681,
         "text": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above.",
+        "speaker": "Bill Clinton"
+      }
+    ]
+  },
+  {
+    "id": "claim-116",
+    "type": "statistic",
+    "checkable": true,
+    "speaker": "Bill Clinton",
+    "startMs": 835288,
+    "endMs": 839919,
+    "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
+    "topicId": "topic-49",
+    "occurrences": [
+      {
+        "claimId": "claim-116",
+        "startMs": 835288,
+        "endMs": 839919,
+        "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
         "speaker": "Bill Clinton"
       }
     ]
@@ -2215,32 +2215,13 @@
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
-    "startMs": 835288,
-    "endMs": 839919,
-    "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
-    "topicId": "topic-50",
-    "occurrences": [
-      {
-        "claimId": "claim-117",
-        "startMs": 835288,
-        "endMs": 839919,
-        "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-118",
-    "type": "statistic",
-    "checkable": true,
-    "speaker": "Bill Clinton",
     "startMs": 840818,
     "endMs": 853095,
     "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
-    "topicId": "topic-50",
+    "topicId": "topic-49",
     "occurrences": [
       {
-        "claimId": "claim-118",
+        "claimId": "claim-117",
         "startMs": 840818,
         "endMs": 853095,
         "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
@@ -2249,7 +2230,7 @@
     ]
   },
   {
-    "id": "claim-119",
+    "id": "claim-118",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2259,7 +2240,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-119",
+        "claimId": "claim-118",
         "startMs": 853528,
         "endMs": 856324,
         "text": "So that is where my income limit would trigger.",
@@ -2268,17 +2249,17 @@
     ]
   },
   {
-    "id": "claim-120",
+    "id": "claim-119",
     "type": "statistic",
     "checkable": true,
     "speaker": "Ann Compton (panelist)",
     "startMs": 856983,
     "endMs": 860968,
     "text": "So there would be no tax increases below $200,000.",
-    "topicId": "topic-51",
+    "topicId": "topic-50",
     "occurrences": [
       {
-        "claimId": "claim-120",
+        "claimId": "claim-119",
         "startMs": 856983,
         "endMs": 860968,
         "text": "So there would be no tax increases below $200,000.",
@@ -2287,7 +2268,7 @@
     ]
   },
   {
-    "id": "claim-122",
+    "id": "claim-121",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2297,7 +2278,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-122",
+        "claimId": "claim-121",
         "startMs": 869034,
         "endMs": 877774,
         "text": "Then we want to give modest middle-class tax relief to restore some fairness, especially to middle-class people with families with incomes of under $60,000.",
@@ -2306,7 +2287,7 @@
     ]
   },
   {
-    "id": "claim-123",
+    "id": "claim-122",
     "type": "prediction",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2316,7 +2297,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-123",
+        "claimId": "claim-122",
         "startMs": 878416,
         "endMs": 892747,
         "text": "In addition to that, the money that I raise from upper-income people and from asking foreign corporations just to pay the same income on their income earned in America that American corporations do will be used to give incentives back to upper-income people.",
@@ -2325,7 +2306,7 @@
     ]
   },
   {
-    "id": "claim-124",
+    "id": "claim-123",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2335,7 +2316,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-124",
+        "claimId": "claim-123",
         "startMs": 893213,
         "endMs": 901215,
         "text": "I want to give people permanent incentives, an investment tax credit like President Kennedy and the Congress inaugurated in the early '60s to get industry moving again.",
@@ -2344,7 +2325,7 @@
     ]
   },
   {
-    "id": "claim-125",
+    "id": "claim-124",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2354,7 +2335,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-125",
+        "claimId": "claim-124",
         "startMs": 902034,
         "endMs": 909056,
         "text": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions.",
@@ -2363,17 +2344,17 @@
     ]
   },
   {
-    "id": "claim-126",
+    "id": "claim-125",
     "type": "factual",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 909442,
     "endMs": 911386,
     "text": "We've got to have no more trickle-down.",
-    "topicId": "topic-52",
+    "topicId": "topic-51",
     "occurrences": [
       {
-        "claimId": "claim-126",
+        "claimId": "claim-125",
         "startMs": 909442,
         "endMs": 911386,
         "text": "We've got to have no more trickle-down.",
@@ -2382,7 +2363,7 @@
     ]
   },
   {
-    "id": "claim-127",
+    "id": "claim-126",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2392,7 +2373,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-127",
+        "claimId": "claim-126",
         "startMs": 911450,
         "endMs": 913989,
         "text": "We don't need across-the-board tax cuts for the wealthy for nothing.",
@@ -2401,7 +2382,7 @@
     ]
   },
   {
-    "id": "claim-128",
+    "id": "claim-127",
     "type": "opinion",
     "checkable": false,
     "speaker": "Bill Clinton",
@@ -2411,7 +2392,7 @@
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-128",
+        "claimId": "claim-127",
         "startMs": 914343,
         "endMs": 918745,
         "text": "We need to say, here's your tax incentive if you create American jobs the old-fashioned way.",
@@ -2420,55 +2401,36 @@
     ]
   },
   {
-    "id": "claim-129",
+    "id": "claim-128",
     "type": "promise",
     "checkable": false,
     "speaker": "Bill Clinton",
     "startMs": 919003,
-    "endMs": 922160,
-    "text": "I'd like to create more millionaires than were created under Mr.",
+    "endMs": 928764,
+    "text": "I'd like to create more millionaires than were created under Mr. Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
     "topicId": null,
     "occurrences": [
       {
-        "claimId": "claim-129",
+        "claimId": "claim-128",
         "startMs": 919003,
-        "endMs": 922160,
-        "text": "I'd like to create more millionaires than were created under Mr.",
-        "speaker": "Bill Clinton"
-      }
-    ]
-  },
-  {
-    "id": "claim-130",
-    "type": "statistic",
-    "checkable": true,
-    "speaker": "Bill Clinton",
-    "startMs": 922208,
-    "endMs": 928764,
-    "text": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
-    "topicId": "topic-53",
-    "occurrences": [
-      {
-        "claimId": "claim-130",
-        "startMs": 922208,
         "endMs": 928764,
-        "text": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
+        "text": "I'd like to create more millionaires than were created under Mr. Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
         "speaker": "Bill Clinton"
       }
     ]
   },
   {
-    "id": "claim-131",
+    "id": "claim-129",
     "type": "statistic",
     "checkable": true,
     "speaker": "Bill Clinton",
     "startMs": 928812,
     "endMs": 931808,
     "text": "We're down 35,000 jobs in the private sector.",
-    "topicId": "topic-53",
+    "topicId": "topic-52",
     "occurrences": [
       {
-        "claimId": "claim-131",
+        "claimId": "claim-129",
         "startMs": 928812,
         "endMs": 931808,
         "text": "We're down 35,000 jobs in the private sector.",

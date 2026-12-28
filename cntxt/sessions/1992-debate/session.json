@@ -3,7 +3,7 @@
   "ingest": {
     "id": "1992-debate",
     "kind": "preloaded",
-    "title": "First 1992 presidential debate (Bush, Clinton, Perot), opening segment",
+    "title": "1992 demo session",
     "filename": "debate1992.opus",
     "durationMs": 935400,
     "speakers": [
@@ -19,7 +19,7 @@
   "researcher": "fixture",
   "researcherStatus": "ok",
   "researchRequests": 0,
-  "pagesCreated": 53,
-  "uniqueClaims": 130,
-  "factsProposed": 132
+  "pagesCreated": 52,
+  "uniqueClaims": 128,
+  "factsProposed": 128
 }

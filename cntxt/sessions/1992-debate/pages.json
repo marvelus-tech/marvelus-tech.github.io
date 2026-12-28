@@ -186,7 +186,7 @@
     "id": "page-topic-7",
     "topicId": "topic-7",
     "title": "Tonight I say to the president",
-    "currentClaim": "Tonight I say to the president, Mr.",
+    "currentClaim": "Tonight I say to the president, Mr. Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
       "claim-12"
@@ -194,38 +194,8 @@
     "claims": [
       {
         "id": "claim-12",
-        "text": "Tonight I say to the president, Mr.",
+        "text": "Tonight I say to the president, Mr. Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
         "startMs": 195377,
-        "speaker": "Bill Clinton"
-      }
-    ],
-    "facts": [
-      {
-        "text": "This claim was spoken in the opening of the 11 Oct 1992 presidential debate in St. Louis.",
-        "sourceUrl": "https://www.debates.org/voter-education/debate-transcripts/october-11-1992-first-half-debate-transcript/"
-      },
-      {
-        "text": "The source recording is public domain, from the George H. W. Bush Presidential Library via Wikimedia Commons.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Debate_with_George_H._W._Bush,_Bill_Clinton_and_Ross_Perot_11_October_1992.webm"
-      }
-    ],
-    "createdAtMs": 198444,
-    "updatedAtMs": 198444
-  },
-  {
-    "id": "page-topic-8",
-    "topicId": "topic-8",
-    "title": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work",
-    "currentClaim": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
-    "currentSpeaker": "Bill Clinton",
-    "claimIds": [
-      "claim-13"
-    ],
-    "claims": [
-      {
-        "id": "claim-13",
-        "text": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work.",
-        "startMs": 198492,
         "speaker": "Bill Clinton"
       }
     ],
@@ -243,17 +213,17 @@
     "updatedAtMs": 204995
   },
   {
-    "id": "page-topic-9",
-    "topicId": "topic-9",
+    "id": "page-topic-8",
+    "topicId": "topic-8",
     "title": "We saw that message in the late '70s, and we heard a lot about change",
     "currentClaim": "We saw that message in the late '70s, and we heard a lot about change.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-20"
+      "claim-19"
     ],
     "claims": [
       {
-        "id": "claim-20",
+        "id": "claim-19",
         "text": "We saw that message in the late '70s, and we heard a lot about change.",
         "startMs": 240712,
         "speaker": "George H. W. Bush"
@@ -273,17 +243,17 @@
     "updatedAtMs": 243957
   },
   {
-    "id": "page-topic-10",
-    "topicId": "topic-10",
+    "id": "page-topic-9",
+    "topicId": "topic-9",
     "title": "The misery index went right through the roof",
     "currentClaim": "The misery index went right through the roof.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-21"
+      "claim-20"
     ],
     "claims": [
       {
-        "id": "claim-21",
+        "id": "claim-20",
         "text": "The misery index went right through the roof.",
         "startMs": 244005,
         "speaker": "George H. W. Bush"
@@ -303,17 +273,17 @@
     "updatedAtMs": 246655
   },
   {
-    "id": "page-topic-11",
-    "topicId": "topic-11",
+    "id": "page-topic-10",
+    "topicId": "topic-10",
     "title": "Congress",
     "currentClaim": "And the way we're going to get it done is we're going to have a brand-new Congress.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-23"
+      "claim-22"
     ],
     "claims": [
       {
-        "id": "claim-23",
+        "id": "claim-22",
         "text": "And the way we're going to get it done is we're going to have a brand-new Congress.",
         "startMs": 251010,
         "speaker": "George H. W. Bush"
@@ -333,17 +303,17 @@
     "updatedAtMs": 254769
   },
   {
-    "id": "page-topic-12",
-    "topicId": "topic-12",
+    "id": "page-topic-11",
+    "topicId": "topic-11",
     "title": "A lot of them are thrown out because of all the scandals",
     "currentClaim": "A lot of them are thrown out because of all the scandals.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-24"
+      "claim-23"
     ],
     "claims": [
       {
-        "id": "claim-24",
+        "id": "claim-23",
         "text": "A lot of them are thrown out because of all the scandals.",
         "startMs": 255107,
         "speaker": "George H. W. Bush"
@@ -363,17 +333,17 @@
     "updatedAtMs": 257380
   },
   {
-    "id": "page-topic-13",
-    "topicId": "topic-13",
+    "id": "page-topic-12",
+    "topicId": "topic-12",
     "title": "I've worked hard to create good jobs and to educate people",
     "currentClaim": "I've worked hard to create good jobs and to educate people.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-29"
+      "claim-28"
     ],
     "claims": [
       {
-        "id": "claim-29",
+        "id": "claim-28",
         "text": "I've worked hard to create good jobs and to educate people.",
         "startMs": 291756,
         "speaker": "Bill Clinton"
@@ -397,17 +367,17 @@
     "updatedAtMs": 294590
   },
   {
-    "id": "page-topic-14",
-    "topicId": "topic-14",
+    "id": "page-topic-13",
+    "topicId": "topic-13",
     "title": "My state now ranks first in the country in job growth this year",
     "currentClaim": "My state now ranks first in the country in job growth this year.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-30"
+      "claim-29"
     ],
     "claims": [
       {
-        "id": "claim-30",
+        "id": "claim-29",
         "text": "My state now ranks first in the country in job growth this year.",
         "startMs": 295250,
         "speaker": "Bill Clinton"
@@ -431,17 +401,17 @@
     "updatedAtMs": 299187
   },
   {
-    "id": "page-topic-15",
-    "topicId": "topic-15",
+    "id": "page-topic-14",
+    "topicId": "topic-14",
     "title": "4th in income growth, 4th in the reduction of poverty",
     "currentClaim": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-31"
+      "claim-30"
     ],
     "claims": [
       {
-        "id": "claim-31",
+        "id": "claim-30",
         "text": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine.",
         "startMs": 300414,
         "speaker": "Bill Clinton"
@@ -465,17 +435,17 @@
     "updatedAtMs": 307528
   },
   {
-    "id": "page-topic-16",
-    "topicId": "topic-16",
+    "id": "page-topic-15",
+    "topicId": "topic-15",
     "title": "We have gone from first to 13th in the world in wages in the last 12 years",
     "currentClaim": "We have gone from first to 13th in the world in wages in the last 12 years.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-39"
+      "claim-38"
     ],
     "claims": [
       {
-        "id": "claim-39",
+        "id": "claim-38",
         "text": "We have gone from first to 13th in the world in wages in the last 12 years.",
         "startMs": 346641,
         "speaker": "Bill Clinton"
@@ -499,18 +469,18 @@
     "updatedAtMs": 350238
   },
   {
-    "id": "page-topic-17",
-    "topicId": "topic-17",
-    "title": "Since Mr. Bush",
-    "currentClaim": "Since Mr. Bush and Mr.",
+    "id": "page-topic-16",
+    "topicId": "topic-16",
+    "title": "Since Mr. Bush and Mr. Reagan",
+    "currentClaim": "Since Mr. Bush and Mr. Reagan have been in.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-40"
+      "claim-39"
     ],
     "claims": [
       {
-        "id": "claim-40",
-        "text": "Since Mr. Bush and Mr.",
+        "id": "claim-39",
+        "text": "Since Mr. Bush and Mr. Reagan have been in.",
         "startMs": 350640,
         "speaker": "Bill Clinton"
       }
@@ -525,21 +495,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Debate_with_George_H._W._Bush,_Bill_Clinton_and_Ross_Perot_11_October_1992.webm"
       }
     ],
-    "createdAtMs": 351667,
-    "updatedAtMs": 351667
+    "createdAtMs": 352405,
+    "updatedAtMs": 352405
   },
   {
-    "id": "page-topic-18",
-    "topicId": "topic-18",
+    "id": "page-topic-17",
+    "topicId": "topic-17",
     "title": "Personal income has dropped while people have worked harder",
     "currentClaim": "Personal income has dropped while people have worked harder.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-41"
+      "claim-40"
     ],
     "claims": [
       {
-        "id": "claim-41",
+        "id": "claim-40",
         "text": "Personal income has dropped while people have worked harder.",
         "startMs": 352998,
         "speaker": "Bill Clinton"
@@ -559,17 +529,17 @@
     "updatedAtMs": 355486
   },
   {
-    "id": "page-topic-19",
-    "topicId": "topic-19",
+    "id": "page-topic-18",
+    "topicId": "topic-18",
     "title": "In the last 4 years, there have been twice as many bankruptcies as new jobs created",
     "currentClaim": "In the last 4 years, there have been twice as many bankruptcies as new jobs created.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-42"
+      "claim-41"
     ],
     "claims": [
       {
-        "id": "claim-42",
+        "id": "claim-41",
         "text": "In the last 4 years, there have been twice as many bankruptcies as new jobs created.",
         "startMs": 355871,
         "speaker": "Bill Clinton"
@@ -593,17 +563,17 @@
     "updatedAtMs": 360268
   },
   {
-    "id": "page-topic-20",
-    "topicId": "topic-20",
+    "id": "page-topic-19",
+    "topicId": "topic-19",
     "title": "The same old experience is not relevant",
     "currentClaim": "The same old experience is not relevant.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-44"
+      "claim-43"
     ],
     "claims": [
       {
-        "id": "claim-44",
+        "id": "claim-43",
         "text": "The same old experience is not relevant.",
         "startMs": 362450,
         "speaker": "Bill Clinton"
@@ -623,17 +593,17 @@
     "updatedAtMs": 364649
   },
   {
-    "id": "page-topic-21",
-    "topicId": "topic-21",
+    "id": "page-topic-20",
+    "topicId": "topic-20",
     "title": "Cold War",
     "currentClaim": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-45"
+      "claim-44"
     ],
     "claims": [
       {
-        "id": "claim-45",
+        "id": "claim-44",
         "text": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education.",
         "startMs": 364777,
         "speaker": "Bill Clinton"
@@ -657,17 +627,17 @@
     "updatedAtMs": 377599
   },
   {
-    "id": "page-topic-22",
-    "topicId": "topic-22",
+    "id": "page-topic-21",
+    "topicId": "topic-21",
     "title": "Controlling American",
     "currentClaim": "Controlling American health care costs, and bringing the American people together.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-46"
+      "claim-45"
     ],
     "claims": [
       {
-        "id": "claim-46",
+        "id": "claim-45",
         "text": "Controlling American health care costs, and bringing the American people together.",
         "startMs": 377923,
         "speaker": "Bill Clinton"
@@ -687,17 +657,17 @@
     "updatedAtMs": 381646
   },
   {
-    "id": "page-topic-23",
-    "topicId": "topic-23",
-    "title": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is",
+    "id": "page-topic-22",
+    "topicId": "topic-22",
+    "title": "Make everybody believe the economy",
     "currentClaim": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-52"
+      "claim-51"
     ],
     "claims": [
       {
-        "id": "claim-52",
+        "id": "claim-51",
         "text": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is.",
         "startMs": 410351,
         "speaker": "George H. W. Bush"
@@ -717,17 +687,17 @@
     "updatedAtMs": 417211
   },
   {
-    "id": "page-topic-24",
-    "topicId": "topic-24",
+    "id": "page-topic-23",
+    "topicId": "topic-23",
     "title": "But this country is not coming apart at the seams, for heaven's sakes",
     "currentClaim": "But this country is not coming apart at the seams, for heaven's sakes.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-53"
+      "claim-52"
     ],
     "claims": [
       {
-        "id": "claim-53",
+        "id": "claim-52",
         "text": "But this country is not coming apart at the seams, for heaven's sakes.",
         "startMs": 417644,
         "speaker": "George H. W. Bush"
@@ -747,17 +717,17 @@
     "updatedAtMs": 420706
   },
   {
-    "id": "page-topic-25",
-    "topicId": "topic-25",
+    "id": "page-topic-24",
+    "topicId": "topic-24",
     "title": "We're the United States of America",
     "currentClaim": "We're the United States of America.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-54"
+      "claim-53"
     ],
     "claims": [
       {
-        "id": "claim-54",
+        "id": "claim-53",
         "text": "We're the United States of America.",
         "startMs": 421556,
         "speaker": "George H. W. Bush"
@@ -777,17 +747,17 @@
     "updatedAtMs": 422998
   },
   {
-    "id": "page-topic-26",
-    "topicId": "topic-26",
+    "id": "page-topic-25",
+    "topicId": "topic-25",
     "title": "We, in spite of the economic problems, we are the most respected economy around the world",
     "currentClaim": "We, in spite of the economic problems, we are the most respected economy around the world.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-55"
+      "claim-54"
     ],
     "claims": [
       {
-        "id": "claim-55",
+        "id": "claim-54",
         "text": "We, in spite of the economic problems, we are the most respected economy around the world.",
         "startMs": 423175,
         "speaker": "George H. W. Bush"
@@ -807,17 +777,17 @@
     "updatedAtMs": 427872
   },
   {
-    "id": "page-topic-27",
-    "topicId": "topic-27",
+    "id": "page-topic-26",
+    "topicId": "topic-26",
     "title": "We've been caught up in a global slowdown",
     "currentClaim": "We've been caught up in a global slowdown.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-57"
+      "claim-56"
     ],
     "claims": [
       {
-        "id": "claim-57",
+        "id": "claim-56",
         "text": "We've been caught up in a global slowdown.",
         "startMs": 429667,
         "speaker": "George H. W. Bush"
@@ -837,17 +807,17 @@
     "updatedAtMs": 431991
   },
   {
-    "id": "page-topic-28",
-    "topicId": "topic-28",
+    "id": "page-topic-27",
+    "topicId": "topic-27",
     "title": "And yes, people are hurting",
     "currentClaim": "And yes, people are hurting.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-61"
+      "claim-60"
     ],
     "claims": [
       {
-        "id": "claim-61",
+        "id": "claim-60",
         "text": "And yes, people are hurting.",
         "startMs": 452644,
         "speaker": "George H. W. Bush"
@@ -867,17 +837,17 @@
     "updatedAtMs": 453910
   },
   {
-    "id": "page-topic-29",
-    "topicId": "topic-29",
+    "id": "page-topic-28",
+    "topicId": "topic-28",
     "title": "I don't have any experience in running up a $4 trillion debt",
     "currentClaim": "I don't have any experience in running up a $4 trillion debt.",
     "currentSpeaker": "Ross Perot",
     "claimIds": [
-      "claim-65"
+      "claim-64"
     ],
     "claims": [
       {
-        "id": "claim-65",
+        "id": "claim-64",
         "text": "I don't have any experience in running up a $4 trillion debt.",
         "startMs": 473259,
         "speaker": "Ross Perot"
@@ -901,17 +871,17 @@
     "updatedAtMs": 476020
   },
   {
-    "id": "page-topic-30",
-    "topicId": "topic-30",
+    "id": "page-topic-29",
+    "topicId": "topic-29",
     "title": "Gridlock government where nobody takes responsibility",
     "currentClaim": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else.",
     "currentSpeaker": "Ross Perot",
     "claimIds": [
-      "claim-66"
+      "claim-65"
     ],
     "claims": [
       {
-        "id": "claim-66",
+        "id": "claim-65",
         "text": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else.",
         "startMs": 477369,
         "speaker": "Ross Perot"
@@ -931,17 +901,17 @@
     "updatedAtMs": 486329
   },
   {
-    "id": "page-topic-31",
-    "topicId": "topic-31",
+    "id": "page-topic-30",
+    "topicId": "topic-30",
     "title": "I've got a lot of experience not taking 10 years to solve a 10-minute problem",
     "currentClaim": "I've got a lot of experience not taking 10 years to solve a 10-minute problem.",
     "currentSpeaker": "Ross Perot",
     "claimIds": [
-      "claim-69"
+      "claim-68"
     ],
     "claims": [
       {
-        "id": "claim-69",
+        "id": "claim-68",
         "text": "I've got a lot of experience not taking 10 years to solve a 10-minute problem.",
         "startMs": 507890,
         "speaker": "Ross Perot"
@@ -961,24 +931,24 @@
     "updatedAtMs": 511560
   },
   {
-    "id": "page-topic-32",
-    "topicId": "topic-32",
+    "id": "page-topic-31",
+    "topicId": "topic-31",
     "title": "Joe McCarthy",
     "currentClaim": "Your father was right to stand up to Joe McCarthy.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-74",
-      "claim-111"
+      "claim-73",
+      "claim-110"
     ],
     "claims": [
       {
-        "id": "claim-74",
+        "id": "claim-73",
         "text": "I said something the other day where I was accused of being like Joe McCarthy because I questioned— I put it this way.",
         "startMs": 539076,
         "speaker": "George H. W. Bush"
       },
       {
-        "id": "claim-111",
+        "id": "claim-110",
         "text": "Your father was right to stand up to Joe McCarthy.",
         "startMs": 787912,
         "speaker": "Bill Clinton"
@@ -998,17 +968,17 @@
     "updatedAtMs": 790206
   },
   {
-    "id": "page-topic-33",
-    "topicId": "topic-33",
+    "id": "page-topic-32",
+    "topicId": "topic-32",
     "title": "I, then maybe they say, well, it was a youthful indiscretion",
     "currentClaim": "I— then maybe they say, well, it was a youthful indiscretion.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-77"
+      "claim-76"
     ],
     "claims": [
       {
-        "id": "claim-77",
+        "id": "claim-76",
         "text": "I— then maybe they say, well, it was a youthful indiscretion.",
         "startMs": 560149,
         "speaker": "George H. W. Bush"
@@ -1028,17 +998,17 @@
     "updatedAtMs": 563691
   },
   {
-    "id": "page-topic-34",
-    "topicId": "topic-34",
+    "id": "page-topic-33",
+    "topicId": "topic-33",
     "title": "I was 19 or 20 flying off an aircraft carrier",
     "currentClaim": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-78"
+      "claim-77"
     ],
     "claims": [
       {
-        "id": "claim-78",
+        "id": "claim-77",
         "text": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces.",
         "startMs": 564236,
         "speaker": "George H. W. Bush"
@@ -1058,17 +1028,17 @@
     "updatedAtMs": 570149
   },
   {
-    "id": "page-topic-35",
-    "topicId": "topic-35",
+    "id": "page-topic-34",
+    "topicId": "topic-34",
     "title": "They get on me, Bill's gotten on me about \"read my lips.\"",
     "currentClaim": "They get on me, Bill's gotten on me about \"read my lips.\"",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-80"
+      "claim-79"
     ],
     "claims": [
       {
-        "id": "claim-80",
+        "id": "claim-79",
         "text": "They get on me, Bill's gotten on me about \"read my lips.\"",
         "startMs": 578274,
         "speaker": "George H. W. Bush"
@@ -1088,17 +1058,17 @@
     "updatedAtMs": 581101
   },
   {
-    "id": "page-topic-36",
-    "topicId": "topic-36",
+    "id": "page-topic-35",
+    "topicId": "topic-35",
     "title": "But he has made, not admitted a mistake",
     "currentClaim": "But he has made— not admitted a mistake.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-82"
+      "claim-81"
     ],
     "claims": [
       {
-        "id": "claim-82",
+        "id": "claim-81",
         "text": "But he has made— not admitted a mistake.",
         "startMs": 583510,
         "speaker": "George H. W. Bush"
@@ -1118,17 +1088,17 @@
     "updatedAtMs": 586721
   },
   {
-    "id": "page-topic-37",
-    "topicId": "topic-37",
+    "id": "page-topic-36",
+    "topicId": "topic-36",
     "title": "Demonstrate against his own country",
     "currentClaim": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-83"
+      "claim-82"
     ],
     "claims": [
       {
-        "id": "claim-83",
+        "id": "claim-82",
         "text": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted.",
         "startMs": 587203,
         "speaker": "George H. W. Bush"
@@ -1148,17 +1118,17 @@
     "updatedAtMs": 602486
   },
   {
-    "id": "page-topic-38",
-    "topicId": "topic-38",
+    "id": "page-topic-37",
+    "topicId": "topic-37",
     "title": "Some say, well, you're a little old-fashioned",
     "currentClaim": "Some say, well, you're a little old-fashioned.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-84"
+      "claim-83"
     ],
     "claims": [
       {
-        "id": "claim-84",
+        "id": "claim-83",
         "text": "Some say, well, you're a little old-fashioned.",
         "startMs": 603114,
         "speaker": "George H. W. Bush"
@@ -1178,17 +1148,17 @@
     "updatedAtMs": 604305
   },
   {
-    "id": "page-topic-39",
-    "topicId": "topic-39",
+    "id": "page-topic-38",
+    "topicId": "topic-38",
     "title": "And they all say, well, it was a long time ago",
     "currentClaim": "And they all say, well, it was a long time ago.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-89"
+      "claim-88"
     ],
     "claims": [
       {
-        "id": "claim-89",
+        "id": "claim-88",
         "text": "And they all say, well, it was a long time ago.",
         "startMs": 622832,
         "speaker": "George H. W. Bush"
@@ -1208,17 +1178,17 @@
     "updatedAtMs": 624461
   },
   {
-    "id": "page-topic-40",
-    "topicId": "topic-40",
+    "id": "page-topic-39",
+    "topicId": "topic-39",
     "title": "Say I made a terrible mistake",
     "currentClaim": "Say I made a terrible mistake.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-90"
+      "claim-89"
     ],
     "claims": [
       {
-        "id": "claim-90",
+        "id": "claim-89",
         "text": "Say I made a terrible mistake.",
         "startMs": 625520,
         "speaker": "George H. W. Bush"
@@ -1238,17 +1208,17 @@
     "updatedAtMs": 626985
   },
   {
-    "id": "page-topic-41",
-    "topicId": "topic-41",
+    "id": "page-topic-40",
+    "topicId": "topic-40",
     "title": "The Commander-in-Chief",
     "currentClaim": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era.",
     "currentSpeaker": "George H. W. Bush",
     "claimIds": [
-      "claim-92"
+      "claim-91"
     ],
     "claims": [
       {
-        "id": "claim-92",
+        "id": "claim-91",
         "text": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era.",
         "startMs": 640277,
         "speaker": "George H. W. Bush"
@@ -1268,24 +1238,24 @@
     "updatedAtMs": 646430
   },
   {
-    "id": "page-topic-42",
-    "topicId": "topic-42",
+    "id": "page-topic-41",
+    "topicId": "topic-41",
     "title": "Did they occur when you're a young person in your formative years",
     "currentClaim": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
     "currentSpeaker": "Ross Perot",
     "claimIds": [
-      "claim-98",
-      "claim-99"
+      "claim-97",
+      "claim-98"
     ],
     "claims": [
       {
-        "id": "claim-98",
+        "id": "claim-97",
         "text": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government.",
         "startMs": 692574,
         "speaker": "Ross Perot"
       },
       {
-        "id": "claim-99",
+        "id": "claim-98",
         "text": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket.",
         "startMs": 699882,
         "speaker": "Ross Perot"
@@ -1317,49 +1287,19 @@
     "updatedAtMs": 708909
   },
   {
-    "id": "page-topic-43",
-    "topicId": "topic-43",
-    "title": "Ross gave a good answer, but I've got to respond directly",
-    "currentClaim": "Ross gave a good answer, but I've got to respond directly to Mr.",
+    "id": "page-topic-42",
+    "topicId": "topic-42",
+    "title": "Ross gave a good answer, but I've got to respond directly to Mr. Bush",
+    "currentClaim": "Ross gave a good answer, but I've got to respond directly to Mr. Bush.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-103"
+      "claim-102"
     ],
     "claims": [
       {
-        "id": "claim-103",
-        "text": "Ross gave a good answer, but I've got to respond directly to Mr.",
+        "id": "claim-102",
+        "text": "Ross gave a good answer, but I've got to respond directly to Mr. Bush.",
         "startMs": 744737,
-        "speaker": "Bill Clinton"
-      }
-    ],
-    "facts": [
-      {
-        "text": "This claim was spoken in the opening of the 11 Oct 1992 presidential debate in St. Louis.",
-        "sourceUrl": "https://www.debates.org/voter-education/debate-transcripts/october-11-1992-first-half-debate-transcript/"
-      },
-      {
-        "text": "The source recording is public domain, from the George H. W. Bush Presidential Library via Wikimedia Commons.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Debate_with_George_H._W._Bush,_Bill_Clinton_and_Ross_Perot_11_October_1992.webm"
-      }
-    ],
-    "createdAtMs": 747574,
-    "updatedAtMs": 747574
-  },
-  {
-    "id": "page-topic-44",
-    "topicId": "topic-44",
-    "title": "You have questioned my patriotism",
-    "currentClaim": "You have questioned my patriotism.",
-    "currentSpeaker": "Bill Clinton",
-    "claimIds": [
-      "claim-104"
-    ],
-    "claims": [
-      {
-        "id": "claim-104",
-        "text": "You have questioned my patriotism.",
-        "startMs": 747702,
         "speaker": "Bill Clinton"
       }
     ],
@@ -1377,17 +1317,47 @@
     "updatedAtMs": 751325
   },
   {
-    "id": "page-topic-45",
-    "topicId": "topic-45",
+    "id": "page-topic-43",
+    "topicId": "topic-43",
+    "title": "You have questioned my patriotism",
+    "currentClaim": "You have questioned my patriotism.",
+    "currentSpeaker": "Bill Clinton",
+    "claimIds": [
+      "claim-103"
+    ],
+    "claims": [
+      {
+        "id": "claim-103",
+        "text": "You have questioned my patriotism.",
+        "startMs": 744737,
+        "speaker": "Bill Clinton"
+      }
+    ],
+    "facts": [
+      {
+        "text": "This claim was spoken in the opening of the 11 Oct 1992 presidential debate in St. Louis.",
+        "sourceUrl": "https://www.debates.org/voter-education/debate-transcripts/october-11-1992-first-half-debate-transcript/"
+      },
+      {
+        "text": "The source recording is public domain, from the George H. W. Bush Presidential Library via Wikimedia Commons.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Debate_with_George_H._W._Bush,_Bill_Clinton_and_Ross_Perot_11_October_1992.webm"
+      }
+    ],
+    "createdAtMs": 751325,
+    "updatedAtMs": 751325
+  },
+  {
+    "id": "page-topic-44",
+    "topicId": "topic-44",
     "title": "White House",
     "currentClaim": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-105"
+      "claim-104"
     ],
     "claims": [
       {
-        "id": "claim-105",
+        "id": "claim-104",
         "text": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970.",
         "startMs": 752047,
         "speaker": "Bill Clinton"
@@ -1407,17 +1377,17 @@
     "updatedAtMs": 759629
   },
   {
-    "id": "page-topic-46",
-    "topicId": "topic-46",
+    "id": "page-topic-45",
+    "topicId": "topic-45",
     "title": "When over 50,000 other Americans did",
     "currentClaim": "When over 50,000 other Americans did.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-106"
+      "claim-105"
     ],
     "claims": [
       {
-        "id": "claim-106",
+        "id": "claim-105",
         "text": "When over 50,000 other Americans did.",
         "startMs": 759982,
         "speaker": "Bill Clinton"
@@ -1437,24 +1407,24 @@
     "updatedAtMs": 761796
   },
   {
-    "id": "page-topic-47",
-    "topicId": "topic-47",
+    "id": "page-topic-46",
+    "topicId": "topic-46",
     "title": "World War II",
     "currentClaim": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-107",
-      "claim-108"
+      "claim-106",
+      "claim-107"
     ],
     "claims": [
       {
-        "id": "claim-107",
+        "id": "claim-106",
         "text": "Now, I honor your service in World War II.",
         "startMs": 762310,
         "speaker": "Bill Clinton"
       },
       {
-        "id": "claim-108",
+        "id": "claim-107",
         "text": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me.",
         "startMs": 765264,
         "speaker": "Bill Clinton"
@@ -1474,17 +1444,17 @@
     "updatedAtMs": 773886
   },
   {
-    "id": "page-topic-48",
-    "topicId": "topic-48",
+    "id": "page-topic-47",
+    "topicId": "topic-47",
     "title": "Prescott Bush",
     "currentClaim": "And a senator from Connecticut stood up to him named Prescott Bush.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-110"
+      "claim-109"
     ],
     "claims": [
       {
-        "id": "claim-110",
+        "id": "claim-109",
         "text": "And a senator from Connecticut stood up to him named Prescott Bush.",
         "startMs": 782684,
         "speaker": "Bill Clinton"
@@ -1504,31 +1474,31 @@
     "updatedAtMs": 787444
   },
   {
-    "id": "page-topic-49",
-    "topicId": "topic-49",
+    "id": "page-topic-48",
+    "topicId": "topic-48",
     "title": "Governor Clinton",
     "currentClaim": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
+      "claim-114",
       "claim-115",
-      "claim-116",
-      "claim-121"
+      "claim-120"
     ],
     "claims": [
       {
-        "id": "claim-115",
+        "id": "claim-114",
         "text": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase.",
         "startMs": 814137,
         "speaker": "Ann Compton (panelist)"
       },
       {
-        "id": "claim-116",
+        "id": "claim-115",
         "text": "The tax increase I have proposed triggers in at family incomes of $200,000 and above.",
         "startMs": 829536,
         "speaker": "Bill Clinton"
       },
       {
-        "id": "claim-121",
+        "id": "claim-120",
         "text": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above.",
         "startMs": 861113,
         "speaker": "Bill Clinton"
@@ -1552,24 +1522,24 @@
     "updatedAtMs": 868681
   },
   {
-    "id": "page-topic-50",
-    "topicId": "topic-50",
+    "id": "page-topic-49",
+    "topicId": "topic-49",
     "title": "Those are the people who in the 1980s had their incomes go up while their taxes went down",
     "currentClaim": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-117",
-      "claim-118"
+      "claim-116",
+      "claim-117"
     ],
     "claims": [
       {
-        "id": "claim-117",
+        "id": "claim-116",
         "text": "Those are the people who in the 1980s had their incomes go up while their taxes went down.",
         "startMs": 835288,
         "speaker": "Bill Clinton"
       },
       {
-        "id": "claim-118",
+        "id": "claim-117",
         "text": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes.",
         "startMs": 840818,
         "speaker": "Bill Clinton"
@@ -1593,17 +1563,17 @@
     "updatedAtMs": 853095
   },
   {
-    "id": "page-topic-51",
-    "topicId": "topic-51",
+    "id": "page-topic-50",
+    "topicId": "topic-50",
     "title": "So there would be no tax increases below $200,000",
     "currentClaim": "So there would be no tax increases below $200,000.",
     "currentSpeaker": "Ann Compton (panelist)",
     "claimIds": [
-      "claim-120"
+      "claim-119"
     ],
     "claims": [
       {
-        "id": "claim-120",
+        "id": "claim-119",
         "text": "So there would be no tax increases below $200,000.",
         "startMs": 856983,
         "speaker": "Ann Compton (panelist)"
@@ -1627,17 +1597,17 @@
     "updatedAtMs": 860968
   },
   {
-    "id": "page-topic-52",
-    "topicId": "topic-52",
+    "id": "page-topic-51",
+    "topicId": "topic-51",
     "title": "We've got to have no more trickle-down",
     "currentClaim": "We've got to have no more trickle-down.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-126"
+      "claim-125"
     ],
     "claims": [
       {
-        "id": "claim-126",
+        "id": "claim-125",
         "text": "We've got to have no more trickle-down.",
         "startMs": 909442,
         "speaker": "Bill Clinton"
@@ -1657,38 +1627,23 @@
     "updatedAtMs": 911386
   },
   {
-    "id": "page-topic-53",
-    "topicId": "topic-53",
-    "title": "Bush and Mr. Reagan",
+    "id": "page-topic-52",
+    "topicId": "topic-52",
+    "title": "We're down 35,000 jobs in the private sector",
     "currentClaim": "We're down 35,000 jobs in the private sector.",
     "currentSpeaker": "Bill Clinton",
     "claimIds": [
-      "claim-130",
-      "claim-131"
+      "claim-129"
     ],
     "claims": [
       {
-        "id": "claim-130",
-        "text": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years.",
-        "startMs": 922208,
-        "speaker": "Bill Clinton"
-      },
-      {
-        "id": "claim-131",
+        "id": "claim-129",
         "text": "We're down 35,000 jobs in the private sector.",
         "startMs": 928812,
         "speaker": "Bill Clinton"
       }
     ],
     "facts": [
-      {
-        "text": "This claim was spoken in the opening of the 11 Oct 1992 presidential debate in St. Louis.",
-        "sourceUrl": "https://www.debates.org/voter-education/debate-transcripts/october-11-1992-first-half-debate-transcript/"
-      },
-      {
-        "text": "The source recording is public domain, from the George H. W. Bush Presidential Library via Wikimedia Commons.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Debate_with_George_H._W._Bush,_Bill_Clinton_and_Ross_Perot_11_October_1992.webm"
-      },
       {
         "text": "The U.S. unemployment rate peaked near 7.8 percent in June 1992.",
         "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
@@ -1702,7 +1657,7 @@
         "sourceUrl": "https://www.census.gov/topics/income-poverty/poverty.html"
       }
     ],
-    "createdAtMs": 928764,
+    "createdAtMs": 931808,
     "updatedAtMs": 931808
   }
 ]
