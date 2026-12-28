@@ -58,7 +58,10 @@ function renderList(bases) {
     const ready = Number(base.readyCount ?? 0);
     li.innerHTML = `
       <a class="knowledge-card__title" href="knowledge-base.html?id=${encodeURIComponent(base.id)}">${escapeHtml(base.name)}</a>
-      <p class="meta">${sources} source${sources === 1 ? "" : "s"} · ${ready} ready · Updated ${escapeHtml(formatUpdatedAt(base.updatedAt))}</p>
+      <p class="knowledge-card__meta">
+        <span>${sources} source${sources === 1 ? "" : "s"} · ${ready} ready</span>
+        <time datetime="${escapeHtml(base.updatedAt ?? "")}">Updated ${escapeHtml(formatUpdatedAt(base.updatedAt))}</time>
+      </p>
     `;
     listEl.appendChild(li);
   }
@@ -73,7 +76,7 @@ if (!apiBase) {
 } else {
   const me = await apiFetch(apiBase, "/api/me").catch(() => null);
   if (!me?.authenticated) {
-    const back = encodeURIComponent("/cntxt/app/knowledge.html");
+    const back = encodeURIComponent(`${location.pathname}${location.search}${location.hash}`);
     location.replace(`index.html?return=${back}`);
   } else {
     userLine.textContent = me.user?.email

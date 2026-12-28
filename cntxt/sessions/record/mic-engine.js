@@ -253,6 +253,15 @@ function classifyClaim(text, context = {}) {
   }
   return { keep: true, type, checkable };
 }
+var FOLLOW_UP_STOP = new Set(
+  "a an and are as at be but by did do does for from had has have happened how i if in is it its kids maybe me mine my no of ok okay on or so that the their them then there they this to too was we well were what when where which who why will with yes you your about".split(
+    " "
+  )
+);
+function isMeaningfulFollowUp(claimText) {
+  const tokens = claimText.toLowerCase().match(/[\p{L}\p{N}']+/gu) ?? [];
+  return tokens.some((token) => token.length > 2 && !FOLLOW_UP_STOP.has(token));
+}
 function stripQuestionTail(text) {
   return text.replace(/\?+["')\]]?\s*$/u, "").trim();
 }
@@ -280,8 +289,12 @@ function rewriteQuestionToClaim(text, priorEntityPhrase) {
     const rest = doDoes[2];
     declarative = /\b(?:he|she|it)\b/i.test(subj) ? `${subj} ${rest.replace(/\?$/, "")}.` : `${subj} ${rest}.`;
   }
-  const canCould = !declarative && body.match(/^(?:can|could)\s+(.+?)\s+(.+?)$/iu);
+  const canCould = !declarative && body.match(
+    /^(?:can|could)\s+(.+?)\s+((?:bring|lower|reduce|save|cover|help|make|get|cause|drop|raise|change|affect)\b.*)$/iu
+  );
   if (canCould) declarative = `${canCould[1]} can ${canCould[2]}.`;
+  const canCouldFallback = !declarative && body.match(/^(?:can|could)\s+(.+?)\s+(.+?)$/iu);
+  if (canCouldFallback) declarative = `${canCouldFallback[1]} can ${canCouldFallback[2]}.`;
   const thereBe = /^((?:is|are)\s+there\b)/i.test(body);
   const copula = !declarative && !thereBe && body.match(/^(is|are|was|were)\s+(.+?)\s+(.+?)$/iu);
   if (copula) {
@@ -2201,10 +2214,16 @@ var HeuristicClaimExtractor = class {
       derivedFromQuestion = rewrite.derivedFromQuestion;
     }
     const verdict = classifyClaim(claimText, { moderator: segment.speakerRole === "moderator" });
-    if (!verdict.keep) {
+    const followUp = derivedFromQuestion && verdict.reason === "filler" && isMeaningfulFollowUp(claimText);
+    if (!verdict.keep && !followUp) {
       const reason = verdict.reason ?? "other";
       this.counts.dropped[reason] = (this.counts.dropped[reason] ?? 0) + 1;
       return void 0;
+    }
+    if (followUp) {
+      verdict.keep = true;
+      verdict.type = verdict.type ?? "opinion";
+      verdict.checkable = false;
     }
     if (verdict.curiosity) {
       this.counts.dropped.curiosity = (this.counts.dropped.curiosity ?? 0) + 1;
@@ -2937,7 +2956,67 @@ function createPipelineSession(config) {
       ...claim.speaker ? { speaker: claim.speaker } : {}
     });
     if (isRepeat) duplicatesMerged += 1;
+    const researchContext = {
+      discourse: discourseBuffer.snapshot(claim.endMs)
+    };
+    let knowledgeFacts;
     if (claim.checkable === false) {
+      const pendingTopic = {
+        id: "pending",
+        title: claim.text,
+        tokens: [],
+        claimIds: [claim.id]
+      };
+      const proposedFacts = await timed(
+        "researcher",
+        () => config.researcher.research(claim, pendingTopic, researchContext)
+      );
+      factsProposed += proposedFacts.length;
+      const cited = proposedFacts.filter(isCitedFact);
+      factsDroppedForNoSource += proposedFacts.length - cited.length;
+      knowledgeFacts = cited.filter((fact) => fact.provider === "knowledge" || fact.private);
+      if (!knowledgeFacts.length) {
+        record(
+          claim.endMs,
+          "claimExtractor",
+          isRepeat ? "repeat-not-checkable" : "claim-not-checkable",
+          claim.type ?? "not checkable",
+          merged.id,
+          void 0,
+          claim
+        );
+        return;
+      }
+    }
+    const priorTopicId = topicByMergedClaim.get(merged.id);
+    const priorTopic = priorTopicId ? topics.find((candidate) => candidate.id === priorTopicId) : void 0;
+    const topic = priorTopic ?? await timed("topicGrouper", () => config.grouper.group(claim, topics, researchContext));
+    if (priorTopic) priorTopic.claimIds.push(claim.id);
+    topicByMergedClaim.set(merged.id, topic.id);
+    record(claim.endMs, "topicGrouper", "topic-grouped", topic.title, topic.id, void 0, claim);
+    const existingPage = pages.get(topic.id);
+    let facts = knowledgeFacts ?? [];
+    if (priorTopic) {
+      record(
+        claim.endMs,
+        "dedupe",
+        "duplicate-merged",
+        claim.text,
+        existingPage?.id,
+        void 0,
+        claim
+      );
+    } else if (!knowledgeFacts) {
+      const proposedFacts = await timed(
+        "researcher",
+        () => config.researcher.research(claim, topic, researchContext)
+      );
+      factsProposed += proposedFacts.length;
+      facts = proposedFacts.filter(isCitedFact);
+      factsDroppedForNoSource += proposedFacts.length - facts.length;
+    }
+    const skipPageWithoutCitations = config.researchHandle.id.startsWith("web:") || config.researchHandle.id === "hybrid-live";
+    if (claim.checkable === false && facts.length === 0) {
       record(
         claim.endMs,
         "claimExtractor",
@@ -2949,37 +3028,6 @@ function createPipelineSession(config) {
       );
       return;
     }
-    const priorTopicId = topicByMergedClaim.get(merged.id);
-    const priorTopic = priorTopicId ? topics.find((candidate) => candidate.id === priorTopicId) : void 0;
-    const researchContext = {
-      discourse: discourseBuffer.snapshot(claim.endMs)
-    };
-    const topic = priorTopic ?? await timed("topicGrouper", () => config.grouper.group(claim, topics, researchContext));
-    if (priorTopic) priorTopic.claimIds.push(claim.id);
-    topicByMergedClaim.set(merged.id, topic.id);
-    record(claim.endMs, "topicGrouper", "topic-grouped", topic.title, topic.id, void 0, claim);
-    const existingPage = pages.get(topic.id);
-    let facts = [];
-    if (priorTopic) {
-      record(
-        claim.endMs,
-        "dedupe",
-        "duplicate-merged",
-        claim.text,
-        existingPage?.id,
-        void 0,
-        claim
-      );
-    } else {
-      const proposedFacts = await timed(
-        "researcher",
-        () => config.researcher.research(claim, topic, researchContext)
-      );
-      factsProposed += proposedFacts.length;
-      facts = proposedFacts.filter(isCitedFact);
-      factsDroppedForNoSource += proposedFacts.length - facts.length;
-    }
-    const skipPageWithoutCitations = config.researchHandle.id.startsWith("web:") || config.researchHandle.id === "hybrid-live";
     if (!existingPage && facts.length === 0 && skipPageWithoutCitations) {
       const query = buildIntentQuery(claim, topic, researchContext);
       if (query === null) {
@@ -3212,11 +3260,14 @@ var HybridLiveResearcher = class {
   apiResearchUnavailable = false;
   async research(claim, topic, context) {
     const base = this.apiBase?.trim();
-    if (base && claim.checkable !== false && !this.apiResearchUnavailable) {
+    const knowledgeBaseIds = this.getKnowledgeBaseIds?.();
+    const knowledgeSelected = Array.isArray(knowledgeBaseIds) && knowledgeBaseIds.length > 0;
+    const askApi = Boolean(base) && !this.apiResearchUnavailable && (claim.checkable !== false || knowledgeSelected);
+    if (askApi && base) {
       const url = apiUrl(base, "/api/research");
       try {
         this.trackRequest?.();
-        const knowledgeBaseIds = this.getKnowledgeBaseIds?.();
+        const contextText = [context?.discourse?.primaryAnchor, context?.discourse?.recentText].filter(Boolean).join(" ").slice(0, 400);
         const response = await this.fetchImpl(url, {
           method: "POST",
           credentials: "omit",
@@ -3224,6 +3275,7 @@ var HybridLiveResearcher = class {
           body: JSON.stringify({
             text: claim.text,
             topicTitle: topic.title,
+            ...contextText ? { context: contextText } : {},
             ...Array.isArray(knowledgeBaseIds) ? { knowledgeBaseIds } : {}
           })
         });
@@ -3232,11 +3284,14 @@ var HybridLiveResearcher = class {
         } else if (response.ok) {
           const body = await response.json();
           const facts = Array.isArray(body.facts) ? body.facts.filter((f) => f?.sourceUrl || f?.citationLabel) : [];
+          const knowledgeFacts = facts.filter((fact) => fact.provider === "knowledge" || fact.private);
+          if (claim.checkable === false) return knowledgeFacts;
           if (facts.length > 0) return facts;
         }
       } catch {
       }
     }
+    if (claim.checkable === false) return [];
     return this.wikipedia.research(claim, topic, context);
   }
 };
