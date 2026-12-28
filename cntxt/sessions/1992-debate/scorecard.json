@@ -13,42 +13,42 @@
   "speed": 1000,
   "chunkMs": 1500,
   "durationMs": 934884,
-  "pagesCreated": 60,
-  "pagesUpdated": 1,
+  "pagesCreated": 53,
+  "pagesUpdated": 8,
   "duplicatesMerged": 1,
-  "factsProposed": 133,
+  "factsProposed": 132,
   "factsDroppedForNoSource": 0,
   "factsOnPagesCitedPercent": 100,
   "latencyByStageMs": {
     "transcriber": {
       "count": 624,
-      "totalMs": 2.619,
-      "averageMs": 0.004,
-      "maxMs": 0.197
+      "totalMs": 2.14,
+      "averageMs": 0.003,
+      "maxMs": 0.189
     },
     "claimExtractor": {
       "count": 625,
-      "totalMs": 43.115,
-      "averageMs": 0.069,
-      "maxMs": 4.442
+      "totalMs": 40.327,
+      "averageMs": 0.065,
+      "maxMs": 4.959
     },
     "topicGrouper": {
       "count": 60,
-      "totalMs": 21.3,
-      "averageMs": 0.355,
-      "maxMs": 1.448
+      "totalMs": 40.768,
+      "averageMs": 0.679,
+      "maxMs": 3.39
     },
     "researcher": {
       "count": 60,
-      "totalMs": 3.957,
-      "averageMs": 0.066,
-      "maxMs": 0.317
+      "totalMs": 3.578,
+      "averageMs": 0.06,
+      "maxMs": 0.312
     },
     "pageBuilder": {
       "count": 61,
-      "totalMs": 1.371,
-      "averageMs": 0.022,
-      "maxMs": 0.242
+      "totalMs": 1.934,
+      "averageMs": 0.032,
+      "maxMs": 0.368
     }
   },
   "claimToPageSeconds": [
@@ -56,427 +56,427 @@
       "claimId": "claim-1",
       "pageId": "page-topic-1",
       "action": "created",
-      "seconds": 0.00281,
+      "seconds": 0.006248,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-2",
       "pageId": "page-topic-2",
       "action": "created",
-      "seconds": 0.00193,
+      "seconds": 0.000714,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-3",
       "pageId": "page-topic-3",
       "action": "created",
-      "seconds": 0.000567,
+      "seconds": 0.002028,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-4",
       "pageId": "page-topic-4",
       "action": "created",
-      "seconds": 0.000439,
+      "seconds": 0.000601,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-5",
       "pageId": "page-topic-5",
       "action": "created",
-      "seconds": 0.000683,
+      "seconds": 0.001163,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-6",
-      "pageId": "page-topic-6",
-      "action": "created",
-      "seconds": 0.000968,
+      "pageId": "page-topic-5",
+      "action": "updated",
+      "seconds": 0.000932,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-7",
-      "pageId": "page-topic-7",
+      "pageId": "page-topic-6",
       "action": "created",
-      "seconds": 0.000766,
+      "seconds": 0.001537,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-12",
-      "pageId": "page-topic-8",
+      "pageId": "page-topic-7",
       "action": "created",
-      "seconds": 0.00087,
+      "seconds": 0.000945,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-13",
-      "pageId": "page-topic-9",
+      "pageId": "page-topic-8",
       "action": "created",
-      "seconds": 0.000803,
+      "seconds": 0.001022,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-20",
-      "pageId": "page-topic-10",
+      "pageId": "page-topic-9",
       "action": "created",
-      "seconds": 0.000912,
+      "seconds": 0.000866,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-21",
-      "pageId": "page-topic-11",
+      "pageId": "page-topic-10",
       "action": "created",
-      "seconds": 0.000753,
+      "seconds": 0.001046,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-23",
-      "pageId": "page-topic-12",
+      "pageId": "page-topic-11",
       "action": "created",
-      "seconds": 0.000792,
+      "seconds": 0.000953,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-24",
-      "pageId": "page-topic-13",
+      "pageId": "page-topic-12",
       "action": "created",
-      "seconds": 0.000741,
+      "seconds": 0.000833,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-29",
-      "pageId": "page-topic-14",
+      "pageId": "page-topic-13",
       "action": "created",
-      "seconds": 0.000756,
+      "seconds": 0.001002,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-30",
-      "pageId": "page-topic-15",
+      "pageId": "page-topic-14",
       "action": "created",
-      "seconds": 0.000831,
+      "seconds": 0.000923,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-31",
-      "pageId": "page-topic-16",
+      "pageId": "page-topic-15",
       "action": "created",
-      "seconds": 0.001025,
+      "seconds": 0.001355,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-39",
-      "pageId": "page-topic-17",
+      "pageId": "page-topic-16",
       "action": "created",
-      "seconds": 0.000767,
+      "seconds": 0.0009,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-40",
-      "pageId": "page-topic-18",
+      "pageId": "page-topic-17",
       "action": "created",
-      "seconds": 0.000659,
+      "seconds": 0.000875,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-41",
-      "pageId": "page-topic-19",
+      "pageId": "page-topic-18",
       "action": "created",
-      "seconds": 0.000877,
+      "seconds": 0.00102,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-42",
-      "pageId": "page-topic-20",
+      "pageId": "page-topic-19",
       "action": "created",
-      "seconds": 0.000776,
+      "seconds": 0.000978,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-44",
-      "pageId": "page-topic-21",
+      "pageId": "page-topic-20",
       "action": "created",
-      "seconds": 0.000664,
+      "seconds": 0.001296,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-45",
-      "pageId": "page-topic-22",
+      "pageId": "page-topic-21",
       "action": "created",
-      "seconds": 0.001292,
+      "seconds": 0.001384,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-46",
-      "pageId": "page-topic-23",
+      "pageId": "page-topic-22",
       "action": "created",
-      "seconds": 0.000767,
+      "seconds": 0.001427,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-52",
-      "pageId": "page-topic-24",
+      "pageId": "page-topic-23",
       "action": "created",
-      "seconds": 0.001116,
+      "seconds": 0.002237,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-53",
-      "pageId": "page-topic-25",
+      "pageId": "page-topic-24",
       "action": "created",
-      "seconds": 0.000935,
+      "seconds": 0.001627,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-54",
-      "pageId": "page-topic-26",
+      "pageId": "page-topic-25",
       "action": "created",
-      "seconds": 0.00093,
+      "seconds": 0.001197,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-55",
-      "pageId": "page-topic-27",
+      "pageId": "page-topic-26",
       "action": "created",
-      "seconds": 0.001051,
+      "seconds": 0.001292,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-57",
-      "pageId": "page-topic-28",
+      "pageId": "page-topic-27",
       "action": "created",
-      "seconds": 0.000843,
+      "seconds": 0.001096,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-61",
-      "pageId": "page-topic-29",
+      "pageId": "page-topic-28",
       "action": "created",
-      "seconds": 0.000849,
+      "seconds": 0.000986,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-65",
-      "pageId": "page-topic-30",
+      "pageId": "page-topic-29",
       "action": "created",
-      "seconds": 0.000838,
+      "seconds": 0.001431,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-66",
-      "pageId": "page-topic-31",
+      "pageId": "page-topic-30",
       "action": "created",
-      "seconds": 0.00126,
+      "seconds": 0.002563,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-69",
-      "pageId": "page-topic-32",
+      "pageId": "page-topic-31",
       "action": "created",
-      "seconds": 0.001242,
+      "seconds": 0.001756,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-74",
-      "pageId": "page-topic-33",
+      "pageId": "page-topic-32",
       "action": "created",
-      "seconds": 0.001395,
+      "seconds": 0.002943,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-77",
+      "pageId": "page-topic-33",
+      "action": "created",
+      "seconds": 0.001545,
+      "speaker": "George H. W. Bush"
+    },
+    {
+      "claimId": "claim-78",
       "pageId": "page-topic-34",
+      "action": "created",
+      "seconds": 0.001374,
+      "speaker": "George H. W. Bush"
+    },
+    {
+      "claimId": "claim-80",
+      "pageId": "page-topic-35",
+      "action": "created",
+      "seconds": 0.001079,
+      "speaker": "George H. W. Bush"
+    },
+    {
+      "claimId": "claim-82",
+      "pageId": "page-topic-36",
       "action": "created",
       "seconds": 0.00101,
       "speaker": "George H. W. Bush"
     },
     {
-      "claimId": "claim-78",
-      "pageId": "page-topic-35",
-      "action": "created",
-      "seconds": 0.001403,
-      "speaker": "George H. W. Bush"
-    },
-    {
-      "claimId": "claim-80",
-      "pageId": "page-topic-36",
-      "action": "created",
-      "seconds": 0.003759,
-      "speaker": "George H. W. Bush"
-    },
-    {
-      "claimId": "claim-82",
+      "claimId": "claim-83",
       "pageId": "page-topic-37",
       "action": "created",
-      "seconds": 0.002702,
-      "speaker": "George H. W. Bush"
-    },
-    {
-      "claimId": "claim-83",
-      "pageId": "page-topic-38",
-      "action": "created",
-      "seconds": 0.002013,
+      "seconds": 0.001966,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-84",
-      "pageId": "page-topic-39",
+      "pageId": "page-topic-38",
       "action": "created",
-      "seconds": 0.001513,
+      "seconds": 0.001244,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-89",
-      "pageId": "page-topic-40",
+      "pageId": "page-topic-39",
       "action": "created",
-      "seconds": 0.001283,
+      "seconds": 0.001191,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-90",
-      "pageId": "page-topic-41",
+      "pageId": "page-topic-40",
       "action": "created",
-      "seconds": 0.000934,
+      "seconds": 0.00147,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-92",
-      "pageId": "page-topic-42",
+      "pageId": "page-topic-41",
       "action": "created",
-      "seconds": 0.002358,
+      "seconds": 0.002265,
       "speaker": "George H. W. Bush"
     },
     {
       "claimId": "claim-98",
-      "pageId": "page-topic-43",
+      "pageId": "page-topic-42",
       "action": "created",
-      "seconds": 0.001223,
+      "seconds": 0.001556,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-99",
-      "pageId": "page-topic-44",
-      "action": "created",
-      "seconds": 0.001504,
+      "pageId": "page-topic-42",
+      "action": "updated",
+      "seconds": 0.002532,
       "speaker": "Ross Perot"
     },
     {
       "claimId": "claim-103",
-      "pageId": "page-topic-45",
+      "pageId": "page-topic-43",
       "action": "created",
-      "seconds": 0.001893,
+      "seconds": 0.001835,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-104",
-      "pageId": "page-topic-46",
+      "pageId": "page-topic-44",
       "action": "created",
-      "seconds": 0.001609,
+      "seconds": 0.001176,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-105",
-      "pageId": "page-topic-47",
+      "pageId": "page-topic-45",
       "action": "created",
-      "seconds": 0.002309,
+      "seconds": 0.001698,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-106",
-      "pageId": "page-topic-48",
+      "pageId": "page-topic-46",
       "action": "created",
-      "seconds": 0.001751,
+      "seconds": 0.001271,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-107",
-      "pageId": "page-topic-49",
+      "pageId": "page-topic-47",
       "action": "created",
-      "seconds": 0.001988,
+      "seconds": 0.001571,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-108",
-      "pageId": "page-topic-50",
-      "action": "created",
-      "seconds": 0.001938,
+      "pageId": "page-topic-47",
+      "action": "updated",
+      "seconds": 0.002073,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-110",
-      "pageId": "page-topic-51",
+      "pageId": "page-topic-48",
       "action": "created",
-      "seconds": 0.001704,
+      "seconds": 0.001678,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-111",
-      "pageId": "page-topic-52",
-      "action": "created",
-      "seconds": 0.002159,
+      "pageId": "page-topic-32",
+      "action": "updated",
+      "seconds": 0.001427,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-115",
-      "pageId": "page-topic-53",
+      "pageId": "page-topic-49",
       "action": "created",
-      "seconds": 0.001645,
+      "seconds": 0.002153,
       "speaker": "Ann Compton (panelist)"
     },
     {
       "claimId": "claim-116",
-      "pageId": "page-topic-54",
-      "action": "created",
-      "seconds": 0.001679,
+      "pageId": "page-topic-49",
+      "action": "updated",
+      "seconds": 0.001424,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-117",
-      "pageId": "page-topic-55",
+      "pageId": "page-topic-50",
       "action": "created",
-      "seconds": 0.001599,
+      "seconds": 0.001793,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-118",
-      "pageId": "page-topic-56",
-      "action": "created",
-      "seconds": 0.002228,
+      "pageId": "page-topic-50",
+      "action": "updated",
+      "seconds": 0.001825,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-120",
-      "pageId": "page-topic-57",
+      "pageId": "page-topic-51",
       "action": "created",
-      "seconds": 0.001584,
+      "seconds": 0.001575,
       "speaker": "Ann Compton (panelist)"
     },
     {
       "claimId": "claim-121",
-      "pageId": "page-topic-54",
+      "pageId": "page-topic-49",
       "action": "updated",
-      "seconds": 0.001318,
+      "seconds": 0.000851,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-126",
-      "pageId": "page-topic-58",
+      "pageId": "page-topic-52",
       "action": "created",
-      "seconds": 0.001321,
+      "seconds": 0.001826,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-130",
-      "pageId": "page-topic-59",
+      "pageId": "page-topic-53",
       "action": "created",
-      "seconds": 0.001955,
+      "seconds": 0.001683,
       "speaker": "Bill Clinton"
     },
     {
       "claimId": "claim-131",
-      "pageId": "page-topic-60",
-      "action": "created",
-      "seconds": 0.001568,
+      "pageId": "page-topic-53",
+      "action": "updated",
+      "seconds": 0.001287,
       "speaker": "Bill Clinton"
     }
   ],

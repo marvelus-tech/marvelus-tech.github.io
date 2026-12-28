@@ -1,12 +1,12 @@
 {
-  "bakedAt": "2026-12-28T03:14:45.138Z",
+  "bakedAt": "2026-12-28T03:52:39.511Z",
   "fixture": "samples/debate1992.json",
   "researcher": "fixture",
   "researcherStatus": "ok",
   "researchRequests": 0,
-  "pagesCreated": 60,
+  "pagesCreated": 53,
   "uniqueClaims": 130,
-  "factsProposed": 133,
+  "factsProposed": 132,
   "clip": "samples/debate1992.clip.json",
   "ingest": "preloaded",
   "slug": "1992-debate"
