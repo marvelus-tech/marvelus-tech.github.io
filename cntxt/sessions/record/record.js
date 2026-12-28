@@ -83,6 +83,7 @@ const recordTimerEl = document.getElementById("record-timer");
 const recordTimerValue = recordTimerEl?.querySelector(".record-timer__value");
 const recordTimerPhase = document.getElementById("record-timer-phase");
 const sessionMeta = document.getElementById("session-meta");
+const liveChip = document.getElementById("live-chip");
 const workspaceEl = document.getElementById("workspace");
 const recordDock = document.querySelector(".record-dock");
 const recordLayout = document.querySelector(".record-layout");
@@ -304,7 +305,7 @@ function setSpeechTeaser(text) {
 }
 
 const IDLE_LABEL_COPY = {
-  idle: "Start live session",
+  idle: "Record",
   "requesting-permission": "Allow microphone",
   connecting: "Connecting…",
   reconnecting: "Reconnecting…",
@@ -317,7 +318,7 @@ function setIdleTransportLabel(phase) {
   if (failedPhases.has(phase)) {
     label = "Start again";
   }
-  btnMic.setAttribute("aria-label", label);
+  btnMic.setAttribute("aria-label", phase === "idle" || !phase ? "Start recording" : label);
   micLabel.textContent = label;
 }
 
@@ -470,6 +471,11 @@ function updateMicChrome(phase) {
   setTimerPhaseText();
   recordDock?.classList.toggle("is-live", live);
   recordDock?.classList.toggle("is-paused", paused);
+  if (liveChip) {
+    const showChip = live || paused;
+    liveChip.hidden = !showChip;
+    liveChip.textContent = paused ? "Paused" : "Live";
+  }
   recordDock?.classList.toggle("is-capturing", capturing);
   recordDock?.classList.toggle("is-connecting", listening && !live && !paused);
   recordLayout?.classList.toggle("is-capturing", capturing);

@@ -1,510 +1,510 @@
 [
   {
-    "atMs": 0.094,
+    "atMs": 0.092,
     "mediaMs": 0,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 1"
   },
   {
-    "atMs": 3.712,
+    "atMs": 3.703,
     "mediaMs": 1500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 2"
   },
   {
-    "atMs": 3.748,
+    "atMs": 3.735,
     "mediaMs": 3000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 3"
   },
   {
-    "atMs": 5.023,
+    "atMs": 5.683,
     "mediaMs": 4500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 4"
   },
   {
-    "atMs": 6.148,
+    "atMs": 6.798,
     "mediaMs": 6000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 5"
   },
   {
-    "atMs": 7.255,
+    "atMs": 7.915,
     "mediaMs": 7500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 6"
   },
   {
-    "atMs": 8.358,
+    "atMs": 9.019,
     "mediaMs": 9000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 7"
   },
   {
-    "atMs": 10.482,
+    "atMs": 10.272,
     "mediaMs": 10500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 8"
   },
   {
-    "atMs": 13.187,
+    "atMs": 14.387,
     "mediaMs": 12000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 9"
   },
   {
-    "atMs": 14.31,
+    "atMs": 14.428,
     "mediaMs": 13500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 10"
   },
   {
-    "atMs": 15.463,
+    "atMs": 15.625,
     "mediaMs": 15000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 11"
   },
   {
-    "atMs": 16.604,
+    "atMs": 16.711,
     "mediaMs": 16500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 12"
   },
   {
-    "atMs": 17.806,
+    "atMs": 18.479,
     "mediaMs": 18000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 13"
   },
   {
-    "atMs": 18.927,
+    "atMs": 19.632,
     "mediaMs": 19500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 14"
   },
   {
-    "atMs": 21.026,
+    "atMs": 20.718,
     "mediaMs": 21000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 15"
   },
   {
-    "atMs": 22.277,
+    "atMs": 21.961,
     "mediaMs": 22500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 16"
   },
   {
-    "atMs": 23.353,
+    "atMs": 24.048,
     "mediaMs": 24000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 17"
   },
   {
-    "atMs": 25.455,
+    "atMs": 25.122,
     "mediaMs": 25500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 18"
   },
   {
-    "atMs": 26.541,
+    "atMs": 26.199,
     "mediaMs": 27000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 19"
   },
   {
-    "atMs": 27.637,
+    "atMs": 28.307,
     "mediaMs": 28500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 20"
   },
   {
-    "atMs": 30.066,
+    "atMs": 29.713,
     "mediaMs": 30000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 21"
   },
   {
-    "atMs": 31.148,
+    "atMs": 30.791,
     "mediaMs": 31500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 22"
   },
   {
-    "atMs": 32.225,
+    "atMs": 32.862,
     "mediaMs": 33000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 23"
   },
   {
-    "atMs": 34.305,
+    "atMs": 33.931,
     "mediaMs": 34500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 24"
   },
   {
-    "atMs": 35.487,
+    "atMs": 36.109,
     "mediaMs": 36000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 25"
   },
   {
-    "atMs": 37.569,
+    "atMs": 37.191,
     "mediaMs": 37500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 26"
   },
   {
-    "atMs": 38.651,
+    "atMs": 38.269,
     "mediaMs": 39000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 27"
   },
   {
-    "atMs": 39.899,
+    "atMs": 40.487,
     "mediaMs": 40500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 28"
   },
   {
-    "atMs": 41.986,
+    "atMs": 41.557,
     "mediaMs": 42000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 29"
   },
   {
-    "atMs": 43.069,
+    "atMs": 42.624,
     "mediaMs": 43500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 30"
   },
   {
-    "atMs": 44.156,
+    "atMs": 46.927,
     "mediaMs": 45000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 31"
   },
   {
-    "atMs": 46.246,
+    "atMs": 46.936,
     "mediaMs": 46500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 32"
   },
   {
-    "atMs": 47.335,
+    "atMs": 48.005,
     "mediaMs": 48000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 33"
   },
   {
-    "atMs": 49.592,
+    "atMs": 49.179,
     "mediaMs": 49500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 34"
   },
   {
-    "atMs": 50.685,
+    "atMs": 50.246,
     "mediaMs": 51000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 35"
   },
   {
-    "atMs": 51.764,
+    "atMs": 52.315,
     "mediaMs": 52500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 36"
   },
   {
-    "atMs": 53.845,
+    "atMs": 53.387,
     "mediaMs": 54000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 37"
   },
   {
-    "atMs": 54.943,
+    "atMs": 55.456,
     "mediaMs": 55500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 38"
   },
   {
-    "atMs": 56.173,
+    "atMs": 56.639,
     "mediaMs": 57000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 39"
   },
   {
-    "atMs": 58.258,
+    "atMs": 57.709,
     "mediaMs": 58500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 40"
   },
   {
-    "atMs": 59.342,
+    "atMs": 59.777,
     "mediaMs": 60000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 41"
   },
   {
-    "atMs": 61.439,
+    "atMs": 60.844,
     "mediaMs": 61500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 42"
   },
   {
-    "atMs": 62.683,
+    "atMs": 63.008,
     "mediaMs": 63000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 43"
   },
   {
-    "atMs": 63.76,
+    "atMs": 64.079,
     "mediaMs": 64500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 44"
   },
   {
-    "atMs": 65.846,
+    "atMs": 65.147,
     "mediaMs": 66000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 45"
   },
   {
-    "atMs": 67.161,
+    "atMs": 67.319,
     "mediaMs": 67500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 46"
   },
   {
-    "atMs": 68.27,
+    "atMs": 68.391,
     "mediaMs": 69000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 47"
   },
   {
-    "atMs": 70.471,
+    "atMs": 70.457,
     "mediaMs": 70500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 48"
   },
   {
-    "atMs": 71.615,
+    "atMs": 71.525,
     "mediaMs": 72000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 49"
   },
   {
-    "atMs": 72.836,
+    "atMs": 72.679,
     "mediaMs": 73500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 50"
   },
   {
-    "atMs": 74.158,
+    "atMs": 75.353,
     "mediaMs": 75000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 51"
   },
   {
-    "atMs": 76.266,
+    "atMs": 76.6,
     "mediaMs": 76500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 52"
   },
   {
-    "atMs": 77.34,
+    "atMs": 77.676,
     "mediaMs": 78000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 53"
   },
   {
-    "atMs": 79.473,
+    "atMs": 78.747,
     "mediaMs": 79500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 54"
   },
   {
-    "atMs": 80.586,
+    "atMs": 80.821,
     "mediaMs": 81000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 55"
   },
   {
-    "atMs": 81.683,
+    "atMs": 81.888,
     "mediaMs": 82500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 56"
   },
   {
-    "atMs": 83.777,
+    "atMs": 83.961,
     "mediaMs": 84000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 57"
   },
   {
-    "atMs": 85.028,
+    "atMs": 85.127,
     "mediaMs": 85500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 58"
   },
   {
-    "atMs": 86.149,
+    "atMs": 86.234,
     "mediaMs": 87000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 59"
   },
   {
-    "atMs": 88.31,
+    "atMs": 88.374,
     "mediaMs": 88500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 60"
   },
   {
-    "atMs": 89.382,
+    "atMs": 89.443,
     "mediaMs": 90000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 61"
   },
   {
-    "atMs": 91.464,
+    "atMs": 91.55,
     "mediaMs": 91500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 62"
   },
   {
-    "atMs": 92.775,
+    "atMs": 93.945,
     "mediaMs": 93000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 63"
   },
   {
-    "atMs": 93.883,
+    "atMs": 95.147,
     "mediaMs": 94500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 64"
   },
   {
-    "atMs": 96.413,
+    "atMs": 96.492,
     "mediaMs": 96000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 65"
   },
   {
-    "atMs": 97.5,
+    "atMs": 97.616,
     "mediaMs": 97500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 66"
   },
   {
-    "atMs": 98.597,
+    "atMs": 99.334,
     "mediaMs": 99000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 67"
   },
   {
-    "atMs": 99.684,
+    "atMs": 100.428,
     "mediaMs": 100500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 68"
   },
   {
-    "atMs": 101.816,
+    "atMs": 101.568,
     "mediaMs": 102000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 69"
   },
   {
-    "atMs": 102.901,
+    "atMs": 102.653,
     "mediaMs": 103500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 70"
   },
   {
-    "atMs": 104.995,
+    "atMs": 104.744,
     "mediaMs": 105000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 71"
   },
   {
-    "atMs": 106.088,
+    "atMs": 105.834,
     "mediaMs": 106500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 72"
   },
   {
-    "atMs": 113.219,
+    "atMs": 112.42,
     "mediaMs": 113690,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -514,53 +514,53 @@
     "claim": "I think the principal issue that separates me is that 5.5 million people came together on their own and put me on the ballot."
   },
   {
-    "atMs": 113.787,
+    "atMs": 112.974,
     "mediaMs": 113690,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I think the principal issue that separates me is that 5…",
     "refId": "page-topic-1",
-    "latencyMs": 2.675296000000003,
+    "latencyMs": 2.6684390000000064,
     "speaker": "Ross Perot",
     "claim": "I think the principal issue that separates me is that 5.5 million people came together on their own and put me on the ballot."
   },
   {
-    "atMs": 113.797,
+    "atMs": 112.982,
     "mediaMs": 108000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 73"
   },
   {
-    "atMs": 113.811,
+    "atMs": 112.994,
     "mediaMs": 109500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 74"
   },
   {
-    "atMs": 113.817,
+    "atMs": 113,
     "mediaMs": 111000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 75"
   },
   {
-    "atMs": 113.825,
+    "atMs": 113.006,
     "mediaMs": 112500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 76"
   },
   {
-    "atMs": 114.445,
+    "atMs": 114.84,
     "mediaMs": 114000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 77"
   },
   {
-    "atMs": 117.888,
+    "atMs": 118.262,
     "mediaMs": 116886,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -570,32 +570,32 @@
     "claim": "I was not put on the ballot by either of the two parties."
   },
   {
-    "atMs": 118.013,
+    "atMs": 118.377,
     "mediaMs": 116886,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I was not put on the ballot by either of the two partie…",
     "refId": "page-topic-2",
-    "latencyMs": 1.889423999999991,
+    "latencyMs": 1.832400000000007,
     "speaker": "Ross Perot",
     "claim": "I was not put on the ballot by either of the two parties."
   },
   {
-    "atMs": 118.034,
+    "atMs": 118.382,
     "mediaMs": 115500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 78"
   },
   {
-    "atMs": 118.061,
+    "atMs": 118.414,
     "mediaMs": 117000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 79"
   },
   {
-    "atMs": 119.029,
+    "atMs": 119.373,
     "mediaMs": 122748,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -605,46 +605,46 @@
     "claim": "I was not put on the ballot by any PAC money, by any foreign lobbyist money, by any special interest money."
   },
   {
-    "atMs": 119.116,
+    "atMs": 119.458,
     "mediaMs": 122748,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I was not put on the ballot by any PAC money, by any fo…",
     "refId": "page-topic-3",
-    "latencyMs": 0.5236380000000054,
+    "latencyMs": 0.5499510000000214,
     "speaker": "Ross Perot",
     "claim": "I was not put on the ballot by any PAC money, by any foreign lobbyist money, by any special interest money."
   },
   {
-    "atMs": 119.119,
+    "atMs": 119.462,
     "mediaMs": 118500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 80"
   },
   {
-    "atMs": 120.271,
+    "atMs": 120.566,
     "mediaMs": 120000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 81"
   },
   {
-    "atMs": 121.352,
+    "atMs": 121.651,
     "mediaMs": 121500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 82"
   },
   {
-    "atMs": 122.433,
+    "atMs": 122.73,
     "mediaMs": 123000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 83"
   },
   {
-    "atMs": 122.997,
+    "atMs": 123.263,
     "mediaMs": 125880,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -654,32 +654,32 @@
     "claim": "This is a movement that came from the people."
   },
   {
-    "atMs": 123.078,
+    "atMs": 123.342,
     "mediaMs": 125880,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created This is a movement that came from the people.",
     "refId": "page-topic-4",
-    "latencyMs": 0.46707399999999666,
+    "latencyMs": 0.45662199999998165,
     "speaker": "Ross Perot",
     "claim": "This is a movement that came from the people."
   },
   {
-    "atMs": 124.169,
+    "atMs": 126.945,
     "mediaMs": 124500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 84"
   },
   {
-    "atMs": 125.241,
+    "atMs": 126.953,
     "mediaMs": 126000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 85"
   },
   {
-    "atMs": 125.903,
+    "atMs": 127.604,
     "mediaMs": 132223,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -689,46 +689,46 @@
     "claim": "This is the way the framers of the Constitution intended our government to be, a government that comes from the people."
   },
   {
-    "atMs": 126.007,
+    "atMs": 127.702,
     "mediaMs": 132223,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created This is the way the framers of the Constitution intende…",
     "refId": "page-topic-5",
-    "latencyMs": 0.601475999999991,
+    "latencyMs": 0.595169999999996,
     "speaker": "Ross Perot",
     "claim": "This is the way the framers of the Constitution intended our government to be, a government that comes from the people."
   },
   {
-    "atMs": 127.092,
+    "atMs": 127.705,
     "mediaMs": 127500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 86"
   },
   {
-    "atMs": 128.166,
+    "atMs": 128.801,
     "mediaMs": 129000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 87"
   },
   {
-    "atMs": 130.239,
+    "atMs": 129.875,
     "mediaMs": 130500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 88"
   },
   {
-    "atMs": 131.307,
+    "atMs": 131.945,
     "mediaMs": 132000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 89"
   },
   {
-    "atMs": 132.36,
+    "atMs": 133.033,
     "mediaMs": 149905,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -738,102 +738,102 @@
     "claim": "Over time, we have developed a government that comes at the people, that comes from the top down, where the people are more or less treated as objects to be programmed during the campaign with commercials and media events and fear messages and personal attacks and things of that nature."
   },
   {
-    "atMs": 132.51,
+    "atMs": 133.165,
     "mediaMs": 149905,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Over time, we have developed a government that comes at…",
     "refId": "page-topic-6",
-    "latencyMs": 0.877065000000016,
+    "latencyMs": 0.8480600000000038,
     "speaker": "Ross Perot",
     "claim": "Over time, we have developed a government that comes at the people, that comes from the top down, where the people are more or less treated as objects to be programmed during the campaign with commercials and media events and fear messages and personal attacks and things of that nature."
   },
   {
-    "atMs": 134.075,
+    "atMs": 134.283,
     "mediaMs": 133500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 90"
   },
   {
-    "atMs": 135.172,
+    "atMs": 135.835,
     "mediaMs": 135000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 91"
   },
   {
-    "atMs": 136.272,
+    "atMs": 136.923,
     "mediaMs": 136500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 92"
   },
   {
-    "atMs": 137.367,
+    "atMs": 138.002,
     "mediaMs": 138000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 93"
   },
   {
-    "atMs": 139.465,
+    "atMs": 139.082,
     "mediaMs": 139500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 94"
   },
   {
-    "atMs": 140.553,
+    "atMs": 140.152,
     "mediaMs": 141000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 95"
   },
   {
-    "atMs": 141.62,
+    "atMs": 142.218,
     "mediaMs": 142500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 96"
   },
   {
-    "atMs": 143.694,
+    "atMs": 143.287,
     "mediaMs": 144000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 97"
   },
   {
-    "atMs": 144.767,
+    "atMs": 145.356,
     "mediaMs": 145500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 98"
   },
   {
-    "atMs": 146.838,
+    "atMs": 146.422,
     "mediaMs": 147000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 99"
   },
   {
-    "atMs": 147.905,
+    "atMs": 148.618,
     "mediaMs": 148500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 100"
   },
   {
-    "atMs": 149.971,
+    "atMs": 149.759,
     "mediaMs": 150000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 101"
   },
   {
-    "atMs": 150.865,
+    "atMs": 151.175,
     "mediaMs": 163427,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -843,81 +843,81 @@
     "claim": "The thing that separates my candidacy and makes it unique is that this came from millions of people in 50 states all over this country who wanted a candidate that worked and belonged to nobody but them."
   },
   {
-    "atMs": 150.985,
+    "atMs": 151.333,
     "mediaMs": 163427,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created The thing that separates my candidacy and makes it uniq…",
     "refId": "page-topic-7",
-    "latencyMs": 0.7426220000000114,
+    "latencyMs": 1.1112730000000113,
     "speaker": "Ross Perot",
     "claim": "The thing that separates my candidacy and makes it unique is that this came from millions of people in 50 states all over this country who wanted a candidate that worked and belonged to nobody but them."
   },
   {
-    "atMs": 152.083,
+    "atMs": 152.448,
     "mediaMs": 151500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 102"
   },
   {
-    "atMs": 153.158,
+    "atMs": 153.527,
     "mediaMs": 153000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 103"
   },
   {
-    "atMs": 154.229,
+    "atMs": 154.6,
     "mediaMs": 154500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 104"
   },
   {
-    "atMs": 155.296,
+    "atMs": 157.246,
     "mediaMs": 156000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 105"
   },
   {
-    "atMs": 157.36,
+    "atMs": 158.359,
     "mediaMs": 157500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 106"
   },
   {
-    "atMs": 158.427,
+    "atMs": 159.441,
     "mediaMs": 159000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 107"
   },
   {
-    "atMs": 160.493,
+    "atMs": 160.522,
     "mediaMs": 160500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 108"
   },
   {
-    "atMs": 161.558,
+    "atMs": 161.602,
     "mediaMs": 162000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 109"
   },
   {
-    "atMs": 162.627,
+    "atMs": 162.677,
     "mediaMs": 163500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 110"
   },
   {
-    "atMs": 162.875,
+    "atMs": 163.029,
     "mediaMs": 168992,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -927,28 +927,28 @@
     "claim": "I go into this race as their servant, and I belong to them."
   },
   {
-    "atMs": 164.954,
+    "atMs": 165.121,
     "mediaMs": 165000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 111"
   },
   {
-    "atMs": 166.022,
+    "atMs": 166.196,
     "mediaMs": 166500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 112"
   },
   {
-    "atMs": 168.092,
+    "atMs": 167.269,
     "mediaMs": 168000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 113"
   },
   {
-    "atMs": 168.256,
+    "atMs": 167.505,
     "mediaMs": 170817,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -958,42 +958,42 @@
     "claim": "So this comes from the people."
   },
   {
-    "atMs": 169.33,
+    "atMs": 169.58,
     "mediaMs": 169500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 114"
   },
   {
-    "atMs": 170.402,
+    "atMs": 174.954,
     "mediaMs": 171000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 115"
   },
   {
-    "atMs": 172.47,
+    "atMs": 174.97,
     "mediaMs": 172500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 116"
   },
   {
-    "atMs": 173.593,
+    "atMs": 175.074,
     "mediaMs": 174000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 117"
   },
   {
-    "atMs": 174.661,
+    "atMs": 176.155,
     "mediaMs": 175500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 118"
   },
   {
-    "atMs": 174.882,
+    "atMs": 176.438,
     "mediaMs": 187767,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1003,63 +1003,63 @@
     "claim": "The most important distinction in this campaign is that I represent real hope for change, a departure from trickle-down economics, a departure from tax-and-spend economics, to invest and grow."
   },
   {
-    "atMs": 176.95,
+    "atMs": 177.529,
     "mediaMs": 177000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 119"
   },
   {
-    "atMs": 178.092,
+    "atMs": 178.606,
     "mediaMs": 178500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 120"
   },
   {
-    "atMs": 178.153,
+    "atMs": 179.674,
     "mediaMs": 180000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 121"
   },
   {
-    "atMs": 181.269,
+    "atMs": 180.743,
     "mediaMs": 181500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 122"
   },
   {
-    "atMs": 182.394,
+    "atMs": 182.812,
     "mediaMs": 183000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 123"
   },
   {
-    "atMs": 184.482,
+    "atMs": 183.89,
     "mediaMs": 184500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 124"
   },
   {
-    "atMs": 185.558,
+    "atMs": 185.968,
     "mediaMs": 186000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 125"
   },
   {
-    "atMs": 186.63,
+    "atMs": 187.039,
     "mediaMs": 187500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 126"
   },
   {
-    "atMs": 186.921,
+    "atMs": 187.319,
     "mediaMs": 192239,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1069,42 +1069,42 @@
     "claim": "But before I can do that, I must challenge the American people to change."
   },
   {
-    "atMs": 189.023,
+    "atMs": 188.414,
     "mediaMs": 189000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 127"
   },
   {
-    "atMs": 190.098,
+    "atMs": 190.49,
     "mediaMs": 190500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 128"
   },
   {
-    "atMs": 191.168,
+    "atMs": 191.561,
     "mediaMs": 192000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 129"
   },
   {
-    "atMs": 193.617,
+    "atMs": 192.699,
     "mediaMs": 193500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 130"
   },
   {
-    "atMs": 194.747,
+    "atMs": 198.936,
     "mediaMs": 195000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 131"
   },
   {
-    "atMs": 195.687,
+    "atMs": 199.845,
     "mediaMs": 198444,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1114,32 +1114,32 @@
     "claim": "Tonight I say to the president, Mr."
   },
   {
-    "atMs": 195.798,
+    "atMs": 199.966,
     "mediaMs": 198444,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Tonight I say to the president, Mr.",
     "refId": "page-topic-8",
-    "latencyMs": 0.8925330000000145,
+    "latencyMs": 0.902185999999972,
     "speaker": "Bill Clinton",
     "claim": "Tonight I say to the president, Mr."
   },
   {
-    "atMs": 196.168,
+    "atMs": 199.985,
     "mediaMs": 196500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 132"
   },
   {
-    "atMs": 197.276,
+    "atMs": 199.993,
     "mediaMs": 198000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 133"
   },
   {
-    "atMs": 198.171,
+    "atMs": 201.314,
     "mediaMs": 204995,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1149,67 +1149,67 @@
     "claim": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work."
   },
   {
-    "atMs": 198.307,
+    "atMs": 201.451,
     "mediaMs": 204995,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Bush, for 12 years you've had it your way, you've had y…",
     "refId": "page-topic-9",
-    "latencyMs": 0.8861100000000306,
+    "latencyMs": 1.3176349999999957,
     "speaker": "Bill Clinton",
     "claim": "Bush, for 12 years you've had it your way, you've had your chance, and it didn't work."
   },
   {
-    "atMs": 199.404,
+    "atMs": 201.455,
     "mediaMs": 199500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 134"
   },
   {
-    "atMs": 200.483,
+    "atMs": 201.464,
     "mediaMs": 201000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 135"
   },
   {
-    "atMs": 202.556,
+    "atMs": 206.958,
     "mediaMs": 202500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 136"
   },
   {
-    "atMs": 203.637,
+    "atMs": 206.971,
     "mediaMs": 204000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 137"
   },
   {
-    "atMs": 204.744,
+    "atMs": 206.976,
     "mediaMs": 205500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 138"
   },
   {
-    "atMs": 206.912,
+    "atMs": 207.061,
     "mediaMs": 207000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 139"
   },
   {
-    "atMs": 207.982,
+    "atMs": 208.145,
     "mediaMs": 208500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 140"
   },
   {
-    "atMs": 208.247,
+    "atMs": 208.373,
     "mediaMs": 216460,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1219,63 +1219,63 @@
     "claim": "I want to bring that change to the American people, but we must all decide first we have the courage to change for hope and a better tomorrow."
   },
   {
-    "atMs": 209.318,
+    "atMs": 209.45,
     "mediaMs": 210000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 141"
   },
   {
-    "atMs": 211.388,
+    "atMs": 211.588,
     "mediaMs": 211500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 142"
   },
   {
-    "atMs": 212.454,
+    "atMs": 212.722,
     "mediaMs": 213000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 143"
   },
   {
-    "atMs": 214.519,
+    "atMs": 213.854,
     "mediaMs": 214500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 144"
   },
   {
-    "atMs": 215.583,
+    "atMs": 215.949,
     "mediaMs": 216000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 145"
   },
   {
-    "atMs": 216.649,
+    "atMs": 217.026,
     "mediaMs": 217500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 146"
   },
   {
-    "atMs": 218.767,
+    "atMs": 218.205,
     "mediaMs": 219000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 147"
   },
   {
-    "atMs": 219.839,
+    "atMs": 220.274,
     "mediaMs": 220500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 148"
   },
   {
-    "atMs": 220.116,
+    "atMs": 220.573,
     "mediaMs": 224361,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1285,28 +1285,28 @@
     "claim": "Well, I think one thing that distinguishes is experience."
   },
   {
-    "atMs": 221.195,
+    "atMs": 221.663,
     "mediaMs": 222000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 149"
   },
   {
-    "atMs": 223.269,
+    "atMs": 222.736,
     "mediaMs": 223500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 150"
   },
   {
-    "atMs": 224.339,
+    "atMs": 224.803,
     "mediaMs": 225000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 151"
   },
   {
-    "atMs": 224.465,
+    "atMs": 224.95,
     "mediaMs": 226963,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1316,14 +1316,14 @@
     "claim": "I think we've dramatically changed the world."
   },
   {
-    "atMs": 226.538,
+    "atMs": 226.048,
     "mediaMs": 226500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 152"
   },
   {
-    "atMs": 226.694,
+    "atMs": 226.216,
     "mediaMs": 231525,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1333,28 +1333,28 @@
     "claim": "I'll talk about that a little bit later, but the changes are mind-boggling for world peace."
   },
   {
-    "atMs": 227.761,
+    "atMs": 227.305,
     "mediaMs": 228000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 153"
   },
   {
-    "atMs": 228.839,
+    "atMs": 229.452,
     "mediaMs": 229500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 154"
   },
   {
-    "atMs": 230.968,
+    "atMs": 230.602,
     "mediaMs": 231000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 155"
   },
   {
-    "atMs": 231.231,
+    "atMs": 230.883,
     "mediaMs": 236408,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1364,28 +1364,28 @@
     "claim": "Kids go to bed at night without the same fear of nuclear war."
   },
   {
-    "atMs": 232.321,
+    "atMs": 231.976,
     "mediaMs": 232500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 156"
   },
   {
-    "atMs": 233.393,
+    "atMs": 234.065,
     "mediaMs": 234000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 157"
   },
   {
-    "atMs": 235.46,
+    "atMs": 235.138,
     "mediaMs": 235500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 158"
   },
   {
-    "atMs": 235.599,
+    "atMs": 235.289,
     "mediaMs": 240006,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1395,28 +1395,28 @@
     "claim": "And change for change's sake isn't enough."
   },
   {
-    "atMs": 236.669,
+    "atMs": 236.365,
     "mediaMs": 237000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 159"
   },
   {
-    "atMs": 237.739,
+    "atMs": 238.436,
     "mediaMs": 238500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 160"
   },
   {
-    "atMs": 239.816,
+    "atMs": 239.503,
     "mediaMs": 240000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 161"
   },
   {
-    "atMs": 240.699,
+    "atMs": 240.497,
     "mediaMs": 243957,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1426,32 +1426,32 @@
     "claim": "We saw that message in the late '70s, and we heard a lot about change."
   },
   {
-    "atMs": 240.871,
+    "atMs": 240.645,
     "mediaMs": 243957,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We saw that message in the late '70s, and we heard a lo…",
     "refId": "page-topic-10",
-    "latencyMs": 0.9442509999999515,
+    "latencyMs": 1.0289359999999874,
     "speaker": "George H. W. Bush",
     "claim": "We saw that message in the late '70s, and we heard a lot about change."
   },
   {
-    "atMs": 241.184,
+    "atMs": 241.858,
     "mediaMs": 241500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 162"
   },
   {
-    "atMs": 242.29,
+    "atMs": 242.972,
     "mediaMs": 243000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 163"
   },
   {
-    "atMs": 243.935,
+    "atMs": 244.85,
     "mediaMs": 246655,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1461,32 +1461,32 @@
     "claim": "The misery index went right through the roof."
   },
   {
-    "atMs": 244.034,
+    "atMs": 244.962,
     "mediaMs": 246655,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created The misery index went right through the roof.",
     "refId": "page-topic-11",
-    "latencyMs": 0.7183210000000031,
+    "latencyMs": 0.913043000000016,
     "speaker": "George H. W. Bush",
     "claim": "The misery index went right through the roof."
   },
   {
-    "atMs": 245.14,
+    "atMs": 244.967,
     "mediaMs": 244500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 164"
   },
   {
-    "atMs": 246.216,
+    "atMs": 246.488,
     "mediaMs": 246000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 165"
   },
   {
-    "atMs": 250.909,
+    "atMs": 250.684,
     "mediaMs": 250961,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1496,28 +1496,28 @@
     "claim": "But I— my economic program, I think, is the kind of change we want."
   },
   {
-    "atMs": 250.918,
+    "atMs": 250.692,
     "mediaMs": 247500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 166"
   },
   {
-    "atMs": 250.928,
+    "atMs": 250.7,
     "mediaMs": 249000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 167"
   },
   {
-    "atMs": 250.933,
+    "atMs": 250.706,
     "mediaMs": 250500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 168"
   },
   {
-    "atMs": 251.76,
+    "atMs": 252.373,
     "mediaMs": 254769,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1527,39 +1527,39 @@
     "claim": "And the way we're going to get it done is we're going to have a brand-new Congress."
   },
   {
-    "atMs": 251.863,
+    "atMs": 252.671,
     "mediaMs": 254769,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created And the way we're going to get it done is we're going t…",
     "refId": "page-topic-12",
-    "latencyMs": 0.7954330000000027,
+    "latencyMs": 1.836039000000028,
     "speaker": "George H. W. Bush",
     "claim": "And the way we're going to get it done is we're going to have a brand-new Congress."
   },
   {
-    "atMs": 252.974,
+    "atMs": 252.677,
     "mediaMs": 252000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 169"
   },
   {
-    "atMs": 254.057,
+    "atMs": 253.792,
     "mediaMs": 253500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 170"
   },
   {
-    "atMs": 255.133,
+    "atMs": 254.88,
     "mediaMs": 255000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 171"
   },
   {
-    "atMs": 255.915,
+    "atMs": 255.683,
     "mediaMs": 257380,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1569,25 +1569,25 @@
     "claim": "A lot of them are thrown out because of all the scandals."
   },
   {
-    "atMs": 255.988,
+    "atMs": 255.766,
     "mediaMs": 257380,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created A lot of them are thrown out because of all the scandal…",
     "refId": "page-topic-13",
-    "latencyMs": 0.7244600000000219,
+    "latencyMs": 0.7275260000000117,
     "speaker": "George H. W. Bush",
     "claim": "A lot of them are thrown out because of all the scandals."
   },
   {
-    "atMs": 256.255,
+    "atMs": 256.921,
     "mediaMs": 256500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 172"
   },
   {
-    "atMs": 256.474,
+    "atMs": 257.198,
     "mediaMs": 265448,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1597,49 +1597,49 @@
     "claim": "I'll sit down with them, Democrats and Republicans alike, and work for my agenda for American renewal, which represents real change."
   },
   {
-    "atMs": 257.572,
+    "atMs": 258.952,
     "mediaMs": 258000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 173"
   },
   {
-    "atMs": 258.651,
+    "atMs": 260.043,
     "mediaMs": 259500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 174"
   },
   {
-    "atMs": 260.725,
+    "atMs": 261.122,
     "mediaMs": 261000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 175"
   },
   {
-    "atMs": 261.815,
+    "atMs": 262.192,
     "mediaMs": 262500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 176"
   },
   {
-    "atMs": 263.883,
+    "atMs": 263.263,
     "mediaMs": 264000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 177"
   },
   {
-    "atMs": 264.953,
+    "atMs": 265.335,
     "mediaMs": 265500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 178"
   },
   {
-    "atMs": 265.142,
+    "atMs": 265.567,
     "mediaMs": 269168,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1649,84 +1649,84 @@
     "claim": "But I'd say if you had to separate out, I think it's experience at this level."
   },
   {
-    "atMs": 266.214,
+    "atMs": 266.641,
     "mediaMs": 267000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 179"
   },
   {
-    "atMs": 268.3,
+    "atMs": 267.718,
     "mediaMs": 268500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 180"
   },
   {
-    "atMs": 269.378,
+    "atMs": 269.79,
     "mediaMs": 270000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 181"
   },
   {
-    "atMs": 271.571,
+    "atMs": 269.917,
     "mediaMs": 271500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 182"
   },
   {
-    "atMs": 272.641,
+    "atMs": 273.001,
     "mediaMs": 273000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 183"
   },
   {
-    "atMs": 273.708,
+    "atMs": 274.074,
     "mediaMs": 274500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 184"
   },
   {
-    "atMs": 275.775,
+    "atMs": 278.924,
     "mediaMs": 276000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 185"
   },
   {
-    "atMs": 276.927,
+    "atMs": 279.027,
     "mediaMs": 277500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 186"
   },
   {
-    "atMs": 278.994,
+    "atMs": 280.096,
     "mediaMs": 279000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 187"
   },
   {
-    "atMs": 280.06,
+    "atMs": 281.162,
     "mediaMs": 280500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 188"
   },
   {
-    "atMs": 281.128,
+    "atMs": 282.226,
     "mediaMs": 282000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 189"
   },
   {
-    "atMs": 281.282,
+    "atMs": 282.381,
     "mediaMs": 284378,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1736,21 +1736,21 @@
     "claim": "I believe experience counts, but it's not everything."
   },
   {
-    "atMs": 283.357,
+    "atMs": 283.711,
     "mediaMs": 283500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 190"
   },
   {
-    "atMs": 284.43,
+    "atMs": 284.789,
     "mediaMs": 285000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 191"
   },
   {
-    "atMs": 284.632,
+    "atMs": 284.999,
     "mediaMs": 290800,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1760,35 +1760,35 @@
     "claim": "Values, judgment, and the record that I have amassed in my state also should count for something."
   },
   {
-    "atMs": 285.703,
+    "atMs": 286.081,
     "mediaMs": 286500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 192"
   },
   {
-    "atMs": 287.779,
+    "atMs": 287.159,
     "mediaMs": 288000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 193"
   },
   {
-    "atMs": 288.86,
+    "atMs": 289.777,
     "mediaMs": 289500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 194"
   },
   {
-    "atMs": 290.937,
+    "atMs": 290.996,
     "mediaMs": 291000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 195"
   },
   {
-    "atMs": 291.751,
+    "atMs": 291.995,
     "mediaMs": 294590,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1798,32 +1798,32 @@
     "claim": "I've worked hard to create good jobs and to educate people."
   },
   {
-    "atMs": 291.812,
+    "atMs": 292.087,
     "mediaMs": 294590,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I've worked hard to create good jobs and to educate peo…",
     "refId": "page-topic-14",
-    "latencyMs": 0.7555319999999597,
+    "latencyMs": 0.8628480000000422,
     "speaker": "Bill Clinton",
     "claim": "I've worked hard to create good jobs and to educate people."
   },
   {
-    "atMs": 292.903,
+    "atMs": 293.196,
     "mediaMs": 292500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 196"
   },
   {
-    "atMs": 293.978,
+    "atMs": 294.32,
     "mediaMs": 294000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 197"
   },
   {
-    "atMs": 295.218,
+    "atMs": 295.477,
     "mediaMs": 299187,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1833,46 +1833,46 @@
     "claim": "My state now ranks first in the country in job growth this year."
   },
   {
-    "atMs": 295.291,
+    "atMs": 295.54,
     "mediaMs": 299187,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created My state now ranks first in the country in job growth t…",
     "refId": "page-topic-15",
-    "latencyMs": 1.1915759999999977,
+    "latencyMs": 1.022198000000003,
     "speaker": "Bill Clinton",
     "claim": "My state now ranks first in the country in job growth this year."
   },
   {
-    "atMs": 296.686,
+    "atMs": 296.662,
     "mediaMs": 295500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 198"
   },
   {
-    "atMs": 297.765,
+    "atMs": 297.783,
     "mediaMs": 297000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 199"
   },
   {
-    "atMs": 298.837,
+    "atMs": 299.77,
     "mediaMs": 298500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 200"
   },
   {
-    "atMs": 299.907,
+    "atMs": 300.854,
     "mediaMs": 300000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 201"
   },
   {
-    "atMs": 300.86,
+    "atMs": 303.805,
     "mediaMs": 307528,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -1882,53 +1882,53 @@
     "claim": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine."
   },
   {
-    "atMs": 301.019,
+    "atMs": 303.975,
     "mediaMs": 307528,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created 4th in income growth, 4th in the reduction of poverty,…",
     "refId": "page-topic-16",
-    "latencyMs": 0.9511210000000005,
+    "latencyMs": 2.9253679999999918,
     "speaker": "Bill Clinton",
     "claim": "4th in income growth, 4th in the reduction of poverty, 3rd in overall economic performance according to a major news magazine."
   },
   {
-    "atMs": 302.164,
+    "atMs": 303.98,
     "mediaMs": 301500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 202"
   },
   {
-    "atMs": 303.24,
+    "atMs": 303.989,
     "mediaMs": 303000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 203"
   },
   {
-    "atMs": 304.325,
+    "atMs": 305.518,
     "mediaMs": 304500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 204"
   },
   {
-    "atMs": 305.394,
+    "atMs": 306.61,
     "mediaMs": 306000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 205"
   },
   {
-    "atMs": 307.464,
+    "atMs": 307.691,
     "mediaMs": 307500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 206"
   },
   {
-    "atMs": 307.681,
+    "atMs": 307.934,
     "mediaMs": 311863,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1938,28 +1938,28 @@
     "claim": "That's because we believe in investing in education and in jobs."
   },
   {
-    "atMs": 308.758,
+    "atMs": 309.039,
     "mediaMs": 309000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 207"
   },
   {
-    "atMs": 309.83,
+    "atMs": 310.132,
     "mediaMs": 310500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 208"
   },
   {
-    "atMs": 311.899,
+    "atMs": 311.33,
     "mediaMs": 312000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 209"
   },
   {
-    "atMs": 312.047,
+    "atMs": 311.536,
     "mediaMs": 314063,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1969,14 +1969,14 @@
     "claim": "And we have to change in this country."
   },
   {
-    "atMs": 313.12,
+    "atMs": 313.625,
     "mediaMs": 313500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 210"
   },
   {
-    "atMs": 313.416,
+    "atMs": 313.956,
     "mediaMs": 324050,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -1986,56 +1986,56 @@
     "claim": "You know, my wife Hillary gave me a book about a year ago in which the author defined insanity as just doing the same old thing over and over again and expecting a different result."
   },
   {
-    "atMs": 314.498,
+    "atMs": 315.069,
     "mediaMs": 315000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 211"
   },
   {
-    "atMs": 316.575,
+    "atMs": 316.144,
     "mediaMs": 316500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 212"
   },
   {
-    "atMs": 317.644,
+    "atMs": 317.218,
     "mediaMs": 318000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 213"
   },
   {
-    "atMs": 318.717,
+    "atMs": 319.304,
     "mediaMs": 319500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 214"
   },
   {
-    "atMs": 320.798,
+    "atMs": 320.381,
     "mediaMs": 321000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 215"
   },
   {
-    "atMs": 321.891,
+    "atMs": 322.462,
     "mediaMs": 322500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 216"
   },
   {
-    "atMs": 324.001,
+    "atMs": 323.538,
     "mediaMs": 324000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 217"
   },
   {
-    "atMs": 324.312,
+    "atMs": 323.796,
     "mediaMs": 327325,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2045,28 +2045,28 @@
     "claim": "We have got to have the courage to change."
   },
   {
-    "atMs": 325.426,
+    "atMs": 324.904,
     "mediaMs": 325500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 218"
   },
   {
-    "atMs": 326.503,
+    "atMs": 327.018,
     "mediaMs": 327000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 219"
   },
   {
-    "atMs": 327.658,
+    "atMs": 328.248,
     "mediaMs": 328500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 220"
   },
   {
-    "atMs": 327.934,
+    "atMs": 328.507,
     "mediaMs": 334984,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2076,35 +2076,35 @@
     "claim": "I've gotten a lot of good experience in dealing with ordinary people over the last year and a month."
   },
   {
-    "atMs": 330.007,
+    "atMs": 329.59,
     "mediaMs": 330000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 221"
   },
   {
-    "atMs": 331.078,
+    "atMs": 330.668,
     "mediaMs": 331500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 222"
   },
   {
-    "atMs": 332.142,
+    "atMs": 332.743,
     "mediaMs": 333000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 223"
   },
   {
-    "atMs": 334.21,
+    "atMs": 333.861,
     "mediaMs": 334500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 224"
   },
   {
-    "atMs": 334.482,
+    "atMs": 334.201,
     "mediaMs": 342997,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2114,49 +2114,49 @@
     "claim": "I've touched more people's lives and seen more heartbreak and hope, more pain and more promise than anybody else who's run for president this year."
   },
   {
-    "atMs": 335.802,
+    "atMs": 335.295,
     "mediaMs": 336000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 225"
   },
   {
-    "atMs": 336.874,
+    "atMs": 338.928,
     "mediaMs": 337500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 226"
   },
   {
-    "atMs": 338.95,
+    "atMs": 340.03,
     "mediaMs": 339000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 227"
   },
   {
-    "atMs": 340.025,
+    "atMs": 341.098,
     "mediaMs": 340500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 228"
   },
   {
-    "atMs": 342.096,
+    "atMs": 342.168,
     "mediaMs": 342000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 229"
   },
   {
-    "atMs": 343.162,
+    "atMs": 343.237,
     "mediaMs": 343500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 230"
   },
   {
-    "atMs": 343.381,
+    "atMs": 343.519,
     "mediaMs": 346063,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2166,21 +2166,21 @@
     "claim": "And I think the American people deserve better than they're getting."
   },
   {
-    "atMs": 344.454,
+    "atMs": 344.615,
     "mediaMs": 345000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 231"
   },
   {
-    "atMs": 346.526,
+    "atMs": 345.687,
     "mediaMs": 346500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 232"
   },
   {
-    "atMs": 347.375,
+    "atMs": 346.67,
     "mediaMs": 350238,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2190,32 +2190,32 @@
     "claim": "We have gone from first to 13th in the world in wages in the last 12 years."
   },
   {
-    "atMs": 347.445,
+    "atMs": 346.738,
     "mediaMs": 350238,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We have gone from first to 13th in the world in wages i…",
     "refId": "page-topic-17",
-    "latencyMs": 0.8034430000000157,
+    "latencyMs": 0.8934879999999907,
     "speaker": "Bill Clinton",
     "claim": "We have gone from first to 13th in the world in wages in the last 12 years."
   },
   {
-    "atMs": 348.534,
+    "atMs": 347.065,
     "mediaMs": 348000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 233"
   },
   {
-    "atMs": 349.62,
+    "atMs": 349.34,
     "mediaMs": 349500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 234"
   },
   {
-    "atMs": 350.39,
+    "atMs": 351.118,
     "mediaMs": 351667,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2225,32 +2225,32 @@
     "claim": "Since Mr. Bush and Mr."
   },
   {
-    "atMs": 350.459,
+    "atMs": 351.194,
     "mediaMs": 351667,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Since Mr. Bush and Mr.",
     "refId": "page-topic-18",
-    "latencyMs": 0.7264480000000049,
+    "latencyMs": 1.728824999999972,
     "speaker": "Bill Clinton",
     "claim": "Since Mr. Bush and Mr."
   },
   {
-    "atMs": 351.543,
+    "atMs": 351.197,
     "mediaMs": 351000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 235"
   },
   {
-    "atMs": 352.674,
+    "atMs": 352.507,
     "mediaMs": 352500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 236"
   },
   {
-    "atMs": 353.53,
+    "atMs": 354.194,
     "mediaMs": 355486,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2260,32 +2260,32 @@
     "claim": "Personal income has dropped while people have worked harder."
   },
   {
-    "atMs": 353.605,
+    "atMs": 354.263,
     "mediaMs": 355486,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Personal income has dropped while people have worked ha…",
     "refId": "page-topic-19",
-    "latencyMs": 0.846857,
+    "latencyMs": 1.664987999999994,
     "speaker": "Bill Clinton",
     "claim": "Personal income has dropped while people have worked harder."
   },
   {
-    "atMs": 354.931,
+    "atMs": 354.266,
     "mediaMs": 354000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 237"
   },
   {
-    "atMs": 356.012,
+    "atMs": 357.794,
     "mediaMs": 355500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 238"
   },
   {
-    "atMs": 356.906,
+    "atMs": 358.792,
     "mediaMs": 360268,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2295,39 +2295,39 @@
     "claim": "In the last 4 years, there have been twice as many bankruptcies as new jobs created."
   },
   {
-    "atMs": 356.96,
+    "atMs": 358.859,
     "mediaMs": 360268,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created In the last 4 years, there have been twice as many bank…",
     "refId": "page-topic-20",
-    "latencyMs": 0.8137649999999894,
+    "latencyMs": 0.8654399999999782,
     "speaker": "Bill Clinton",
     "claim": "In the last 4 years, there have been twice as many bankruptcies as new jobs created."
   },
   {
-    "atMs": 358.058,
+    "atMs": 358.862,
     "mediaMs": 357000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 239"
   },
   {
-    "atMs": 359.139,
+    "atMs": 358.871,
     "mediaMs": 358500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 240"
   },
   {
-    "atMs": 360.208,
+    "atMs": 359.399,
     "mediaMs": 360000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 241"
   },
   {
-    "atMs": 360.411,
+    "atMs": 360.256,
     "mediaMs": 361985,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2337,14 +2337,14 @@
     "claim": "We need a new approach."
   },
   {
-    "atMs": 361.506,
+    "atMs": 361.393,
     "mediaMs": 361500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 242"
   },
   {
-    "atMs": 362.212,
+    "atMs": 362.174,
     "mediaMs": 364649,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2354,32 +2354,32 @@
     "claim": "The same old experience is not relevant."
   },
   {
-    "atMs": 362.278,
+    "atMs": 362.248,
     "mediaMs": 364649,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created The same old experience is not relevant.",
     "refId": "page-topic-21",
-    "latencyMs": 0.690967999999998,
+    "latencyMs": 0.7174770000000308,
     "speaker": "Bill Clinton",
     "claim": "The same old experience is not relevant."
   },
   {
-    "atMs": 363.362,
+    "atMs": 363.336,
     "mediaMs": 363000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 243"
   },
   {
-    "atMs": 364.456,
+    "atMs": 365.576,
     "mediaMs": 364500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 244"
   },
   {
-    "atMs": 366.187,
+    "atMs": 366.698,
     "mediaMs": 377599,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2389,74 +2389,74 @@
     "claim": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education."
   },
   {
-    "atMs": 366.272,
+    "atMs": 366.802,
     "mediaMs": 377599,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We're living in a new world after the Cold War, and wha…",
     "refId": "page-topic-22",
-    "latencyMs": 1.5203649999999698,
+    "latencyMs": 0.9561380000000099,
     "speaker": "Bill Clinton",
     "claim": "We're living in a new world after the Cold War, and what works in this new world is not trickle-down, not government for the benefit of the privileged few, not tax and spend, but a commitment to invest in American jobs and American education."
   },
   {
-    "atMs": 366.276,
+    "atMs": 366.806,
     "mediaMs": 366000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 245"
   },
   {
-    "atMs": 367.414,
+    "atMs": 368.121,
     "mediaMs": 367500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 246"
   },
   {
-    "atMs": 368.491,
+    "atMs": 369.302,
     "mediaMs": 369000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 247"
   },
   {
-    "atMs": 370.561,
+    "atMs": 370.393,
     "mediaMs": 370500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 248"
   },
   {
-    "atMs": 371.634,
+    "atMs": 371.483,
     "mediaMs": 372000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 249"
   },
   {
-    "atMs": 372.705,
+    "atMs": 373.582,
     "mediaMs": 373500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 250"
   },
   {
-    "atMs": 374.772,
+    "atMs": 374.67,
     "mediaMs": 375000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 251"
   },
   {
-    "atMs": 375.84,
+    "atMs": 375.778,
     "mediaMs": 376500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 252"
   },
   {
-    "atMs": 376.739,
+    "atMs": 378.735,
     "mediaMs": 381646,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2466,46 +2466,46 @@
     "claim": "Controlling American health care costs, and bringing the American people together."
   },
   {
-    "atMs": 376.835,
+    "atMs": 378.8,
     "mediaMs": 381646,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Controlling American health care costs, and bringing th…",
     "refId": "page-topic-23",
-    "latencyMs": 0.8508920000000444,
+    "latencyMs": 2.363683999999978,
     "speaker": "Bill Clinton",
     "claim": "Controlling American health care costs, and bringing the American people together."
   },
   {
-    "atMs": 377.924,
+    "atMs": 378.804,
     "mediaMs": 378000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 253"
   },
   {
-    "atMs": 378.995,
+    "atMs": 380.134,
     "mediaMs": 379500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 254"
   },
   {
-    "atMs": 381.061,
+    "atMs": 381.361,
     "mediaMs": 381000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 255"
   },
   {
-    "atMs": 382.143,
+    "atMs": 382.537,
     "mediaMs": 382500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 256"
   },
   {
-    "atMs": 382.318,
+    "atMs": 382.754,
     "mediaMs": 386179,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2515,21 +2515,21 @@
     "claim": "And you can have the right kind of experience and the wrong kind of experience."
   },
   {
-    "atMs": 383.385,
+    "atMs": 383.834,
     "mediaMs": 384000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 257"
   },
   {
-    "atMs": 385.451,
+    "atMs": 384.911,
     "mediaMs": 385500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 258"
   },
   {
-    "atMs": 385.662,
+    "atMs": 385.182,
     "mediaMs": 391585,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2539,42 +2539,42 @@
     "claim": "Mine is rooted in the real lives of real people, and it will bring real results if we have the courage to change."
   },
   {
-    "atMs": 386.733,
+    "atMs": 386.286,
     "mediaMs": 387000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 259"
   },
   {
-    "atMs": 387.802,
+    "atMs": 388.516,
     "mediaMs": 388500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 260"
   },
   {
-    "atMs": 389.869,
+    "atMs": 389.606,
     "mediaMs": 390000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 261"
   },
   {
-    "atMs": 390.936,
+    "atMs": 390.693,
     "mediaMs": 391500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 262"
   },
   {
-    "atMs": 393.052,
+    "atMs": 393.957,
     "mediaMs": 393000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 263"
   },
   {
-    "atMs": 393.541,
+    "atMs": 394.553,
     "mediaMs": 398835,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2584,42 +2584,42 @@
     "claim": "I just thought of another— another big difference here between me."
   },
   {
-    "atMs": 394.62,
+    "atMs": 394.559,
     "mediaMs": 394500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 264"
   },
   {
-    "atMs": 395.709,
+    "atMs": 395.696,
     "mediaMs": 396000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 265"
   },
   {
-    "atMs": 396.779,
+    "atMs": 396.786,
     "mediaMs": 397500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 266"
   },
   {
-    "atMs": 398.992,
+    "atMs": 398.948,
     "mediaMs": 399000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 267"
   },
   {
-    "atMs": 400.131,
+    "atMs": 400.035,
     "mediaMs": 400500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 268"
   },
   {
-    "atMs": 400.538,
+    "atMs": 400.359,
     "mediaMs": 405327,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2629,28 +2629,28 @@
     "claim": "Perot feels this way, but I know Governor Clinton did, because I want to accurately quote him."
   },
   {
-    "atMs": 401.941,
+    "atMs": 401.793,
     "mediaMs": 402000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 269"
   },
   {
-    "atMs": 403.115,
+    "atMs": 402.906,
     "mediaMs": 403500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 270"
   },
   {
-    "atMs": 404.263,
+    "atMs": 405.003,
     "mediaMs": 405000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 271"
   },
   {
-    "atMs": 404.672,
+    "atMs": 405.704,
     "mediaMs": 409597,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2660,28 +2660,28 @@
     "claim": "He thinks— I think he said that the country is coming apart at the seams."
   },
   {
-    "atMs": 405.793,
+    "atMs": 406.855,
     "mediaMs": 406500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 272"
   },
   {
-    "atMs": 407.946,
+    "atMs": 407.984,
     "mediaMs": 408000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 273"
   },
   {
-    "atMs": 409.115,
+    "atMs": 409.351,
     "mediaMs": 409500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 274"
   },
   {
-    "atMs": 410.29,
+    "atMs": 411.463,
     "mediaMs": 417211,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2691,53 +2691,53 @@
     "claim": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is."
   },
   {
-    "atMs": 410.387,
+    "atMs": 411.573,
     "mediaMs": 417211,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Now, I know that the only way he can win is to make eve…",
     "refId": "page-topic-24",
-    "latencyMs": 1.076299000000006,
+    "latencyMs": 1.791706999999974,
     "speaker": "George H. W. Bush",
     "claim": "Now, I know that the only way he can win is to make everybody believe the economy is worse than it is."
   },
   {
-    "atMs": 411.509,
+    "atMs": 411.576,
     "mediaMs": 411000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 275"
   },
   {
-    "atMs": 412.587,
+    "atMs": 412.757,
     "mediaMs": 412500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 276"
   },
   {
-    "atMs": 413.73,
+    "atMs": 414.061,
     "mediaMs": 414000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 277"
   },
   {
-    "atMs": 414.855,
+    "atMs": 415.134,
     "mediaMs": 415500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 278"
   },
   {
-    "atMs": 416.965,
+    "atMs": 416.271,
     "mediaMs": 417000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 279"
   },
   {
-    "atMs": 418.523,
+    "atMs": 419.673,
     "mediaMs": 420706,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2747,39 +2747,39 @@
     "claim": "But this country is not coming apart at the seams, for heaven's sakes."
   },
   {
-    "atMs": 418.624,
+    "atMs": 419.776,
     "mediaMs": 420706,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created But this country is not coming apart at the seams, for…",
     "refId": "page-topic-25",
-    "latencyMs": 1.4365960000000086,
+    "latencyMs": 2.3549130000000105,
     "speaker": "George H. W. Bush",
     "claim": "But this country is not coming apart at the seams, for heaven's sakes."
   },
   {
-    "atMs": 418.63,
+    "atMs": 419.782,
     "mediaMs": 418500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 280"
   },
   {
-    "atMs": 420.022,
+    "atMs": 420.926,
     "mediaMs": 420000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 281"
   },
   {
-    "atMs": 421.133,
+    "atMs": 422.074,
     "mediaMs": 421500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 282"
   },
   {
-    "atMs": 422.535,
+    "atMs": 424.676,
     "mediaMs": 422998,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2789,25 +2789,25 @@
     "claim": "We're the United States of America."
   },
   {
-    "atMs": 422.622,
+    "atMs": 425.009,
     "mediaMs": 422998,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We're the United States of America.",
     "refId": "page-topic-26",
-    "latencyMs": 1.3156970000000001,
+    "latencyMs": 2.7727479999999787,
     "speaker": "George H. W. Bush",
     "claim": "We're the United States of America."
   },
   {
-    "atMs": 423.789,
+    "atMs": 425.108,
     "mediaMs": 423000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 283"
   },
   {
-    "atMs": 425.294,
+    "atMs": 431.077,
     "mediaMs": 427872,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2817,39 +2817,39 @@
     "claim": "We, in spite of the economic problems, we are the most respected economy around the world."
   },
   {
-    "atMs": 425.403,
+    "atMs": 431.897,
     "mediaMs": 427872,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We, in spite of the economic problems, we are the most…",
     "refId": "page-topic-27",
-    "latencyMs": 1.4111260000000243,
+    "latencyMs": 6.1408799999999815,
     "speaker": "George H. W. Bush",
     "claim": "We, in spite of the economic problems, we are the most respected economy around the world."
   },
   {
-    "atMs": 425.409,
+    "atMs": 431.904,
     "mediaMs": 424500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 284"
   },
   {
-    "atMs": 426.595,
+    "atMs": 431.915,
     "mediaMs": 426000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 285"
   },
   {
-    "atMs": 427.69,
+    "atMs": 431.921,
     "mediaMs": 427500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 286"
   },
   {
-    "atMs": 427.912,
+    "atMs": 432.14,
     "mediaMs": 429619,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2859,14 +2859,14 @@
     "claim": "Many would trade for it."
   },
   {
-    "atMs": 429.206,
+    "atMs": 432.142,
     "mediaMs": 429000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 287"
   },
   {
-    "atMs": 430.057,
+    "atMs": 432.951,
     "mediaMs": 431991,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -2876,32 +2876,32 @@
     "claim": "We've been caught up in a global slowdown."
   },
   {
-    "atMs": 430.15,
+    "atMs": 433.012,
     "mediaMs": 431991,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We've been caught up in a global slowdown.",
     "refId": "page-topic-28",
-    "latencyMs": 0.8424440000000004,
+    "latencyMs": 0.8040129999999976,
     "speaker": "George H. W. Bush",
     "claim": "We've been caught up in a global slowdown."
   },
   {
-    "atMs": 431.313,
+    "atMs": 433.015,
     "mediaMs": 430500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 288"
   },
   {
-    "atMs": 432.476,
+    "atMs": 433.022,
     "mediaMs": 432000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 289"
   },
   {
-    "atMs": 432.819,
+    "atMs": 433.175,
     "mediaMs": 434202,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2911,14 +2911,14 @@
     "claim": "We can do much, much better."
   },
   {
-    "atMs": 434.168,
+    "atMs": 434.315,
     "mediaMs": 433500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 290"
   },
   {
-    "atMs": 434.734,
+    "atMs": 434.683,
     "mediaMs": 441012,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2928,42 +2928,42 @@
     "claim": "But we ought not to try to convince the American people that America is a country that's coming apart at the seams."
   },
   {
-    "atMs": 435.897,
+    "atMs": 435.841,
     "mediaMs": 435000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 291"
   },
   {
-    "atMs": 437.003,
+    "atMs": 437.048,
     "mediaMs": 436500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 292"
   },
   {
-    "atMs": 438.106,
+    "atMs": 438.237,
     "mediaMs": 438000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 293"
   },
   {
-    "atMs": 439.204,
+    "atMs": 439.672,
     "mediaMs": 439500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 294"
   },
   {
-    "atMs": 440.305,
+    "atMs": 440.919,
     "mediaMs": 441000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 295"
   },
   {
-    "atMs": 440.869,
+    "atMs": 441.693,
     "mediaMs": 450593,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -2973,56 +2973,56 @@
     "claim": "I would hate to be running for president and think that the only way I could win would be to convince every— everybody how horrible things are."
   },
   {
-    "atMs": 442.001,
+    "atMs": 442.093,
     "mediaMs": 442500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 296"
   },
   {
-    "atMs": 444.128,
+    "atMs": 443.278,
     "mediaMs": 444000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 297"
   },
   {
-    "atMs": 445.231,
+    "atMs": 445.851,
     "mediaMs": 445500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 298"
   },
   {
-    "atMs": 446.327,
+    "atMs": 446.942,
     "mediaMs": 447000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 299"
   },
   {
-    "atMs": 448.45,
+    "atMs": 448.036,
     "mediaMs": 448500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 300"
   },
   {
-    "atMs": 449.549,
+    "atMs": 450.127,
     "mediaMs": 450000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 301"
   },
   {
-    "atMs": 450.778,
+    "atMs": 451.298,
     "mediaMs": 451500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 302"
   },
   {
-    "atMs": 452.082,
+    "atMs": 452.173,
     "mediaMs": 453910,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3032,25 +3032,25 @@
     "claim": "And yes, people are hurting."
   },
   {
-    "atMs": 452.172,
+    "atMs": 452.242,
     "mediaMs": 453910,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created And yes, people are hurting.",
     "refId": "page-topic-29",
-    "latencyMs": 1.1910110000000032,
+    "latencyMs": 0.8125410000000102,
     "speaker": "George H. W. Bush",
     "claim": "And yes, people are hurting."
   },
   {
-    "atMs": 453.626,
+    "atMs": 453.923,
     "mediaMs": 453000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 303"
   },
   {
-    "atMs": 453.976,
+    "atMs": 454.177,
     "mediaMs": 458957,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3060,35 +3060,35 @@
     "claim": "But I believe that this agenda for American renewal that I have is the answer to do it."
   },
   {
-    "atMs": 455.089,
+    "atMs": 455.292,
     "mediaMs": 454500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 304"
   },
   {
-    "atMs": 456.192,
+    "atMs": 458.337,
     "mediaMs": 456000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 305"
   },
   {
-    "atMs": 457.285,
+    "atMs": 458.353,
     "mediaMs": 457500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 306"
   },
   {
-    "atMs": 458.378,
+    "atMs": 459.444,
     "mediaMs": 459000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 307"
   },
   {
-    "atMs": 458.672,
+    "atMs": 459.676,
     "mediaMs": 460527,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3098,14 +3098,14 @@
     "claim": "And I believe we can get it done now."
   },
   {
-    "atMs": 459.78,
+    "atMs": 460.768,
     "mediaMs": 460500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 308"
   },
   {
-    "atMs": 460.306,
+    "atMs": 461.142,
     "mediaMs": 469084,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3115,63 +3115,63 @@
     "claim": "whereas we didn't in the past, because you're gonna have a whole brand new bunch of people in the Congress that are gonna have to listen to the same American people I'm listening to."
   },
   {
-    "atMs": 461.479,
+    "atMs": 462.232,
     "mediaMs": 462000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 309"
   },
   {
-    "atMs": 463.602,
+    "atMs": 463.31,
     "mediaMs": 463500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 310"
   },
   {
-    "atMs": 464.712,
+    "atMs": 464.415,
     "mediaMs": 465000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 311"
   },
   {
-    "atMs": 465.816,
+    "atMs": 466.488,
     "mediaMs": 466500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 312"
   },
   {
-    "atMs": 467.943,
+    "atMs": 467.586,
     "mediaMs": 468000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 313"
   },
   {
-    "atMs": 469.065,
+    "atMs": 468.691,
     "mediaMs": 469500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 314"
   },
   {
-    "atMs": 470.304,
+    "atMs": 470.881,
     "mediaMs": 471000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 315"
   },
   {
-    "atMs": 472.549,
+    "atMs": 472.079,
     "mediaMs": 472500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 316"
   },
   {
-    "atMs": 473.998,
+    "atMs": 473.496,
     "mediaMs": 476020,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3181,39 +3181,39 @@
     "claim": "I don't have any experience in running up a $4 trillion debt."
   },
   {
-    "atMs": 474.063,
+    "atMs": 473.547,
     "mediaMs": 476020,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I don't have any experience in running up a $4 trillion…",
     "refId": "page-topic-30",
-    "latencyMs": 1.179736000000048,
+    "latencyMs": 1.1987240000000838,
     "speaker": "Ross Perot",
     "claim": "I don't have any experience in running up a $4 trillion debt."
   },
   {
-    "atMs": 474.069,
+    "atMs": 474.672,
     "mediaMs": 474000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 317"
   },
   {
-    "atMs": 475.195,
+    "atMs": 475.747,
     "mediaMs": 475500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 318"
   },
   {
-    "atMs": 476.297,
+    "atMs": 476.816,
     "mediaMs": 477000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 319"
   },
   {
-    "atMs": 478.244,
+    "atMs": 477.887,
     "mediaMs": 486329,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3223,60 +3223,60 @@
     "claim": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else."
   },
   {
-    "atMs": 478.352,
+    "atMs": 477.958,
     "mediaMs": 486329,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I don't have any experience in gridlock government wher…",
     "refId": "page-topic-31",
-    "latencyMs": 1.8328420000000278,
+    "latencyMs": 1.0011459999999488,
     "speaker": "Ross Perot",
     "claim": "I don't have any experience in gridlock government where nobody takes responsibility for anything and everybody blames everybody else."
   },
   {
-    "atMs": 479.505,
+    "atMs": 479.063,
     "mediaMs": 478500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 320"
   },
   {
-    "atMs": 480.611,
+    "atMs": 480.155,
     "mediaMs": 480000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 321"
   },
   {
-    "atMs": 481.708,
+    "atMs": 481.256,
     "mediaMs": 481500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 322"
   },
   {
-    "atMs": 482.802,
+    "atMs": 482.943,
     "mediaMs": 483000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 323"
   },
   {
-    "atMs": 483.892,
+    "atMs": 484.013,
     "mediaMs": 484500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 324"
   },
   {
-    "atMs": 485.986,
+    "atMs": 486.079,
     "mediaMs": 486000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 325"
   },
   {
-    "atMs": 486.554,
+    "atMs": 486.472,
     "mediaMs": 497290,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3286,56 +3286,56 @@
     "claim": "I don't have any experience in creating the worst public school system in the industrialized world, the most violent, crime-ridden society in the industrialized world, but I do have a lot of experience in getting things done."
   },
   {
-    "atMs": 487.67,
+    "atMs": 487.554,
     "mediaMs": 487500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 326"
   },
   {
-    "atMs": 488.768,
+    "atMs": 488.634,
     "mediaMs": 489000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 327"
   },
   {
-    "atMs": 489.868,
+    "atMs": 489.705,
     "mediaMs": 490500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 328"
   },
   {
-    "atMs": 491.994,
+    "atMs": 491.771,
     "mediaMs": 492000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 329"
   },
   {
-    "atMs": 493.101,
+    "atMs": 492.836,
     "mediaMs": 493500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 330"
   },
   {
-    "atMs": 494.169,
+    "atMs": 494.903,
     "mediaMs": 495000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 331"
   },
   {
-    "atMs": 496.274,
+    "atMs": 494.925,
     "mediaMs": 496500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 332"
   },
   {
-    "atMs": 496.98,
+    "atMs": 495.418,
     "mediaMs": 507790,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3345,56 +3345,56 @@
     "claim": "So if we're at a point in history where we want to stop talking about it and do it, I've got a lot of experience in figuring out how to solve problems, making the solutions work, and then moving on to the next one."
   },
   {
-    "atMs": 498.096,
+    "atMs": 497.554,
     "mediaMs": 498000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 333"
   },
   {
-    "atMs": 499.223,
+    "atMs": 498.651,
     "mediaMs": 499500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 334"
   },
   {
-    "atMs": 500.319,
+    "atMs": 500.966,
     "mediaMs": 501000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 335"
   },
   {
-    "atMs": 502.393,
+    "atMs": 502.043,
     "mediaMs": 502500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 336"
   },
   {
-    "atMs": 503.468,
+    "atMs": 504.125,
     "mediaMs": 504000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 337"
   },
   {
-    "atMs": 505.558,
+    "atMs": 505.209,
     "mediaMs": 505500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 338"
   },
   {
-    "atMs": 506.682,
+    "atMs": 506.276,
     "mediaMs": 507000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 339"
   },
   {
-    "atMs": 508.234,
+    "atMs": 507.745,
     "mediaMs": 511560,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3404,39 +3404,39 @@
     "claim": "I've got a lot of experience not taking 10 years to solve a 10-minute problem."
   },
   {
-    "atMs": 508.309,
+    "atMs": 507.814,
     "mediaMs": 511560,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I've got a lot of experience not taking 10 years to sol…",
     "refId": "page-topic-32",
-    "latencyMs": 1.3928540000000567,
+    "latencyMs": 1.362139999999954,
     "speaker": "Ross Perot",
     "claim": "I've got a lot of experience not taking 10 years to solve a 10-minute problem."
   },
   {
-    "atMs": 509.624,
+    "atMs": 508.916,
     "mediaMs": 508500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 340"
   },
   {
-    "atMs": 510.705,
+    "atMs": 509.997,
     "mediaMs": 510000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 341"
   },
   {
-    "atMs": 511.771,
+    "atMs": 511.064,
     "mediaMs": 511500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 342"
   },
   {
-    "atMs": 512.069,
+    "atMs": 511.335,
     "mediaMs": 515024,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3446,21 +3446,21 @@
     "claim": "So if it's time for action, I think I have experience that counts."
   },
   {
-    "atMs": 513.15,
+    "atMs": 512.409,
     "mediaMs": 513000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 343"
   },
   {
-    "atMs": 514.227,
+    "atMs": 514.51,
     "mediaMs": 514500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 344"
   },
   {
-    "atMs": 514.504,
+    "atMs": 514.84,
     "mediaMs": 518855,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3470,84 +3470,84 @@
     "claim": "If there's more time for gridlock and talk and finger-pointing, I'm the wrong man."
   },
   {
-    "atMs": 515.601,
+    "atMs": 516.09,
     "mediaMs": 516000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 345"
   },
   {
-    "atMs": 516.686,
+    "atMs": 517.312,
     "mediaMs": 517500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 346"
   },
   {
-    "atMs": 518.762,
+    "atMs": 518.654,
     "mediaMs": 519000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 347"
   },
   {
-    "atMs": 519.834,
+    "atMs": 519.853,
     "mediaMs": 520500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 348"
   },
   {
-    "atMs": 522.001,
+    "atMs": 522.074,
     "mediaMs": 522000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 349"
   },
   {
-    "atMs": 523.078,
+    "atMs": 523.15,
     "mediaMs": 523500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 350"
   },
   {
-    "atMs": 524.287,
+    "atMs": 524.349,
     "mediaMs": 525000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 351"
   },
   {
-    "atMs": 526.406,
+    "atMs": 526.418,
     "mediaMs": 526500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 352"
   },
   {
-    "atMs": 527.522,
+    "atMs": 527.491,
     "mediaMs": 528000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 353"
   },
   {
-    "atMs": 529.619,
+    "atMs": 529.733,
     "mediaMs": 529500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 354"
   },
   {
-    "atMs": 530.701,
+    "atMs": 530.852,
     "mediaMs": 531000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 355"
   },
   {
-    "atMs": 530.973,
+    "atMs": 531.172,
     "mediaMs": 534479,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3557,21 +3557,21 @@
     "claim": "I think the American people should be the judge of that."
   },
   {
-    "atMs": 532.051,
+    "atMs": 532.634,
     "mediaMs": 532500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 356"
   },
   {
-    "atMs": 533.129,
+    "atMs": 534.036,
     "mediaMs": 534000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 357"
   },
   {
-    "atMs": 533.352,
+    "atMs": 534.289,
     "mediaMs": 538058,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3581,28 +3581,28 @@
     "claim": "I think character is a very important question."
   },
   {
-    "atMs": 535.459,
+    "atMs": 535.442,
     "mediaMs": 535500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 358"
   },
   {
-    "atMs": 536.609,
+    "atMs": 536.933,
     "mediaMs": 537000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 359"
   },
   {
-    "atMs": 537.728,
+    "atMs": 539.398,
     "mediaMs": 538500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 360"
   },
   {
-    "atMs": 539.829,
+    "atMs": 542.561,
     "mediaMs": 549380,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3612,67 +3612,67 @@
     "claim": "I said something the other day where I was accused of being like Joe McCarthy because I questioned— I put it this way."
   },
   {
-    "atMs": 540.03,
+    "atMs": 542.693,
     "mediaMs": 549380,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I said something the other day where I was accused of b…",
     "refId": "page-topic-33",
-    "latencyMs": 1.9343749999999318,
+    "latencyMs": 2.995190999999977,
     "speaker": "George H. W. Bush",
     "claim": "I said something the other day where I was accused of being like Joe McCarthy because I questioned— I put it this way."
   },
   {
-    "atMs": 540.347,
+    "atMs": 542.699,
     "mediaMs": 540000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 361"
   },
   {
-    "atMs": 541.47,
+    "atMs": 542.707,
     "mediaMs": 541500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 362"
   },
   {
-    "atMs": 542.551,
+    "atMs": 543.826,
     "mediaMs": 543000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 363"
   },
   {
-    "atMs": 543.691,
+    "atMs": 545.173,
     "mediaMs": 544500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 364"
   },
   {
-    "atMs": 545.785,
+    "atMs": 546.276,
     "mediaMs": 546000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 365"
   },
   {
-    "atMs": 546.877,
+    "atMs": 547.482,
     "mediaMs": 547500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 366"
   },
   {
-    "atMs": 548.97,
+    "atMs": 548.647,
     "mediaMs": 549000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 367"
   },
   {
-    "atMs": 549.412,
+    "atMs": 548.983,
     "mediaMs": 558354,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3682,49 +3682,49 @@
     "claim": "I think it's wrong to demonstrate against your own country or organize demonstrations against your own country in foreign soil."
   },
   {
-    "atMs": 550.516,
+    "atMs": 550.167,
     "mediaMs": 550500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 368"
   },
   {
-    "atMs": 551.61,
+    "atMs": 551.378,
     "mediaMs": 552000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 369"
   },
   {
-    "atMs": 552.695,
+    "atMs": 553.576,
     "mediaMs": 553500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 370"
   },
   {
-    "atMs": 554.783,
+    "atMs": 554.902,
     "mediaMs": 555000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 371"
   },
   {
-    "atMs": 555.869,
+    "atMs": 556.029,
     "mediaMs": 556500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 372"
   },
   {
-    "atMs": 557.953,
+    "atMs": 558.217,
     "mediaMs": 558000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 373"
   },
   {
-    "atMs": 558.22,
+    "atMs": 558.471,
     "mediaMs": 559252,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3734,14 +3734,14 @@
     "claim": "I just think it's wrong."
   },
   {
-    "atMs": 559.313,
+    "atMs": 562.942,
     "mediaMs": 559500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 374"
   },
   {
-    "atMs": 560.837,
+    "atMs": 564.039,
     "mediaMs": 563691,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3751,39 +3751,39 @@
     "claim": "I— then maybe they say, well, it was a youthful indiscretion."
   },
   {
-    "atMs": 560.945,
+    "atMs": 564.108,
     "mediaMs": 563691,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I— then maybe they say, well, it was a youthful indiscr…",
     "refId": "page-topic-34",
-    "latencyMs": 1.4325430000000097,
+    "latencyMs": 1.0001419999999825,
     "speaker": "George H. W. Bush",
     "claim": "I— then maybe they say, well, it was a youthful indiscretion."
   },
   {
-    "atMs": 562.055,
+    "atMs": 564.111,
     "mediaMs": 561000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 375"
   },
   {
-    "atMs": 563.153,
+    "atMs": 564.119,
     "mediaMs": 562500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 376"
   },
   {
-    "atMs": 564.235,
+    "atMs": 564.124,
     "mediaMs": 564000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 377"
   },
   {
-    "atMs": 566.125,
+    "atMs": 565.179,
     "mediaMs": 570149,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3793,46 +3793,46 @@
     "claim": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces."
   },
   {
-    "atMs": 566.245,
+    "atMs": 565.246,
     "mediaMs": 570149,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I was 19 or 20 flying off an aircraft carrier, and that…",
     "refId": "page-topic-35",
-    "latencyMs": 1.7886950000000752,
+    "latencyMs": 0.9837870000000066,
     "speaker": "George H. W. Bush",
     "claim": "I was 19 or 20 flying off an aircraft carrier, and that shaped me to be commander-in-chief of the armed forces."
   },
   {
-    "atMs": 566.25,
+    "atMs": 566.547,
     "mediaMs": 565500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 378"
   },
   {
-    "atMs": 567.391,
+    "atMs": 567.628,
     "mediaMs": 567000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 379"
   },
   {
-    "atMs": 568.486,
+    "atMs": 568.736,
     "mediaMs": 568500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 380"
   },
   {
-    "atMs": 569.575,
+    "atMs": 569.835,
     "mediaMs": 570000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 381"
   },
   {
-    "atMs": 570.017,
+    "atMs": 570.171,
     "mediaMs": 577375,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3842,42 +3842,42 @@
     "claim": "And I'm sorry, but demonstrating— it's not a question of patriotism, it's a question of character and judgment."
   },
   {
-    "atMs": 571.123,
+    "atMs": 571.252,
     "mediaMs": 571500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 382"
   },
   {
-    "atMs": 572.217,
+    "atMs": 572.32,
     "mediaMs": 573000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 383"
   },
   {
-    "atMs": 574.31,
+    "atMs": 574.404,
     "mediaMs": 574500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 384"
   },
   {
-    "atMs": 575.391,
+    "atMs": 575.513,
     "mediaMs": 576000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 385"
   },
   {
-    "atMs": 577.473,
+    "atMs": 577.601,
     "mediaMs": 577500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 386"
   },
   {
-    "atMs": 578.565,
+    "atMs": 578.583,
     "mediaMs": 581101,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3887,32 +3887,32 @@
     "claim": "They get on me, Bill's gotten on me about \"read my lips.\""
   },
   {
-    "atMs": 578.635,
+    "atMs": 578.646,
     "mediaMs": 581101,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created They get on me, Bill's gotten on me about \"read my lips…",
     "refId": "page-topic-36",
-    "latencyMs": 1.014592000000107,
+    "latencyMs": 0.9045849999999973,
     "speaker": "George H. W. Bush",
     "claim": "They get on me, Bill's gotten on me about \"read my lips.\""
   },
   {
-    "atMs": 579.74,
+    "atMs": 579.748,
     "mediaMs": 579000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 387"
   },
   {
-    "atMs": 580.821,
+    "atMs": 580.828,
     "mediaMs": 580500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 388"
   },
   {
-    "atMs": 581.071,
+    "atMs": 581.056,
     "mediaMs": 582931,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -3922,21 +3922,21 @@
     "claim": "And when I make a mistake, I'll admit it."
   },
   {
-    "atMs": 581.27,
+    "atMs": 582.129,
     "mediaMs": 582000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 389"
   },
   {
-    "atMs": 583.361,
+    "atMs": 583.426,
     "mediaMs": 583500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 390"
   },
   {
-    "atMs": 584.337,
+    "atMs": 584.339,
     "mediaMs": 586721,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3946,32 +3946,32 @@
     "claim": "But he has made— not admitted a mistake."
   },
   {
-    "atMs": 584.4,
+    "atMs": 584.398,
     "mediaMs": 586721,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created But he has made— not admitted a mistake.",
     "refId": "page-topic-37",
-    "latencyMs": 0.9031589999999596,
+    "latencyMs": 0.8431580000000167,
     "speaker": "George H. W. Bush",
     "claim": "But he has made— not admitted a mistake."
   },
   {
-    "atMs": 585.488,
+    "atMs": 586.816,
     "mediaMs": 585000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 391"
   },
   {
-    "atMs": 586.565,
+    "atMs": 586.831,
     "mediaMs": 586500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 392"
   },
   {
-    "atMs": 587.846,
+    "atMs": 588.157,
     "mediaMs": 602486,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -3981,95 +3981,95 @@
     "claim": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted."
   },
   {
-    "atMs": 587.922,
+    "atMs": 588.234,
     "mediaMs": 602486,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created And I just find it impossible to understand how an Amer…",
     "refId": "page-topic-38",
-    "latencyMs": 1.1401280000000042,
+    "latencyMs": 1.151075999999989,
     "speaker": "George H. W. Bush",
     "claim": "And I just find it impossible to understand how an American can demonstrate against his own country in a foreign land, organizing demonstrations against it, when young men are held prisoner in Hanoi or kids out of the ghetto were drafted."
   },
   {
-    "atMs": 589.216,
+    "atMs": 588.237,
     "mediaMs": 588000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 393"
   },
   {
-    "atMs": 590.343,
+    "atMs": 589.346,
     "mediaMs": 589500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 394"
   },
   {
-    "atMs": 591.445,
+    "atMs": 590.44,
     "mediaMs": 591000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 395"
   },
   {
-    "atMs": 592.52,
+    "atMs": 592.527,
     "mediaMs": 592500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 396"
   },
   {
-    "atMs": 593.619,
+    "atMs": 593.605,
     "mediaMs": 594000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 397"
   },
   {
-    "atMs": 594.707,
+    "atMs": 594.673,
     "mediaMs": 595500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 398"
   },
   {
-    "atMs": 596.782,
+    "atMs": 596.747,
     "mediaMs": 597000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 399"
   },
   {
-    "atMs": 597.856,
+    "atMs": 597.824,
     "mediaMs": 598500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 400"
   },
   {
-    "atMs": 599.93,
+    "atMs": 599.899,
     "mediaMs": 600000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 401"
   },
   {
-    "atMs": 600.997,
+    "atMs": 600.968,
     "mediaMs": 601500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 402"
   },
   {
-    "atMs": 603.065,
+    "atMs": 603.047,
     "mediaMs": 603000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 403"
   },
   {
-    "atMs": 604.167,
+    "atMs": 604.363,
     "mediaMs": 604305,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4079,25 +4079,25 @@
     "claim": "Some say, well, you're a little old-fashioned."
   },
   {
-    "atMs": 604.23,
+    "atMs": 604.45,
     "mediaMs": 604305,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Some say, well, you're a little old-fashioned.",
     "refId": "page-topic-39",
-    "latencyMs": 1.011162000000013,
+    "latencyMs": 1.2626679999999624,
     "speaker": "George H. W. Bush",
     "claim": "Some say, well, you're a little old-fashioned."
   },
   {
-    "atMs": 605.34,
+    "atMs": 605.954,
     "mediaMs": 604500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 404"
   },
   {
-    "atMs": 605.621,
+    "atMs": 606.245,
     "mediaMs": 607875,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4107,21 +4107,21 @@
     "claim": "Maybe I am, but I just don't think that's right."
   },
   {
-    "atMs": 606.709,
+    "atMs": 606.251,
     "mediaMs": 606000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 405"
   },
   {
-    "atMs": 607.804,
+    "atMs": 607.345,
     "mediaMs": 607500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 406"
   },
   {
-    "atMs": 608.287,
+    "atMs": 607.634,
     "mediaMs": 613735,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4131,49 +4131,49 @@
     "claim": "Now, whether it's character or judgment, whatever it is, I have a big difference here on this issue."
   },
   {
-    "atMs": 609.418,
+    "atMs": 608.712,
     "mediaMs": 609000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 407"
   },
   {
-    "atMs": 610.532,
+    "atMs": 609.785,
     "mediaMs": 610500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 408"
   },
   {
-    "atMs": 611.621,
+    "atMs": 611.856,
     "mediaMs": 612000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 409"
   },
   {
-    "atMs": 612.694,
+    "atMs": 612.922,
     "mediaMs": 613500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 410"
   },
   {
-    "atMs": 614.888,
+    "atMs": 615.063,
     "mediaMs": 615000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 411"
   },
   {
-    "atMs": 616.026,
+    "atMs": 618.925,
     "mediaMs": 616500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 412"
   },
   {
-    "atMs": 616.279,
+    "atMs": 619.109,
     "mediaMs": 619515,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4183,21 +4183,21 @@
     "claim": "But I, I couldn't do that."
   },
   {
-    "atMs": 617.588,
+    "atMs": 619.112,
     "mediaMs": 618000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 413"
   },
   {
-    "atMs": 618.673,
+    "atMs": 620.181,
     "mediaMs": 619500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 414"
   },
   {
-    "atMs": 618.998,
+    "atMs": 620.406,
     "mediaMs": 622253,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4207,21 +4207,21 @@
     "claim": "And I don't think most Americans could do that."
   },
   {
-    "atMs": 621.089,
+    "atMs": 621.472,
     "mediaMs": 621000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 415"
   },
   {
-    "atMs": 622.144,
+    "atMs": 622.539,
     "mediaMs": 622500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 416"
   },
   {
-    "atMs": 623.148,
+    "atMs": 623.496,
     "mediaMs": 624461,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4231,32 +4231,32 @@
     "claim": "And they all say, well, it was a long time ago."
   },
   {
-    "atMs": 623.222,
+    "atMs": 623.563,
     "mediaMs": 624461,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created And they all say, well, it was a long time ago.",
     "refId": "page-topic-40",
-    "latencyMs": 0.9647360000000162,
+    "latencyMs": 0.9522210000000086,
     "speaker": "George H. W. Bush",
     "claim": "And they all say, well, it was a long time ago."
   },
   {
-    "atMs": 624.355,
+    "atMs": 624.852,
     "mediaMs": 624000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 417"
   },
   {
-    "atMs": 625.582,
+    "atMs": 625.993,
     "mediaMs": 625500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 418"
   },
   {
-    "atMs": 626.567,
+    "atMs": 626.824,
     "mediaMs": 626985,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4266,25 +4266,25 @@
     "claim": "Say I made a terrible mistake."
   },
   {
-    "atMs": 626.665,
+    "atMs": 626.927,
     "mediaMs": 626985,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Say I made a terrible mistake.",
     "refId": "page-topic-41",
-    "latencyMs": 0.965473999999972,
+    "latencyMs": 0.8628270000000384,
     "speaker": "George H. W. Bush",
     "claim": "Say I made a terrible mistake."
   },
   {
-    "atMs": 627.982,
+    "atMs": 628.024,
     "mediaMs": 627000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 419"
   },
   {
-    "atMs": 628.551,
+    "atMs": 628.472,
     "mediaMs": 640229,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4294,63 +4294,63 @@
     "claim": "How could you be Commander-in-Chief of the Armed Forces and have some kids say, when you have to make a tough decision, as I did in Panama or in Kuwait, and then have some kid jump up and say, \"Well, I'm not gonna go.\""
   },
   {
-    "atMs": 628.558,
+    "atMs": 629.546,
     "mediaMs": 628500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 420"
   },
   {
-    "atMs": 629.667,
+    "atMs": 630.623,
     "mediaMs": 630000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 421"
   },
   {
-    "atMs": 630.772,
+    "atMs": 631.701,
     "mediaMs": 631500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 422"
   },
   {
-    "atMs": 632.852,
+    "atMs": 632.77,
     "mediaMs": 633000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 423"
   },
   {
-    "atMs": 633.948,
+    "atMs": 633.836,
     "mediaMs": 634500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 424"
   },
   {
-    "atMs": 636.046,
+    "atMs": 635.902,
     "mediaMs": 636000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 425"
   },
   {
-    "atMs": 637.133,
+    "atMs": 636.967,
     "mediaMs": 637500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 426"
   },
   {
-    "atMs": 638.206,
+    "atMs": 639.031,
     "mediaMs": 639000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 427"
   },
   {
-    "atMs": 639.963,
+    "atMs": 646.083,
     "mediaMs": 646430,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4360,53 +4360,53 @@
     "claim": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era."
   },
   {
-    "atMs": 640.064,
+    "atMs": 646.187,
     "mediaMs": 646430,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created The Commander-in-Chief was organizing demonstrations ha…",
     "refId": "page-topic-42",
-    "latencyMs": 1.6921580000000631,
+    "latencyMs": 7.012316000000055,
     "speaker": "George H. W. Bush",
     "claim": "The Commander-in-Chief was organizing demonstrations halfway around the world during another era."
   },
   {
-    "atMs": 641.208,
+    "atMs": 646.192,
     "mediaMs": 640500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 428"
   },
   {
-    "atMs": 642.298,
+    "atMs": 646.2,
     "mediaMs": 642000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 429"
   },
   {
-    "atMs": 643.453,
+    "atMs": 646.205,
     "mediaMs": 643500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 430"
   },
   {
-    "atMs": 644.537,
+    "atMs": 646.209,
     "mediaMs": 645000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 431"
   },
   {
-    "atMs": 646.614,
+    "atMs": 647.358,
     "mediaMs": 646500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 432"
   },
   {
-    "atMs": 646.982,
+    "atMs": 647.67,
     "mediaMs": 652536,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4416,35 +4416,35 @@
     "claim": "So there are differences, but that's about the main area where I think we have a difference."
   },
   {
-    "atMs": 647.187,
+    "atMs": 648.75,
     "mediaMs": 648000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 433"
   },
   {
-    "atMs": 649.29,
+    "atMs": 649.822,
     "mediaMs": 649500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 434"
   },
   {
-    "atMs": 650.374,
+    "atMs": 650.892,
     "mediaMs": 651000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 435"
   },
   {
-    "atMs": 652.468,
+    "atMs": 651.959,
     "mediaMs": 652500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 436"
   },
   {
-    "atMs": 652.782,
+    "atMs": 652.236,
     "mediaMs": 656155,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4454,42 +4454,42 @@
     "claim": "I don't know about We'll talk about that a little with Ross here in a bit."
   },
   {
-    "atMs": 653.867,
+    "atMs": 653.304,
     "mediaMs": 654000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 437"
   },
   {
-    "atMs": 654.966,
+    "atMs": 655.397,
     "mediaMs": 655500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 438"
   },
   {
-    "atMs": 657.066,
+    "atMs": 656.543,
     "mediaMs": 657000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 439"
   },
   {
-    "atMs": 658.216,
+    "atMs": 657.741,
     "mediaMs": 658500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 440"
   },
   {
-    "atMs": 659.291,
+    "atMs": 660.463,
     "mediaMs": 660000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 441"
   },
   {
-    "atMs": 659.722,
+    "atMs": 660.925,
     "mediaMs": 673466,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4499,70 +4499,70 @@
     "claim": "I think, uh, American people make their own decisions on character, and at a time when we have work to do and we need action, I think they need to clearly understand the backgrounds of each person."
   },
   {
-    "atMs": 660.812,
+    "atMs": 662.018,
     "mediaMs": 661500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 442"
   },
   {
-    "atMs": 662.927,
+    "atMs": 663.097,
     "mediaMs": 663000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 443"
   },
   {
-    "atMs": 664.015,
+    "atMs": 664.177,
     "mediaMs": 664500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 444"
   },
   {
-    "atMs": 666.087,
+    "atMs": 665.255,
     "mediaMs": 666000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 445"
   },
   {
-    "atMs": 667.16,
+    "atMs": 667.686,
     "mediaMs": 667500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 446"
   },
   {
-    "atMs": 668.245,
+    "atMs": 668.771,
     "mediaMs": 669000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 447"
   },
   {
-    "atMs": 670.322,
+    "atMs": 669.846,
     "mediaMs": 670500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 448"
   },
   {
-    "atMs": 671.395,
+    "atMs": 671.923,
     "mediaMs": 672000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 449"
   },
   {
-    "atMs": 673.464,
+    "atMs": 672.996,
     "mediaMs": 673500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 450"
   },
   {
-    "atMs": 673.875,
+    "atMs": 673.385,
     "mediaMs": 681157,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4572,49 +4572,49 @@
     "claim": "I think the press can play a huge role in making sure that the backgrounds are clearly presented in an objective way."
   },
   {
-    "atMs": 674.943,
+    "atMs": 674.196,
     "mediaMs": 675000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 451"
   },
   {
-    "atMs": 676.017,
+    "atMs": 676.299,
     "mediaMs": 676500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 452"
   },
   {
-    "atMs": 678.155,
+    "atMs": 677.382,
     "mediaMs": 678000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 453"
   },
   {
-    "atMs": 679.271,
+    "atMs": 679.458,
     "mediaMs": 679500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 454"
   },
   {
-    "atMs": 680.396,
+    "atMs": 680.533,
     "mediaMs": 681000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 455"
   },
   {
-    "atMs": 682.601,
+    "atMs": 681.679,
     "mediaMs": 682500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 456"
   },
   {
-    "atMs": 683.145,
+    "atMs": 682.046,
     "mediaMs": 692301,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4624,49 +4624,49 @@
     "claim": "Certainly anyone in the White House should have the character to be there, but I think it's very important to measure when and where things occurred."
   },
   {
-    "atMs": 684.253,
+    "atMs": 684.122,
     "mediaMs": 684000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 457"
   },
   {
-    "atMs": 685.377,
+    "atMs": 687.03,
     "mediaMs": 685500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 458"
   },
   {
-    "atMs": 686.499,
+    "atMs": 688.108,
     "mediaMs": 687000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 459"
   },
   {
-    "atMs": 688.601,
+    "atMs": 689.189,
     "mediaMs": 688500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 460"
   },
   {
-    "atMs": 689.686,
+    "atMs": 690.262,
     "mediaMs": 690000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 461"
   },
   {
-    "atMs": 691.016,
+    "atMs": 691.331,
     "mediaMs": 691500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 462"
   },
   {
-    "atMs": 692.475,
+    "atMs": 692.866,
     "mediaMs": 698999,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4676,53 +4676,53 @@
     "claim": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government."
   },
   {
-    "atMs": 692.582,
+    "atMs": 692.967,
     "mediaMs": 698999,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Did they occur when you're a young person in your forma…",
     "refId": "page-topic-43",
-    "latencyMs": 1.268293999999969,
+    "latencyMs": 1.3588730000000169,
     "speaker": "Ross Perot",
     "claim": "Did they occur when you're a young person in your formative years, or did they occur while you were a senior official in the federal government."
   },
   {
-    "atMs": 693.685,
+    "atMs": 694.066,
     "mediaMs": 693000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 463"
   },
   {
-    "atMs": 694.763,
+    "atMs": 695.149,
     "mediaMs": 694500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 464"
   },
   {
-    "atMs": 695.837,
+    "atMs": 696.264,
     "mediaMs": 696000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 465"
   },
   {
-    "atMs": 696.908,
+    "atMs": 697.341,
     "mediaMs": 697500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 466"
   },
   {
-    "atMs": 698.985,
+    "atMs": 698.427,
     "mediaMs": 699000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 467"
   },
   {
-    "atMs": 700.64,
+    "atMs": 700.162,
     "mediaMs": 708909,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4732,67 +4732,67 @@
     "claim": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket."
   },
   {
-    "atMs": 700.704,
+    "atMs": 700.233,
     "mediaMs": 708909,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created When you're a senior official in the federal government…",
     "refId": "page-topic-44",
-    "latencyMs": 1.4992410000000973,
+    "latencyMs": 1.579067000000009,
     "speaker": "Ross Perot",
     "claim": "When you're a senior official in the federal government spending billions of dollars of taxpayers' money, and you're a mature individual, and you make a mistake, then that was on our ticket."
   },
   {
-    "atMs": 700.708,
+    "atMs": 701.353,
     "mediaMs": 700500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 468"
   },
   {
-    "atMs": 701.817,
+    "atMs": 702.47,
     "mediaMs": 702000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 469"
   },
   {
-    "atMs": 702.896,
+    "atMs": 703.606,
     "mediaMs": 703500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 470"
   },
   {
-    "atMs": 704.967,
+    "atMs": 704.701,
     "mediaMs": 705000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 471"
   },
   {
-    "atMs": 706.041,
+    "atMs": 705.775,
     "mediaMs": 706500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 472"
   },
   {
-    "atMs": 708.117,
+    "atMs": 709.276,
     "mediaMs": 708000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 473"
   },
   {
-    "atMs": 709.185,
+    "atMs": 711.27,
     "mediaMs": 709500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 474"
   },
   {
-    "atMs": 709.478,
+    "atMs": 712.212,
     "mediaMs": 711576,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4802,14 +4802,14 @@
     "claim": "If you make it as a young man, time passes."
   },
   {
-    "atMs": 710.557,
+    "atMs": 712.217,
     "mediaMs": 711000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 475"
   },
   {
-    "atMs": 711.064,
+    "atMs": 712.692,
     "mediaMs": 725886,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4819,77 +4819,77 @@
     "claim": "So I would say, just, you know, look at all three of us, decide who you think will do the job, pick that person in November, because believe me, as I've said before, the party's over and it's time for the cleanup crew."
   },
   {
-    "atMs": 712.165,
+    "atMs": 712.697,
     "mediaMs": 712500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 476"
   },
   {
-    "atMs": 713.28,
+    "atMs": 713.997,
     "mediaMs": 714000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 477"
   },
   {
-    "atMs": 715.395,
+    "atMs": 715.343,
     "mediaMs": 715500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 478"
   },
   {
-    "atMs": 716.478,
+    "atMs": 716.793,
     "mediaMs": 717000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 479"
   },
   {
-    "atMs": 718.554,
+    "atMs": 718.833,
     "mediaMs": 718500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 480"
   },
   {
-    "atMs": 719.623,
+    "atMs": 720.053,
     "mediaMs": 720000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 481"
   },
   {
-    "atMs": 720.692,
+    "atMs": 721.489,
     "mediaMs": 721500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 482"
   },
   {
-    "atMs": 722.76,
+    "atMs": 722.795,
     "mediaMs": 723000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 483"
   },
   {
-    "atMs": 723.825,
+    "atMs": 727.212,
     "mediaMs": 724500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 484"
   },
   {
-    "atMs": 725.967,
+    "atMs": 727.225,
     "mediaMs": 726000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 485"
   },
   {
-    "atMs": 726.639,
+    "atMs": 730.487,
     "mediaMs": 735776,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -4899,91 +4899,91 @@
     "claim": "And we do have to have change, and people who never take responsibility for anything when it happens on their watch and people who are in charge."
   },
   {
-    "atMs": 728.006,
+    "atMs": 730.613,
     "mediaMs": 727500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 486"
   },
   {
-    "atMs": 729.112,
+    "atMs": 730.751,
     "mediaMs": 729000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 487"
   },
   {
-    "atMs": 730.157,
+    "atMs": 730.886,
     "mediaMs": 730500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 488"
   },
   {
-    "atMs": 731.267,
+    "atMs": 732.353,
     "mediaMs": 732000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 489"
   },
   {
-    "atMs": 733.403,
+    "atMs": 733.53,
     "mediaMs": 733500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 490"
   },
   {
-    "atMs": 734.5,
+    "atMs": 734.609,
     "mediaMs": 735000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 491"
   },
   {
-    "atMs": 736.577,
+    "atMs": 735.685,
     "mediaMs": 736500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 492"
   },
   {
-    "atMs": 737.81,
+    "atMs": 737.876,
     "mediaMs": 738000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 493"
   },
   {
-    "atMs": 739.015,
+    "atMs": 738.983,
     "mediaMs": 739500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 494"
   },
   {
-    "atMs": 740.15,
+    "atMs": 741.08,
     "mediaMs": 741000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 495"
   },
   {
-    "atMs": 742.329,
+    "atMs": 742.217,
     "mediaMs": 742500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 496"
   },
   {
-    "atMs": 743.433,
+    "atMs": 743.285,
     "mediaMs": 744000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 497"
   },
   {
-    "atMs": 745.365,
+    "atMs": 744.497,
     "mediaMs": 747574,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -4993,32 +4993,32 @@
     "claim": "Ross gave a good answer, but I've got to respond directly to Mr."
   },
   {
-    "atMs": 745.482,
+    "atMs": 744.575,
     "mediaMs": 747574,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Ross gave a good answer, but I've got to respond direct…",
     "refId": "page-topic-45",
-    "latencyMs": 1.855713000000037,
+    "latencyMs": 1.1876790000000028,
     "speaker": "Bill Clinton",
     "claim": "Ross gave a good answer, but I've got to respond directly to Mr."
   },
   {
-    "atMs": 746.601,
+    "atMs": 746.684,
     "mediaMs": 745500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 498"
   },
   {
-    "atMs": 747.702,
+    "atMs": 747.765,
     "mediaMs": 747000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 499"
   },
   {
-    "atMs": 749.744,
+    "atMs": 748.88,
     "mediaMs": 751325,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5028,39 +5028,39 @@
     "claim": "You have questioned my patriotism."
   },
   {
-    "atMs": 749.832,
+    "atMs": 748.94,
     "mediaMs": 751325,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created You have questioned my patriotism.",
     "refId": "page-topic-46",
-    "latencyMs": 1.958342000000016,
+    "latencyMs": 1.0445190000000366,
     "speaker": "Bill Clinton",
     "claim": "You have questioned my patriotism."
   },
   {
-    "atMs": 749.837,
+    "atMs": 748.943,
     "mediaMs": 748500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 500"
   },
   {
-    "atMs": 751.004,
+    "atMs": 750.032,
     "mediaMs": 750000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 501"
   },
   {
-    "atMs": 752.145,
+    "atMs": 751.105,
     "mediaMs": 751500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 502"
   },
   {
-    "atMs": 754.409,
+    "atMs": 755.173,
     "mediaMs": 759629,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5070,53 +5070,53 @@
     "claim": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970."
   },
   {
-    "atMs": 754.532,
+    "atMs": 755.25,
     "mediaMs": 759629,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created You even brought some right-wing congressmen into the W…",
     "refId": "page-topic-47",
-    "latencyMs": 2.121833000000038,
+    "latencyMs": 3.990746999999942,
     "speaker": "Bill Clinton",
     "claim": "You even brought some right-wing congressmen into the White House to plot how to attack me for going to Russia in 1969, 1970."
   },
   {
-    "atMs": 754.538,
+    "atMs": 755.254,
     "mediaMs": 753000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 503"
   },
   {
-    "atMs": 755.662,
+    "atMs": 755.26,
     "mediaMs": 754500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 504"
   },
   {
-    "atMs": 756.763,
+    "atMs": 756.365,
     "mediaMs": 756000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 505"
   },
   {
-    "atMs": 757.857,
+    "atMs": 757.439,
     "mediaMs": 757500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 506"
   },
   {
-    "atMs": 758.952,
+    "atMs": 758.513,
     "mediaMs": 759000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 507"
   },
   {
-    "atMs": 761.33,
+    "atMs": 759.814,
     "mediaMs": 761796,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5126,32 +5126,32 @@
     "claim": "When over 50,000 other Americans did."
   },
   {
-    "atMs": 761.419,
+    "atMs": 759.869,
     "mediaMs": 761796,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created When over 50,000 other Americans did.",
     "refId": "page-topic-48",
-    "latencyMs": 2.147769999999923,
+    "latencyMs": 1.141691000000037,
     "speaker": "Bill Clinton",
     "claim": "When over 50,000 other Americans did."
   },
   {
-    "atMs": 761.424,
+    "atMs": 760.953,
     "mediaMs": 760500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 508"
   },
   {
-    "atMs": 762.57,
+    "atMs": 762.028,
     "mediaMs": 762000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 509"
   },
   {
-    "atMs": 764.446,
+    "atMs": 763.715,
     "mediaMs": 764927,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5161,32 +5161,32 @@
     "claim": "Now, I honor your service in World War II."
   },
   {
-    "atMs": 764.552,
+    "atMs": 763.777,
     "mediaMs": 764927,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Now, I honor your service in World War II.",
     "refId": "page-topic-49",
-    "latencyMs": 1.7672850000000153,
+    "latencyMs": 1.6181050000000141,
     "speaker": "Bill Clinton",
     "claim": "Now, I honor your service in World War II."
   },
   {
-    "atMs": 764.557,
+    "atMs": 763.781,
     "mediaMs": 763500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 510"
   },
   {
-    "atMs": 766.121,
+    "atMs": 764.923,
     "mediaMs": 765000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 511"
   },
   {
-    "atMs": 768.485,
+    "atMs": 772.104,
     "mediaMs": 773886,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5196,60 +5196,60 @@
     "claim": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me."
   },
   {
-    "atMs": 768.574,
+    "atMs": 772.184,
     "mediaMs": 773886,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created I honor Mr. Perot's service in uniform and the service…",
     "refId": "page-topic-50",
-    "latencyMs": 1.5883059999999887,
+    "latencyMs": 7.035671999999977,
     "speaker": "Bill Clinton",
     "claim": "I honor Mr. Perot's service in uniform and the service of every man and woman who ever served, including Admiral Crowe, who was your Chairman of the Joint Chiefs and who's supporting me."
   },
   {
-    "atMs": 768.579,
+    "atMs": 772.189,
     "mediaMs": 766500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 512"
   },
   {
-    "atMs": 768.586,
+    "atMs": 772.197,
     "mediaMs": 768000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 513"
   },
   {
-    "atMs": 769.694,
+    "atMs": 772.201,
     "mediaMs": 769500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 514"
   },
   {
-    "atMs": 770.77,
+    "atMs": 772.205,
     "mediaMs": 771000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 515"
   },
   {
-    "atMs": 771.84,
+    "atMs": 773.927,
     "mediaMs": 772500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 516"
   },
   {
-    "atMs": 773.913,
+    "atMs": 775.015,
     "mediaMs": 774000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 517"
   },
   {
-    "atMs": 774.3,
+    "atMs": 775.358,
     "mediaMs": 782025,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5259,42 +5259,42 @@
     "claim": "But when Joe McCarthy went around this country attacking people's patriotism, he was wrong."
   },
   {
-    "atMs": 775.551,
+    "atMs": 776.435,
     "mediaMs": 775500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 518"
   },
   {
-    "atMs": 776.633,
+    "atMs": 777.506,
     "mediaMs": 777000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 519"
   },
   {
-    "atMs": 777.715,
+    "atMs": 778.601,
     "mediaMs": 778500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 520"
   },
   {
-    "atMs": 779.84,
+    "atMs": 779.687,
     "mediaMs": 780000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 521"
   },
   {
-    "atMs": 780.941,
+    "atMs": 780.754,
     "mediaMs": 781500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 522"
   },
   {
-    "atMs": 782.224,
+    "atMs": 781.963,
     "mediaMs": 787444,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5304,46 +5304,46 @@
     "claim": "And a senator from Connecticut stood up to him named Prescott Bush."
   },
   {
-    "atMs": 782.288,
+    "atMs": 782.027,
     "mediaMs": 787444,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created And a senator from Connecticut stood up to him named Pr…",
     "refId": "page-topic-51",
-    "latencyMs": 1.1667059999999765,
+    "latencyMs": 1.10292400000003,
     "speaker": "Bill Clinton",
     "claim": "And a senator from Connecticut stood up to him named Prescott Bush."
   },
   {
-    "atMs": 783.388,
+    "atMs": 783.119,
     "mediaMs": 783000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 523"
   },
   {
-    "atMs": 784.468,
+    "atMs": 784.196,
     "mediaMs": 784500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 524"
   },
   {
-    "atMs": 785.537,
+    "atMs": 785.262,
     "mediaMs": 786000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 525"
   },
   {
-    "atMs": 787.621,
+    "atMs": 787.342,
     "mediaMs": 787500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 526"
   },
   {
-    "atMs": 789.231,
+    "atMs": 793.111,
     "mediaMs": 790206,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5353,32 +5353,32 @@
     "claim": "Your father was right to stand up to Joe McCarthy."
   },
   {
-    "atMs": 789.318,
+    "atMs": 793.204,
     "mediaMs": 790206,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Your father was right to stand up to Joe McCarthy.",
     "refId": "page-topic-52",
-    "latencyMs": 1.559784000000036,
+    "latencyMs": 5.730919000000085,
     "speaker": "Bill Clinton",
     "claim": "Your father was right to stand up to Joe McCarthy."
   },
   {
-    "atMs": 789.322,
+    "atMs": 793.21,
     "mediaMs": 789000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 527"
   },
   {
-    "atMs": 790.466,
+    "atMs": 793.238,
     "mediaMs": 790500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 528"
   },
   {
-    "atMs": 790.764,
+    "atMs": 793.543,
     "mediaMs": 792435,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5388,14 +5388,14 @@
     "claim": "You were wrong to attack my patriotism."
   },
   {
-    "atMs": 791.861,
+    "atMs": 793.547,
     "mediaMs": 792000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 529"
   },
   {
-    "atMs": 792.308,
+    "atMs": 793.994,
     "mediaMs": 799103,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5405,42 +5405,42 @@
     "claim": "I was opposed to the war, but I love my country, and we need a president who will bring this country together, not divide it."
   },
   {
-    "atMs": 793.403,
+    "atMs": 793.999,
     "mediaMs": 793500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 530"
   },
   {
-    "atMs": 794.482,
+    "atMs": 795.195,
     "mediaMs": 795000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 531"
   },
   {
-    "atMs": 796.568,
+    "atMs": 796.861,
     "mediaMs": 796500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 532"
   },
   {
-    "atMs": 797.649,
+    "atMs": 798.369,
     "mediaMs": 798000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 533"
   },
   {
-    "atMs": 798.802,
+    "atMs": 799.67,
     "mediaMs": 799500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 534"
   },
   {
-    "atMs": 799.023,
+    "atMs": 802.135,
     "mediaMs": 801501,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5450,70 +5450,70 @@
     "claim": "I want to lead a unified country."
   },
   {
-    "atMs": 801.101,
+    "atMs": 802.146,
     "mediaMs": 801000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 535"
   },
   {
-    "atMs": 802.154,
+    "atMs": 803.507,
     "mediaMs": 802500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 536"
   },
   {
-    "atMs": 803.405,
+    "atMs": 804.589,
     "mediaMs": 804000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 537"
   },
   {
-    "atMs": 805.808,
+    "atMs": 805.772,
     "mediaMs": 805500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 538"
   },
   {
-    "atMs": 806.935,
+    "atMs": 807.124,
     "mediaMs": 807000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 539"
   },
   {
-    "atMs": 808.085,
+    "atMs": 808.974,
     "mediaMs": 808500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 540"
   },
   {
-    "atMs": 809.158,
+    "atMs": 811.086,
     "mediaMs": 810000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 541"
   },
   {
-    "atMs": 811.284,
+    "atMs": 812.567,
     "mediaMs": 811500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 542"
   },
   {
-    "atMs": 812.357,
+    "atMs": 815.096,
     "mediaMs": 813000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 543"
   },
   {
-    "atMs": 814.025,
+    "atMs": 823.97,
     "mediaMs": 828142,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5523,95 +5523,95 @@
     "claim": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase."
   },
   {
-    "atMs": 814.097,
+    "atMs": 824.056,
     "mediaMs": 828142,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Governor Clinton, can you lock in a level here tonight…",
     "refId": "page-topic-53",
-    "latencyMs": 1.4889519999999266,
+    "latencyMs": 7.192809000000011,
     "speaker": "Ann Compton (panelist)",
     "claim": "Governor Clinton, can you lock in a level here tonight on where middle-income families can be guaranteed a tax cut, or at the very least, at what income level they can be guaranteed no tax increase."
   },
   {
-    "atMs": 814.176,
+    "atMs": 824.06,
     "mediaMs": 814500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 544"
   },
   {
-    "atMs": 815.261,
+    "atMs": 824.068,
     "mediaMs": 816000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 545"
   },
   {
-    "atMs": 817.33,
+    "atMs": 824.074,
     "mediaMs": 817500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 546"
   },
   {
-    "atMs": 818.406,
+    "atMs": 824.078,
     "mediaMs": 819000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 547"
   },
   {
-    "atMs": 820.477,
+    "atMs": 824.083,
     "mediaMs": 820500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 548"
   },
   {
-    "atMs": 821.549,
+    "atMs": 824.087,
     "mediaMs": 822000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 549"
   },
   {
-    "atMs": 823.621,
+    "atMs": 824.092,
     "mediaMs": 823500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 550"
   },
   {
-    "atMs": 824.688,
+    "atMs": 827.286,
     "mediaMs": 825000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 551"
   },
   {
-    "atMs": 825.753,
+    "atMs": 827.296,
     "mediaMs": 826500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 552"
   },
   {
-    "atMs": 827.825,
+    "atMs": 828.499,
     "mediaMs": 828000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 553"
   },
   {
-    "atMs": 828.894,
+    "atMs": 829.573,
     "mediaMs": 829500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 554"
   },
   {
-    "atMs": 830.128,
+    "atMs": 830.8,
     "mediaMs": 834631,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5621,39 +5621,39 @@
     "claim": "The tax increase I have proposed triggers in at family incomes of $200,000 and above."
   },
   {
-    "atMs": 830.2,
+    "atMs": 830.855,
     "mediaMs": 834631,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created The tax increase I have proposed triggers in at family…",
     "refId": "page-topic-54",
-    "latencyMs": 1.129350000000045,
+    "latencyMs": 1.110416999999984,
     "speaker": "Bill Clinton",
     "claim": "The tax increase I have proposed triggers in at family incomes of $200,000 and above."
   },
   {
-    "atMs": 831.282,
+    "atMs": 832.123,
     "mediaMs": 831000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 555"
   },
   {
-    "atMs": 832.361,
+    "atMs": 833.474,
     "mediaMs": 832500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 556"
   },
   {
-    "atMs": 833.433,
+    "atMs": 834.668,
     "mediaMs": 834000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 557"
   },
   {
-    "atMs": 834.902,
+    "atMs": 837.74,
     "mediaMs": 839919,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5663,46 +5663,46 @@
     "claim": "Those are the people who in the 1980s had their incomes go up while their taxes went down."
   },
   {
-    "atMs": 834.955,
+    "atMs": 837.824,
     "mediaMs": 839919,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Those are the people who in the 1980s had their incomes…",
     "refId": "page-topic-55",
-    "latencyMs": 1.3877319999999145,
+    "latencyMs": 2.0903319999999894,
     "speaker": "Bill Clinton",
     "claim": "Those are the people who in the 1980s had their incomes go up while their taxes went down."
   },
   {
-    "atMs": 836.058,
+    "atMs": 837.83,
     "mediaMs": 835500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 558"
   },
   {
-    "atMs": 837.133,
+    "atMs": 837.843,
     "mediaMs": 837000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 559"
   },
   {
-    "atMs": 838.204,
+    "atMs": 838.963,
     "mediaMs": 838500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 560"
   },
   {
-    "atMs": 839.275,
+    "atMs": 840.041,
     "mediaMs": 840000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 561"
   },
   {
-    "atMs": 840.646,
+    "atMs": 841.779,
     "mediaMs": 853095,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5712,81 +5712,81 @@
     "claim": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes."
   },
   {
-    "atMs": 840.701,
+    "atMs": 841.843,
     "mediaMs": 853095,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Middle-class people, defined as people with incomes of…",
     "refId": "page-topic-56",
-    "latencyMs": 1.2371630000000096,
+    "latencyMs": 1.5712180000000444,
     "speaker": "Bill Clinton",
     "claim": "Middle-class people, defined as people with incomes of $52,000 and down, had their incomes go down while their taxes went up in the Reagan-Bush years because of 6 increases in the payroll taxes."
   },
   {
-    "atMs": 841.981,
+    "atMs": 841.847,
     "mediaMs": 841500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 562"
   },
   {
-    "atMs": 843.066,
+    "atMs": 842.953,
     "mediaMs": 843000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 563"
   },
   {
-    "atMs": 844.135,
+    "atMs": 844.037,
     "mediaMs": 844500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 564"
   },
   {
-    "atMs": 845.25,
+    "atMs": 846.117,
     "mediaMs": 846000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 565"
   },
   {
-    "atMs": 847.353,
+    "atMs": 847.214,
     "mediaMs": 847500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 566"
   },
   {
-    "atMs": 848.43,
+    "atMs": 848.812,
     "mediaMs": 849000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 567"
   },
   {
-    "atMs": 850.506,
+    "atMs": 849.893,
     "mediaMs": 850500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 568"
   },
   {
-    "atMs": 851.591,
+    "atMs": 851.982,
     "mediaMs": 852000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 569"
   },
   {
-    "atMs": 852.673,
+    "atMs": 853.064,
     "mediaMs": 853500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 570"
   },
   {
-    "atMs": 852.991,
+    "atMs": 853.372,
     "mediaMs": 856324,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5796,21 +5796,21 @@
     "claim": "So that is where my income limit would trigger."
   },
   {
-    "atMs": 855.082,
+    "atMs": 854.462,
     "mediaMs": 855000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 571"
   },
   {
-    "atMs": 856.158,
+    "atMs": 856.553,
     "mediaMs": 856500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 572"
   },
   {
-    "atMs": 857.383,
+    "atMs": 857.756,
     "mediaMs": 860968,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5820,39 +5820,39 @@
     "claim": "So there would be no tax increases below $200,000."
   },
   {
-    "atMs": 857.43,
+    "atMs": 857.806,
     "mediaMs": 860968,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created So there would be no tax increases below $200,000.",
     "refId": "page-topic-57",
-    "latencyMs": 1.0833550000000969,
+    "latencyMs": 1.092679999999973,
     "speaker": "Ann Compton (panelist)",
     "claim": "So there would be no tax increases below $200,000."
   },
   {
-    "atMs": 858.515,
+    "atMs": 862.978,
     "mediaMs": 858000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 573"
   },
   {
-    "atMs": 859.584,
+    "atMs": 863.004,
     "mediaMs": 859500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 574"
   },
   {
-    "atMs": 860.648,
+    "atMs": 863.011,
     "mediaMs": 861000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 575"
   },
   {
-    "atMs": 861.687,
+    "atMs": 864.704,
     "mediaMs": 868681,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -5862,7 +5862,7 @@
     "claim": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above."
   },
   {
-    "atMs": 861.692,
+    "atMs": 864.71,
     "mediaMs": 868681,
     "stage": "dedupe",
     "type": "duplicate-merged",
@@ -5872,53 +5872,53 @@
     "claim": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above."
   },
   {
-    "atMs": 861.787,
+    "atMs": 864.833,
     "mediaMs": 868681,
     "stage": "pageBuilder",
     "type": "page-updated",
     "detail": "Updated The tax increase I have proposed triggers in at family…",
     "refId": "page-topic-54",
-    "latencyMs": 0.999531999999931,
+    "latencyMs": 1.5764370000000554,
     "speaker": "Bill Clinton",
     "claim": "My plan, notwithstanding my opponent's ad, my plan triggers in at gross incomes, family incomes of $200,000 and above."
   },
   {
-    "atMs": 863.049,
+    "atMs": 864.838,
     "mediaMs": 862500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 576"
   },
   {
-    "atMs": 864.124,
+    "atMs": 864.845,
     "mediaMs": 864000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 577"
   },
   {
-    "atMs": 864.136,
+    "atMs": 865.964,
     "mediaMs": 865500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 578"
   },
   {
-    "atMs": 866.215,
+    "atMs": 867.036,
     "mediaMs": 867000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 579"
   },
   {
-    "atMs": 868.318,
+    "atMs": 868.109,
     "mediaMs": 868500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 580"
   },
   {
-    "atMs": 868.822,
+    "atMs": 868.612,
     "mediaMs": 877774,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5928,49 +5928,49 @@
     "claim": "Then we want to give modest middle-class tax relief to restore some fairness, especially to middle-class people with families with incomes of under $60,000."
   },
   {
-    "atMs": 869.902,
+    "atMs": 869.69,
     "mediaMs": 870000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 581"
   },
   {
-    "atMs": 871.019,
+    "atMs": 870.769,
     "mediaMs": 871500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 582"
   },
   {
-    "atMs": 873.152,
+    "atMs": 872.847,
     "mediaMs": 873000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 583"
   },
   {
-    "atMs": 874.245,
+    "atMs": 873.985,
     "mediaMs": 874500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 584"
   },
   {
-    "atMs": 875.314,
+    "atMs": 876.094,
     "mediaMs": 876000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 585"
   },
   {
-    "atMs": 877.391,
+    "atMs": 877.167,
     "mediaMs": 877500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 586"
   },
   {
-    "atMs": 878.048,
+    "atMs": 877.771,
     "mediaMs": 892747,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -5980,77 +5980,77 @@
     "claim": "In addition to that, the money that I raise from upper-income people and from asking foreign corporations just to pay the same income on their income earned in America that American corporations do will be used to give incentives back to upper-income people."
   },
   {
-    "atMs": 879.139,
+    "atMs": 878.854,
     "mediaMs": 879000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 587"
   },
   {
-    "atMs": 880.214,
+    "atMs": 879.927,
     "mediaMs": 880500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 588"
   },
   {
-    "atMs": 881.279,
+    "atMs": 886.077,
     "mediaMs": 882000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 589"
   },
   {
-    "atMs": 883.347,
+    "atMs": 886.091,
     "mediaMs": 883500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 590"
   },
   {
-    "atMs": 884.411,
+    "atMs": 886.095,
     "mediaMs": 885000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 591"
   },
   {
-    "atMs": 886.476,
+    "atMs": 887.166,
     "mediaMs": 886500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 592"
   },
   {
-    "atMs": 887.541,
+    "atMs": 888.233,
     "mediaMs": 888000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 593"
   },
   {
-    "atMs": 889.62,
+    "atMs": 889.296,
     "mediaMs": 889500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 594"
   },
   {
-    "atMs": 890.714,
+    "atMs": 890.362,
     "mediaMs": 891000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 595"
   },
   {
-    "atMs": 891.792,
+    "atMs": 892.429,
     "mediaMs": 892500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 596"
   },
   {
-    "atMs": 892.396,
+    "atMs": 893.005,
     "mediaMs": 901215,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -6060,49 +6060,49 @@
     "claim": "I want to give people permanent incentives, an investment tax credit like President Kennedy and the Congress inaugurated in the early '60s to get industry moving again."
   },
   {
-    "atMs": 893.511,
+    "atMs": 894.319,
     "mediaMs": 894000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 597"
   },
   {
-    "atMs": 895.589,
+    "atMs": 895.406,
     "mediaMs": 895500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 598"
   },
   {
-    "atMs": 896.656,
+    "atMs": 896.476,
     "mediaMs": 897000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 599"
   },
   {
-    "atMs": 897.722,
+    "atMs": 898.543,
     "mediaMs": 898500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 600"
   },
   {
-    "atMs": 899.791,
+    "atMs": 899.625,
     "mediaMs": 900000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 601"
   },
   {
-    "atMs": 900.856,
+    "atMs": 900.706,
     "mediaMs": 901500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 602"
   },
   {
-    "atMs": 901.676,
+    "atMs": 901.182,
     "mediaMs": 909056,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -6112,42 +6112,42 @@
     "claim": "A research and development tax credit, a low-income housing tax credit, a long-term capital gains proposal for new business and business expansions."
   },
   {
-    "atMs": 902.786,
+    "atMs": 902.26,
     "mediaMs": 903000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 603"
   },
   {
-    "atMs": 903.853,
+    "atMs": 904.339,
     "mediaMs": 904500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 604"
   },
   {
-    "atMs": 905.915,
+    "atMs": 905.413,
     "mediaMs": 906000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 605"
   },
   {
-    "atMs": 906.981,
+    "atMs": 907.484,
     "mediaMs": 907500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 606"
   },
   {
-    "atMs": 909.047,
+    "atMs": 908.547,
     "mediaMs": 909000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 607"
   },
   {
-    "atMs": 910.406,
+    "atMs": 909.892,
     "mediaMs": 911386,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -6157,25 +6157,25 @@
     "claim": "We've got to have no more trickle-down."
   },
   {
-    "atMs": 910.525,
+    "atMs": 910.006,
     "mediaMs": 911386,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We've got to have no more trickle-down.",
     "refId": "page-topic-58",
-    "latencyMs": 1.3426090000000386,
+    "latencyMs": 1.336610999999948,
     "speaker": "Bill Clinton",
     "claim": "We've got to have no more trickle-down."
   },
   {
-    "atMs": 911.626,
+    "atMs": 911.556,
     "mediaMs": 910500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 608"
   },
   {
-    "atMs": 911.959,
+    "atMs": 911.938,
     "mediaMs": 913989,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -6185,21 +6185,21 @@
     "claim": "We don't need across-the-board tax cuts for the wealthy for nothing."
   },
   {
-    "atMs": 913.032,
+    "atMs": 913.036,
     "mediaMs": 912000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 609"
   },
   {
-    "atMs": 914.097,
+    "atMs": 916.067,
     "mediaMs": 913500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 610"
   },
   {
-    "atMs": 914.491,
+    "atMs": 916.499,
     "mediaMs": 918745,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -6209,28 +6209,28 @@
     "claim": "We need to say, here's your tax incentive if you create American jobs the old-fashioned way."
   },
   {
-    "atMs": 915.741,
+    "atMs": 916.506,
     "mediaMs": 915000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 611"
   },
   {
-    "atMs": 916.812,
+    "atMs": 918.117,
     "mediaMs": 916500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 612"
   },
   {
-    "atMs": 917.877,
+    "atMs": 918.132,
     "mediaMs": 918000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 613"
   },
   {
-    "atMs": 918.243,
+    "atMs": 918.474,
     "mediaMs": 922160,
     "stage": "claimExtractor",
     "type": "claim-not-checkable",
@@ -6240,21 +6240,21 @@
     "claim": "I'd like to create more millionaires than were created under Mr."
   },
   {
-    "atMs": 919.313,
+    "atMs": 919.561,
     "mediaMs": 919500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 614"
   },
   {
-    "atMs": 920.379,
+    "atMs": 920.633,
     "mediaMs": 921000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 615"
   },
   {
-    "atMs": 921.755,
+    "atMs": 922.239,
     "mediaMs": 928764,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -6264,53 +6264,53 @@
     "claim": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years."
   },
   {
-    "atMs": 921.836,
+    "atMs": 922.321,
     "mediaMs": 928764,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created Bush and Mr. Reagan, but I don't want to have 4 years w…",
     "refId": "page-topic-59",
-    "latencyMs": 1.3161470000000008,
+    "latencyMs": 1.5239559999999983,
     "speaker": "Bill Clinton",
     "claim": "Bush and Mr. Reagan, but I don't want to have 4 years where we have no growth in the private sector, and that's what's happened in the last 4 years."
   },
   {
-    "atMs": 923.076,
+    "atMs": 923.426,
     "mediaMs": 922500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 616"
   },
   {
-    "atMs": 924.163,
+    "atMs": 924.5,
     "mediaMs": 924000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 617"
   },
   {
-    "atMs": 925.271,
+    "atMs": 925.618,
     "mediaMs": 925500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 618"
   },
   {
-    "atMs": 926.338,
+    "atMs": 926.682,
     "mediaMs": 927000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 619"
   },
   {
-    "atMs": 928.405,
+    "atMs": 927.747,
     "mediaMs": 928500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 620"
   },
   {
-    "atMs": 929.681,
+    "atMs": 928.933,
     "mediaMs": 931808,
     "stage": "topicGrouper",
     "type": "topic-grouped",
@@ -6320,39 +6320,39 @@
     "claim": "We're down 35,000 jobs in the private sector."
   },
   {
-    "atMs": 929.729,
+    "atMs": 928.971,
     "mediaMs": 931808,
     "stage": "pageBuilder",
     "type": "page-created",
     "detail": "Created We're down 35,000 jobs in the private sector.",
     "refId": "page-topic-60",
-    "latencyMs": 1.1929959999999937,
+    "latencyMs": 1.108184999999935,
     "speaker": "Bill Clinton",
     "claim": "We're down 35,000 jobs in the private sector."
   },
   {
-    "atMs": 930.813,
+    "atMs": 930.056,
     "mediaMs": 930000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 621"
   },
   {
-    "atMs": 931.88,
+    "atMs": 931.147,
     "mediaMs": 931500,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 622"
   },
   {
-    "atMs": 933.025,
+    "atMs": 932.986,
     "mediaMs": 933000,
     "stage": "harness",
     "type": "chunk",
     "detail": "Chunk 623"
   },
   {
-    "atMs": 934.096,
+    "atMs": 934.069,
     "mediaMs": 934500,
     "stage": "harness",
     "type": "chunk",
